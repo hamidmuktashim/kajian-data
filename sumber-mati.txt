@@ -79,3 +79,9 @@ https://masjidalihsanpermatadepok.com/kegiatan/kajian.html dan https://attaqwara
 https://www.miasdepok.com/kajian — hidup, tapi isi dimuat lewat JavaScript (HTML hanya judul); jadwal MIAS diverifikasi lewat post Telegram masjid (2026-11-28)
 https://www.masjidarrahim.org/p/jadwal-kegiatan-rutin-masjid-ar-rahim.html — hidup, tapi tanpa tanggal terbit (footer © 2019, arsip terakhir Juni 2021); jadwal mungkin usang (2026-11-28)
 https://kajiansunnah.info/kota/kota-depok/ , /kota/kota-bekasi/ , /kota/kabupaten-bekasi/ — hidup, memuat kajian bertanggal (cocok untuk agenda dan sumber kedua) (2026-11-28)
+https://masjidjogokariyan.com — masih 523 (2026-11-29), jangan coba lagi sampai 2026-12-29
+https://almarkaz.or.id — masih tidak bisa dihubungi (2026-11-29), jangan coba lagi sampai 2026-12-29
+https://muslimah.or.id/jadwal-kajian-rutin — kini bisa dibaca, tapi terbit 2013-12-04 / diubah 2014-01-16; 4 entri Yogyakarta dari sini (KARUMAH MPR, Musholla Teknik UGM, FKIM Rabu, FKIM Kamis) diturunkan ke confidence rendah (2026-11-29), tidak perlu dicek ulang sampai 2026-12-29
+https://radiomuslim.com/hadirilah-kembali-kajian-rutin-pekanan/ — kini bisa dibaca (terbit 2026-04-07); entri Al-Kabair Masjid Al-Hasanah Terban cocok dengan sumber (2026-11-29)
+https://markazdakwah.or.id/jadwal-kajian-rutin-di-makassar/ dan https://mim.or.id/makassar-kota-pengajian/ — hidup tapi terbit 2015 / 2016; entri terkait tetap confidence rendah (2026-11-29), tidak perlu dicek ulang sampai 2026-12-29
+https://t.me/s/infokajianmakassar (post terakhir 2020), /kajiansunnahmakassar (2017), /kajiansunnahjogja (2024) — usang, tidak diambil (2026-11-29)
