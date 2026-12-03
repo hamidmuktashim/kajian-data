@@ -1,6 +1,6 @@
 {
  "kota": "Jakarta Pusat",
- "dicek": "2026-11-27",
+ "dicek": "2026-12-03",
  "kajian": [
   {
    "judul": "Pengajian Tri In One",
@@ -16,7 +16,7 @@
    "sumber": [
     "https://masjidcutmeutia.com/pengajian-tri-in-one/"
    ],
-   "terakhir_terlihat": "2026-11-27",
+   "terakhir_terlihat": "2026-12-03",
    "confidence": "tinggi"
   },
   {
@@ -33,7 +33,7 @@
    "sumber": [
     "https://masjidcutmeutia.com/pengajian-tri-in-one/"
    ],
-   "terakhir_terlihat": "2026-11-27",
+   "terakhir_terlihat": "2026-12-03",
    "confidence": "tinggi"
   },
   {
@@ -50,7 +50,7 @@
    "sumber": [
     "https://masjidcutmeutia.com/pengajian-tri-in-one/"
    ],
-   "terakhir_terlihat": "2026-11-27",
+   "terakhir_terlihat": "2026-12-03",
    "confidence": "tinggi"
   },
   {
@@ -67,7 +67,7 @@
    "sumber": [
     "https://masjidcutmeutia.com/pengajian-tri-in-one/"
    ],
-   "terakhir_terlihat": "2026-11-27",
+   "terakhir_terlihat": "2026-12-03",
    "confidence": "tinggi"
   },
   {
@@ -97,12 +97,13 @@
    "mulai": "18:15",
    "selesai": "",
    "kategori": "Kajian Kitab",
-   "deskripsi": "Kajian Kitab Adab & Akhlak Penuntut Ilmu ba'da Maghrib setiap Senin (pemateri Ustadz Wahid Rahman); pada 28 Sep 2026 tercatat sebagai pertemuan ke-37, menunjukkan seri kajian mingguan berkelanjutan.",
+   "deskripsi": "Kajian ba'da Maghrib setiap Senin; rekap 30 Nov 2026: Ustadz Zikrullah, \"Kisah Jalan Golongan yang Selamat\" pertemuan ke-23 (pemateri/kitab bergantian antar-seri).",
    "sumber": [
+    "https://t.me/jadwalkajianID/387124",
     "https://t.me/s/jadwalkajianID",
     "https://jakarta.hallo.id/metropolitan/pr-2304759997/kajian-sunah-jakarta-pusat-ada-di-masjid-al-azhar-cempaka-putih"
    ],
-   "terakhir_terlihat": "2026-09-28",
+   "terakhir_terlihat": "2026-11-30",
    "confidence": "sedang"
   },
   {
@@ -115,11 +116,12 @@
    "mulai": "10:00",
    "selesai": "",
    "kategori": "Kajian Kitab",
-   "deskripsi": "Kajian tiap Senin pukul 10.00 WIB; slot waktu sama pernah tercatat di pekan lain dengan pemateri berbeda (mis. Kitab Tauhid), menunjukkan jadwal tetap mingguan dengan pemateri bergantian.",
+   "deskripsi": "Kajian tiap Senin pukul 10.00 WIB dengan pemateri bergantian; rekap 30 Nov 2026 diisi Ustadz Gigih Surya Nugraha, SH (tema lain).",
    "sumber": [
+    "https://t.me/jadwalkajianID/387124",
     "https://t.me/s/jadwalkajianID"
    ],
-   "terakhir_terlihat": "2026-09-28",
+   "terakhir_terlihat": "2026-11-30",
    "confidence": "sedang"
   },
   {
@@ -150,12 +152,13 @@
    "mulai": "18:15",
    "selesai": "",
    "kategori": "Kajian Rutin",
-   "deskripsi": "Kajian ba'da Maghrib setiap Senin. Baru ditemukan dari satu sumber (rekap Telegram), belum ada korroborasi tambahan.",
+   "deskripsi": "Kajian ba'da Maghrib setiap Senin; rekap 30 Nov 2026: Ustadz Rahmat Hidayat, \"Amalan ibadah sehari-hari\" (pemateri berbeda dari catatan Sep 2026).",
    "sumber": [
+    "https://t.me/jadwalkajianID/387124",
     "https://t.me/s/jadwalkajianID"
    ],
-   "terakhir_terlihat": "2026-09-28",
-   "confidence": "rendah"
+   "terakhir_terlihat": "2026-11-30",
+   "confidence": "sedang"
   },
   {
    "judul": "Kajian Kitab Sifat Shalat Nabi",
@@ -167,11 +170,12 @@
    "mulai": "12:30",
    "selesai": "",
    "kategori": "Kajian Kitab",
-   "deskripsi": "Kajian ba'da Dzuhur setiap Senin di masjid gedung Tower Pelindo.",
+   "deskripsi": "Kajian ba'da Dzuhur setiap Senin di masjid gedung Tower Pelindo; rekap 30 Nov 2026: Ustadz Gigih Surya Nugraha, Kitab Al-Kabair (pemateri/kitab bergantian).",
    "sumber": [
+    "https://t.me/jadwalkajianID/387123",
     "https://t.me/s/jadwalkajianID"
    ],
-   "terakhir_terlihat": "2026-09-28",
+   "terakhir_terlihat": "2026-11-30",
    "confidence": "sedang"
   },
   {
@@ -184,11 +188,12 @@
    "mulai": "12:30",
    "selesai": "",
    "kategori": "Kajian Fiqih",
-   "deskripsi": "Kajian ba'da Dzuhur setiap Senin di lantai 8 gedung Isuzu Head Office.",
+   "deskripsi": "Kajian ba'da Dzuhur setiap Senin di lantai 8 gedung Isuzu Head Office; rekap 30 Nov 2026 diisi Ustadz Ahmad Suryana (pemateri bergantian).",
    "sumber": [
+    "https://t.me/jadwalkajianID/387123",
     "https://t.me/s/jadwalkajianID"
    ],
-   "terakhir_terlihat": "2026-09-28",
+   "terakhir_terlihat": "2026-11-30",
    "confidence": "sedang"
   },
   {
@@ -290,13 +295,14 @@
    "mulai": "18:15",
    "selesai": "",
    "kategori": "Kajian Kitab",
-   "deskripsi": "\"Ba'da Maghrib - Selesai\", untuk ikhwan & akhwat (poster sesi 12 Nov 2026).",
+   "deskripsi": "\"Ba'da Maghrib - Selesai\", ikhwan & akhwat; rekap 3 Des 2026 mencatat Ustadz Asyari Mahdi (Kitab Sirah Nabawiyah) pada slot ini, pemateri bisa berganti.",
    "sumber": [
+    "https://t.me/jadwalkajianID/387505",
     "https://t.me/jadwalkajianID/386541",
     "https://t.me/jadwalkajianID/384512",
     "https://t.me/jadwalkajianID/381789"
    ],
-   "terakhir_terlihat": "2026-11-26",
+   "terakhir_terlihat": "2026-12-03",
    "confidence": "sedang"
   },
   {
@@ -328,11 +334,12 @@
    "mulai": "12:30",
    "selesai": "13:00",
    "kategori": "Kajian Kitab",
-   "deskripsi": "Poster \"Kajian Rutin\" Rabu 18 Nov 2026: \"Ba'da Dzuhur s/d selesai pukul 13:00 WIB\"; kerutinan pekanan tidak dinyatakan eksplisit.",
+   "deskripsi": "Ba'da Dzuhur setiap Rabu (poster \"Kajian Rutin\" 18 Nov 2026: s/d 13:00 WIB); rekap 2 Des 2026 diisi Ustadz Armin Akbar, Lc (Kitab Al-Qawaidul Quraniyyah) — pemateri bergantian.",
    "sumber": [
+    "https://t.me/jadwalkajianID/387373",
     "https://t.me/jadwalkajianID/385372"
    ],
-   "terakhir_terlihat": "2026-11-17",
+   "terakhir_terlihat": "2026-12-02",
    "confidence": "sedang"
   },
   {
@@ -387,47 +394,125 @@
    ],
    "terakhir_terlihat": "2026-11-19",
    "confidence": "rendah"
+  },
+  {
+   "judul": "Kajian Islam Ilmiah Rutin Ba'da Maghrib Selasa (Kitab Umdatul Ahkam)",
+   "pemateri": "Ustadz Azhar Khalid bin Seff, MA",
+   "lokasi": "Masjid Al Azhar Cempaka Putih",
+   "alamat": "Jl. Cempaka Putih Barat III, Cempaka Putih, Jakarta Pusat",
+   "kota": "Jakarta Pusat",
+   "hari": 2,
+   "mulai": "18:15",
+   "selesai": "",
+   "kategori": "Kajian Kitab",
+   "deskripsi": "\"Kajian Islam Ilmiah Rutin — Kajian Ba'da Maghrib, Selasa\", pembahasan Kitab Umdatul Ahkam; terbuka untuk umum, disiarkan juga di YouTube masjid.",
+   "sumber": [
+    "https://t.me/jadwalkajianID/387243",
+    "https://t.me/jadwalkajianID/387249"
+   ],
+   "terakhir_terlihat": "2026-11-30",
+   "confidence": "sedang"
   }
  ],
  "agenda": [
   {
-   "judul": "Kajian Rutin Jumat Malam: Tawakkal yang Sesungguhnya",
-   "pemateri": "Ustadz Muammar Abdullah At-Tamimi",
-   "lokasi": "Masjid Al Bukhori",
-   "alamat": "Jl. Kebon Pala 1, Tanah Abang, Jakarta Pusat",
+   "judul": "Menjelang Sakaratul Maut (Kajian Akhwat)",
+   "pemateri": "Ustadz Abu Yazid Novtriadi, Lc, M.Pd",
+   "lokasi": "Masjid Al Azhar Cempaka Putih",
+   "alamat": "Jl. Cempaka Putih Barat III, Cempaka Putih, Jakarta Pusat",
    "kota": "Jakarta Pusat",
-   "tanggal": "2026-11-27",
-   "mulai": "18:15",
+   "tanggal": "2026-12-03",
+   "mulai": "09:30",
    "selesai": "",
    "kategori": "Kajian Tematik",
-   "deskripsi": "Ba'da Maghrib – selesai; terbuka untuk umum.",
+   "deskripsi": "09.30 WIB – selesai, khusus akhwat.",
    "online": false,
    "tautan": "",
    "sumber": [
-    "https://t.me/jadwalkajianID/386668",
-    "https://kajiansunnah.info/kajian/tawakkal-yang-sesungguhnya-ustadz-muammar-attamimi-lc/"
+    "https://t.me/jadwalkajianID/387505",
+    "https://kajiansunnah.info/kajian/menjelang-sakaratul-maut-ustadz-novtriadi-abu-yazid/"
    ],
-   "terakhir_terlihat": "2026-11-26",
+   "terakhir_terlihat": "2026-12-03",
    "confidence": "sedang"
   },
   {
-   "judul": "Syarah Rukun Iman: Perjalanan Ruh Ketika Datang Ajal Kematian (Pertemuan 3)",
-   "pemateri": "Ustadz Yovin Abu Hammam",
+   "judul": "Pembahasan Kaidah-Kaidah Tauhid (Pertemuan ke-38)",
+   "pemateri": "Ustadz Zainuddin Khuzairi",
    "lokasi": "Masjid Al Azhar Cempaka Putih",
-   "alamat": "Cempaka Putih Barat III, Jakarta Pusat",
+   "alamat": "Jl. Cempaka Putih Barat III, Cempaka Putih, Jakarta Pusat",
    "kota": "Jakarta Pusat",
-   "tanggal": "2026-11-27",
+   "tanggal": "2026-12-03",
    "mulai": "18:15",
    "selesai": "",
-   "kategori": "Kajian Tematik",
-   "deskripsi": "Kajian Islam Ilmiah Rutin ba'da Maghrib Jum'at, bab Iman kepada Hari Akhir.",
+   "kategori": "Kajian Kitab",
+   "deskripsi": "Ba'da Maghrib – selesai.",
    "online": false,
-   "tautan": "https://youtube.com/@Alazharcpb",
+   "tautan": "",
    "sumber": [
-    "https://t.me/jadwalkajianID/386685",
-    "https://kajiansunnah.info/kajian/perjalanan-ruh-ketika-datang-ajal-kematian-bagian-ke-3-syarah-rukun-iman-bab-iman-kepada-hari-akhir-ustadz-yovin-abu-hammam-hafizahullah/"
+    "https://t.me/jadwalkajianID/387505",
+    "https://kajiansunnah.info/kajian/pembahasan-kaidah-kaidah-tauhid-kitab-kaidah-tauhid-rububiyah-pertemuan-ke-38-ustadz-zainuddin-khuzairi/"
    ],
-   "terakhir_terlihat": "2026-11-26",
+   "terakhir_terlihat": "2026-12-03",
+   "confidence": "sedang"
+  },
+  {
+   "judul": "Kitab Ad-Duruus Al-Muhimmah: Tadabbur Surah Quraisy",
+   "pemateri": "Ustadz Ali Hasan Bawazier",
+   "lokasi": "Mushola Menara Astra (Lt. B4 ikhwan, Lt. B5 akhwat)",
+   "alamat": "Jl. Jenderal Sudirman Kav. 5-6, Karet Tengsin, Tanah Abang, Jakarta Pusat",
+   "kota": "Jakarta Pusat",
+   "tanggal": "2026-12-03",
+   "mulai": "12:30",
+   "selesai": "",
+   "kategori": "Kajian Kitab",
+   "deskripsi": "Ba'da Zhuhur – selesai.",
+   "online": false,
+   "tautan": "",
+   "sumber": [
+    "https://t.me/jadwalkajianID/387454",
+    "https://t.me/jadwalkajianID/387505",
+    "https://kajiansunnah.info/kajian/kitab-ad-duruus-al-muhimmah-tadabbur-surah-quraisy-ustadz-ali-hasan-bawazier/"
+   ],
+   "terakhir_terlihat": "2026-12-03",
+   "confidence": "sedang"
+  },
+  {
+   "judul": "Ambillah Aqidahmu",
+   "pemateri": "Ustadz Chia Rangga Gunawan, Lc",
+   "lokasi": "Masjid Al Huda Kemayoran",
+   "alamat": "Kebon Kosong, Kemayoran, Jakarta Pusat",
+   "kota": "Jakarta Pusat",
+   "tanggal": "2026-12-03",
+   "mulai": "13:00",
+   "selesai": "",
+   "kategori": "Kajian Tematik",
+   "deskripsi": "13.00 WIB – selesai.",
+   "online": false,
+   "tautan": "",
+   "sumber": [
+    "https://t.me/jadwalkajianID/387505",
+    "https://kajiansunnah.info/kajian/ambillah-akidahmu-ustadz-chia-rangga-gunawan/"
+   ],
+   "terakhir_terlihat": "2026-12-03",
+   "confidence": "sedang"
+  },
+  {
+   "judul": "Kitab Sirah Nabawiyah",
+   "pemateri": "Ustadz Asyari Mahdi",
+   "lokasi": "Masjid Jami' Al-Hidayah",
+   "alamat": "Jl. Kebantenan III, Semper Timur, Kec. Cilincing, Jakarta Utara",
+   "kota": "Jakarta Utara",
+   "tanggal": "2026-12-03",
+   "mulai": "18:15",
+   "selesai": "",
+   "kategori": "Kajian Kitab",
+   "deskripsi": "Ba'da Maghrib – selesai.",
+   "online": false,
+   "tautan": "",
+   "sumber": [
+    "https://t.me/jadwalkajianID/387505"
+   ],
+   "terakhir_terlihat": "2026-12-03",
    "confidence": "sedang"
   }
  ]
