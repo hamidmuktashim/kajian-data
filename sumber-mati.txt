@@ -104,3 +104,8 @@ https://t.me/s/jadwalkajianID — hidup; riwayat `?before=` terbaca mundur sampa
 https://kajiansunnah.info/kota/jakarta-pusat/ — hidup, hanya memuat 4 kajian bertanggal 3 Des 2026 (dipakai sebagai sumber kedua agenda) (2026-12-03)
 https://istiqlal.or.id , https://masjid-sundakelapa.id , https://sunnah.me , https://tarbiyahsunnah.com , https://kajiansunnahbandung.web.id — tidak dicoba (masih dalam masa jeda sampai 2026-12-12/24) (2026-12-03)
 Pencarian web umum Cimahi/Kab. Bandung/Jakarta Pusat/Jakarta Utara — hanya jurnal, berita Ramadan & jadwal imsakiyah; tidak ada jadwal kajian rutin berhari+jam yang baru (2026-12-03)
+https://t.me/s/jadwalkajianID — hidup; riwayat `?before=` terbaca mundur sampai 27 Nov 2026 (43 halaman, 635 post, 133 tanpa teks) lalu melompat ke arsip 2021; rekap harian ada untuk 30 Nov, 1–3 Des; post "Kajian Ustadz Musyaffa' Ad-Dariny 3–6 Des" hanya poster (tidak diambil) (2026-12-04)
+https://attaqwarawalumbu.org/kajian-isya/ dan https://masjidalihsanpermatadepok.com/kegiatan/kajian.html — kini bisa dibaca lagi (tanpa verifikasi bot); entri terkait terverifikasi ulang (2026-12-04)
+https://mesjidui.ui.ac.id/category/kajian-rutin/ — koneksi gagal (2026-12-04), jangan coba lagi sampai 2027-01-03
+https://jadwalkajian.com/jadwal-kajian/depok/ dan /bekasi/ — tidak dicoba (masih dalam masa jeda sampai 2026-12-16) (2026-12-04)
+Pencarian web umum Depok/Bekasi — hanya jadwal sholat/imsakiyah & berita; tidak ada jadwal kajian rutin berhari+jam yang baru (2026-12-04)
