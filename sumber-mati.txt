@@ -109,3 +109,8 @@ https://attaqwarawalumbu.org/kajian-isya/ dan https://masjidalihsanpermatadepok.
 https://mesjidui.ui.ac.id/category/kajian-rutin/ — koneksi gagal (2026-12-04), jangan coba lagi sampai 2027-01-03
 https://jadwalkajian.com/jadwal-kajian/depok/ dan /bekasi/ — tidak dicoba (masih dalam masa jeda sampai 2026-12-16) (2026-12-04)
 Pencarian web umum Depok/Bekasi — hanya jadwal sholat/imsakiyah & berita; tidak ada jadwal kajian rutin berhari+jam yang baru (2026-12-04)
+https://masjidjogokariyan.com (beranda & /jadwal-kajian) — HTTP 523 (origin tidak terjangkau), dicoba 2x (2026-12-05), jangan coba lagi sampai 2027-01-04
+https://masjidrayamakassar.or.id — tidak bisa dihubungi (2026-12-05), jangan coba lagi sampai 2027-01-04
+https://radiomuslim.com/hadirilah-kembali-kajian-rutin-pekanan/ — 403 Forbidden (2026-12-05); entri Al-Hasanah Terban tidak terverifikasi ulang
+https://t.me/s/rumayshocom — hidup dan aktif; memuat pengumuman "Live Kajian" Ustadz M. Abduh Tuasikal dengan rentang jam lengkap (cocok sebagai sumber kedua untuk t.me/s/kajianjogja) (2026-12-05)
+Pencarian web umum Yogyakarta/Sleman/Makassar — hanya jurnal, berita Ramadan & jadwal sholat; tidak ada jadwal kajian rutin berhari+jam yang baru (2026-12-05)
