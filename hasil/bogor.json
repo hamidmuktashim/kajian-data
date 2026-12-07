@@ -1,6 +1,6 @@
 {
  "kota": "Bogor",
- "dicek": "2026-12-01",
+ "dicek": "2026-12-07",
  "kajian": [
   {
    "judul": "Kajian Rutin Ahad Malam - Kitab Firqotun Najiyah",
@@ -128,12 +128,12 @@
    "selesai": "",
    "deskripsi": "Kajian rutin Bogor Bertauhid khusus muslimah, Kamis 09.00 s/d selesai; pemateri & tema berganti (12 Nov: Ustadzah Ummu Ihsan Choiriyah; 19 Nov: Ustadz Ruslan Nurhadi, Tafsir Juz Amma).",
    "sumber": [
+    "https://t.me/s/jadwalkajianID/387457",
+    "https://t.me/s/jadwalkajianID/387506",
     "https://t.me/s/jadwalkajianID/386496",
-    "https://t.me/s/jadwalkajianID/385511",
-    "https://majlis.id/events/62b39acb-827c-4b2f-a0ac-b4e6186b1fc2",
-    "https://t.me/s/jadwalkajianID/384523"
+    "https://t.me/s/jadwalkajianID/385511"
    ],
-   "terakhir_terlihat": "2026-11-25",
+   "terakhir_terlihat": "2026-12-02",
    "confidence": "sedang",
    "kategori": "Kajian Kitab",
    "judul": "Kajian Rutin Bogor Bertauhid - Muslimah Harus Baper",
@@ -146,14 +146,15 @@
    "pemateri": "Ustadz Mas'ud Mahmud, Lc",
    "alamat": "Bojongkulur, Gunung Putri",
    "selesai": "",
-   "deskripsi": "Kajian Bahasa Arab Lisan Arabi, Kamis ba'da Isya s/d selesai; terlihat dua pekan berturut-turut (12 & 19 Nov 2026, Jilid 1 Unit ke-10).",
+   "deskripsi": "Bahasa Arab Lisan Arabi setiap Kamis ba'da Isya; pengingat di kanal resmi masjid 12, 19, 26 Nov dan 3 Des 2026.",
    "sumber": [
-    "https://t.me/s/jadwalkajianID/385506",
-    "https://t.me/s/jadwalkajianID/384521",
-    "https://t.me/s/jadwalkajianID"
+    "https://t.me/s/muadzbinjabal/9687",
+    "https://t.me/s/jadwalkajianID/387506",
+    "https://t.me/s/muadzbinjabal/9654",
+    "https://t.me/s/jadwalkajianID/385506"
    ],
-   "terakhir_terlihat": "2026-11-18",
-   "confidence": "sedang",
+   "terakhir_terlihat": "2026-12-03",
+   "confidence": "tinggi",
    "kategori": "Bahasa Arab",
    "judul": "Kajian Rutin Lisan Arab",
    "lokasi": "Masjid Mu'adz bin Jabal",
@@ -167,12 +168,12 @@
    "selesai": "11:00",
    "kategori": "Kajian Kitab",
    "sumber": [
+    "https://t.me/s/jadwalkajianID/387327",
     "https://t.me/s/jadwalkajianID/386375",
     "https://t.me/s/jadwalkajianID/386412",
-    "https://t.me/s/jadwalkajianID/384394",
-    "https://t.me/s/jadwalkajianID"
+    "https://t.me/s/jadwalkajianID/384394"
    ],
-   "terakhir_terlihat": "2026-11-25",
+   "terakhir_terlihat": "2026-12-01",
    "confidence": "sedang",
    "judul": "Kajian Rutin Rabu Pagi - Fikih Asma'ul Husna",
    "lokasi": "Masjid Ad Daulah",
@@ -228,11 +229,12 @@
    "kategori": "Kajian Kitab",
    "deskripsi": "Kajian rutin untuk ikhwan & akhwat, Ahad 09.00 s/d selesai; terlihat dua pekan berturut-turut (8 & 15 Nov 2026).",
    "sumber": [
+    "https://t.me/s/jadwalkajianID/387921",
     "https://t.me/s/jadwalkajianID/386001",
     "https://t.me/s/jadwalkajianID/385020",
     "https://t.me/s/jadwalkajianID/384044"
    ],
-   "terakhir_terlihat": "2026-11-21",
+   "terakhir_terlihat": "2026-12-05",
    "confidence": "sedang"
   },
   {
@@ -302,241 +304,46 @@
    ],
    "terakhir_terlihat": "2026-11-25",
    "confidence": "sedang"
+  },
+  {
+   "judul": "Kajian Kamis Malam Masjid Ibadurrahman",
+   "pemateri": "Ustadz Subhan Bawazier",
+   "lokasi": "Masjid Ibadurrahman (PonPes Aladzievie)",
+   "alamat": "Jl. Letkol Atang Sanjaya, Pasirgaok, Kec. Ranca Bungur, Kabupaten Bogor",
+   "kota": "Bogor",
+   "hari": 4,
+   "mulai": "18:15",
+   "selesai": "",
+   "kategori": "Kajian Rutin",
+   "deskripsi": "Ba'da Maghrib - selesai, setiap Kamis (rekap harian Tim Jadwal Kajian; 3 Des 2026: Meneladani Para Kekasih Allah).",
+   "sumber": [
+    "https://t.me/s/jadwalkajianID/387506"
+   ],
+   "terakhir_terlihat": "2026-12-03",
+   "confidence": "sedang"
+  },
+  {
+   "judul": "Kajian Ahad Malam - Riyadhus Shalihin",
+   "pemateri": "Ustadz Abu Zaid Cecep Nurohman, Lc., M.A.",
+   "lokasi": "Masjid Mu'adz bin Jabal",
+   "alamat": "Jl. H. Iping, Kav. Bulog, Bojong Kulur, Kec. Gunung Putri, Kabupaten Bogor",
+   "kota": "Bogor",
+   "hari": 7,
+   "mulai": "18:15",
+   "selesai": "",
+   "kategori": "Kajian Kitab",
+   "deskripsi": "Ba'da Maghrib - selesai; pengingat di kanal resmi masjid empat Ahad berturut-turut (15, 22, 29 Nov dan 6 Des 2026), disiarkan langsung.",
+   "sumber": [
+    "https://t.me/s/muadzbinjabal/9704",
+    "https://t.me/s/muadzbinjabal/9674",
+    "https://t.me/s/muadzbinjabal/9640",
+    "https://t.me/s/muadzbinjabal/9609"
+   ],
+   "terakhir_terlihat": "2026-12-05",
+   "confidence": "sedang"
   }
  ],
  "agenda": [
-  {
-   "judul": "Kajian Tadabbur Quran - Surah Al-Ahzab: Solusi Hidup Tertata dan Bahagia",
-   "pemateri": "Ustadz Abu Bakar Al Akhdhory, Lc., M.Pd.",
-   "lokasi": "Masjid Alumni IPB",
-   "alamat": "Jl. Cidangiang, Baranangsiang, Kota Bogor",
-   "kota": "Bogor",
-   "tanggal": "2026-12-01",
-   "mulai": "09:00",
-   "selesai": "",
-   "kategori": "Kajian Tafsir",
-   "deskripsi": "Selasa pagi 09.00 WIB s/d selesai, terbuka untuk umum.",
-   "online": false,
-   "tautan": "",
-   "sumber": [
-    "https://t.me/s/jadwalkajianID/387209",
-    "https://kajiansunnah.info/kajian/solusi-hidup-tertata-bahagia-tadabbur-al-ahzab-ustadz-abu-bakar-al-akhdhory-lc-m-pd/"
-   ],
-   "terakhir_terlihat": "2026-11-30",
-   "confidence": "sedang"
-  },
-  {
-   "judul": "Kajian Kitab Al-Kabaair (Dosa Besar ke-33)",
-   "pemateri": "Ustadz Azhar Khalid bin Seff, Lc., MA",
-   "lokasi": "Masjid Al Furqon Vila Nusa Indah Blok Z",
-   "alamat": "",
-   "kota": "Bogor",
-   "tanggal": "2026-12-01",
-   "mulai": "13:00",
-   "selesai": "",
-   "kategori": "Kajian Kitab",
-   "deskripsi": "Kajian umum untuk ikhwan & akhwat, 13.00 s/d selesai.",
-   "online": false,
-   "tautan": "",
-   "sumber": [
-    "https://t.me/s/jadwalkajianID/387208",
-    "https://kajiansunnah.info/kajian/kajian-kitab-al-kabaair-dosa-besar-ke-33-ustadz-azhar-khalid-bin-seff-lc-ma/"
-   ],
-   "terakhir_terlihat": "2026-11-30",
-   "confidence": "sedang"
-  },
-  {
-   "judul": "Yang Wajib Diketahui Seorang Muslim dalam Ilmu Hadits",
-   "pemateri": "Ust. Dr. Fachri Basyarahil",
-   "lokasi": "Masjid Jami' Al-Barkah",
-   "alamat": "Jl. Transyogi KM 9 No. 756, Cileungsi, Kec. Cileungsi, Kabupaten Bogor",
-   "kota": "Bogor",
-   "tanggal": "2026-12-01",
-   "mulai": "18:15",
-   "selesai": "",
-   "kategori": "Kajian Hadits",
-   "deskripsi": "Rutin setiap Selasa ke-1 & 3, ba'da Maghrib s.d selesai.",
-   "online": false,
-   "tautan": "",
-   "sumber": [
-    "https://t.me/s/jadwalkajianID/387237",
-    "https://kajiansunnah.info/kajian/yang-wajib-diketahui-seorang-muslim-dalam-ilmu-hadits-ustadz-dr-fachri-basyarahil/"
-   ],
-   "terakhir_terlihat": "2026-11-30",
-   "confidence": "sedang"
-  },
-  {
-   "judul": "Ahaditsul Akhlaq",
-   "pemateri": "Ustadz Gigih Surya Nugraha, S.H",
-   "lokasi": "Masjid Jami' Al-Barkah",
-   "alamat": "Jl. Transyogi KM 9 No. 756, Cileungsi, Kec. Cileungsi, Kabupaten Bogor",
-   "kota": "Bogor",
-   "tanggal": "2026-12-02",
-   "mulai": "18:15",
-   "selesai": "",
-   "kategori": "Kajian Hadits",
-   "deskripsi": "Ba'da Maghrib - selesai.",
-   "online": false,
-   "tautan": "",
-   "sumber": [
-    "https://kajiansunnah.info/kajian/ahaditsul-akhlaq-ustadz-gigih-surya-nugraha-s-h/"
-   ],
-   "terakhir_terlihat": "2026-12-01",
-   "confidence": "sedang"
-  },
-  {
-   "judul": "Kitab Tauhid Asmaul Husna - Asy-Syakur",
-   "pemateri": "Ustadz Syariful Mahya Lubis, MA.",
-   "lokasi": "Masjid Al Istiqomah Taman Yasmin",
-   "alamat": "Jl. Seroja Raya No.10, RT.06/RW.08, Curugmekar, Kec. Bogor Barat, Kota Bogor",
-   "kota": "Bogor",
-   "tanggal": "2026-12-02",
-   "mulai": "09:30",
-   "selesai": "11:00",
-   "kategori": "Aqidah",
-   "deskripsi": "09.30-11.00 WIB.",
-   "online": false,
-   "tautan": "",
-   "sumber": [
-    "https://kajiansunnah.info/kajian/kitab-tauhid-asmaul-husna-asy-syakur-ustadz-syariful-mahya-lubis-ma/"
-   ],
-   "terakhir_terlihat": "2026-12-01",
-   "confidence": "sedang"
-  },
-  {
-   "judul": "Kajian Tematik - Allah Memerintahkan Kamu Agar Menyembelih Seekor Sapi Betina",
-   "pemateri": "Ustadz Zulfi Sholih Askar, Lc.",
-   "lokasi": "Masjid Al Istiqomah Taman Yasmin",
-   "alamat": "Jl. Seroja Raya No.10, RT.06/RW.08, Curugmekar, Kec. Bogor Barat, Kota Bogor",
-   "kota": "Bogor",
-   "tanggal": "2026-12-02",
-   "mulai": "18:15",
-   "selesai": "",
-   "kategori": "Kajian Tematik",
-   "deskripsi": "Ba'da Maghrib - selesai.",
-   "online": false,
-   "tautan": "",
-   "sumber": [
-    "https://kajiansunnah.info/kajian/kajian-tematik-allah-memerintahkan-kamu-agar-menyembelih-seekor-sapi-betina-ustadz-zulfi-sholih-askar-lc/"
-   ],
-   "terakhir_terlihat": "2026-12-01",
-   "confidence": "sedang"
-  },
-  {
-   "judul": "Hadits-Hadits Perbaikan Hati",
-   "pemateri": "Ustadz Abu Zaid Cecep Nurrohman, Lc., M.A.",
-   "lokasi": "Masjid Jami' Al-Barkah",
-   "alamat": "Jl. Transyogi KM 9 No. 756, Cileungsi, Kec. Cileungsi, Kabupaten Bogor",
-   "kota": "Bogor",
-   "tanggal": "2026-12-03",
-   "mulai": "15:30",
-   "selesai": "",
-   "kategori": "Kajian Hadits",
-   "deskripsi": "Ba'da Ashar - selesai.",
-   "online": false,
-   "tautan": "",
-   "sumber": [
-    "https://kajiansunnah.info/kajian/hadits-hadits-perbaikan-hati-ustadz-abu-zaid-cecep-nurrohman-lc-m-a/"
-   ],
-   "terakhir_terlihat": "2026-12-01",
-   "confidence": "sedang"
-  },
-  {
-   "judul": "Karakteristik Manhaj Ahlu Sunnah Wal Jama'ah",
-   "pemateri": "Ustadz Muhammad Ibrahim Muslim",
-   "lokasi": "Masjid Jami' Al-Barkah",
-   "alamat": "Jl. Transyogi KM 9 No. 756, Cileungsi, Kec. Cileungsi, Kabupaten Bogor",
-   "kota": "Bogor",
-   "tanggal": "2026-12-03",
-   "mulai": "18:15",
-   "selesai": "",
-   "kategori": "Aqidah",
-   "deskripsi": "Ba'da Maghrib - selesai.",
-   "online": false,
-   "tautan": "",
-   "sumber": [
-    "https://kajiansunnah.info/kajian/karakteristik-manhaj-ahlu-sunnah-wal-jamaah-ustadz-muhammad-ibrahim-muslim/"
-   ],
-   "terakhir_terlihat": "2026-12-01",
-   "confidence": "sedang"
-  },
-  {
-   "judul": "Fiqh Al-Muyassar",
-   "pemateri": "Ustadz Abu Zaid Cecep Nurrohman, Lc., M.A.",
-   "lokasi": "Masjid Jami' Al-Barkah",
-   "alamat": "Jl. Transyogi KM 9 No. 756, Cileungsi, Kec. Cileungsi, Kabupaten Bogor",
-   "kota": "Bogor",
-   "tanggal": "2026-12-04",
-   "mulai": "18:15",
-   "selesai": "",
-   "kategori": "Fiqih",
-   "deskripsi": "Ba'da Maghrib - selesai.",
-   "online": false,
-   "tautan": "",
-   "sumber": [
-    "https://kajiansunnah.info/kajian/fiqh-al-muyassar-ustadz-abu-zaid-cecep-nurrohman-lc-m-a/"
-   ],
-   "terakhir_terlihat": "2026-12-01",
-   "confidence": "sedang"
-  },
-  {
-   "judul": "Kajian Spesial Sabtu Subuh - Teguh Ditengah Gelombang Ragam Pemikiran",
-   "pemateri": "Ustaz Dr. Emha Hasan Ayatullah, M.A.",
-   "lokasi": "Masjid Al-Ikhlas Tamansari Persada Bogor",
-   "alamat": "",
-   "kota": "Bogor",
-   "tanggal": "2026-12-05",
-   "mulai": "05:00",
-   "selesai": "",
-   "kategori": "Kajian Tematik",
-   "deskripsi": "Bakda Subuh - selesai.",
-   "online": false,
-   "tautan": "",
-   "sumber": [
-    "https://t.me/s/jadwalkajianID/386754",
-    "https://kajiansunnah.info/kajian/teguh-ditengah-gelombang-ragam-pemikiran-ustaz-dr-emha-hasan-ayatullah-m-a/"
-   ],
-   "terakhir_terlihat": "2026-11-27",
-   "confidence": "sedang"
-  },
-  {
-   "judul": "Tafsir Al-Qur'an",
-   "pemateri": "Ustadz Dr. Emha Hasan Nasrullah",
-   "lokasi": "Masjid Jami' Al-Barkah",
-   "alamat": "Jl. Transyogi KM 9 No. 756, Cileungsi, Kec. Cileungsi, Kabupaten Bogor",
-   "kota": "Bogor",
-   "tanggal": "2026-12-05",
-   "mulai": "18:15",
-   "selesai": "",
-   "kategori": "Kajian Tafsir",
-   "deskripsi": "Ba'da Maghrib - selesai.",
-   "online": false,
-   "tautan": "",
-   "sumber": [
-    "https://kajiansunnah.info/kajian/tafsir-al-quran-ustadz-dr-emha-hasan-nasrullah/"
-   ],
-   "terakhir_terlihat": "2026-12-01",
-   "confidence": "sedang"
-  },
-  {
-   "judul": "Zuhud dan Kelembutan Hati",
-   "pemateri": "Ustadz Syariful Mahya Lubis, MA.",
-   "lokasi": "Masjid Al Istiqomah Taman Yasmin",
-   "alamat": "Jl. Seroja Raya No.10, RT.06/RW.08, Curugmekar, Kec. Bogor Barat, Kota Bogor",
-   "kota": "Bogor",
-   "tanggal": "2026-12-05",
-   "mulai": "18:15",
-   "selesai": "",
-   "kategori": "Kajian Tematik",
-   "deskripsi": "Ba'da Maghrib - selesai.",
-   "online": false,
-   "tautan": "",
-   "sumber": [
-    "https://kajiansunnah.info/kajian/zuhud-dan-kelembutan-hati-ustadz-syariful-mahya-lubis-ma/"
-   ],
-   "terakhir_terlihat": "2026-12-01",
-   "confidence": "sedang"
-  },
   {
    "judul": "Yang Wajib Diketahui Seorang Muslim dalam Ilmu Hadits",
    "pemateri": "Ust. Dr. Fachri Basyarahil",
@@ -555,6 +362,237 @@
     "https://t.me/s/jadwalkajianID/387237"
    ],
    "terakhir_terlihat": "2026-12-01",
+   "confidence": "sedang"
+  },
+  {
+   "judul": "Terapi Sehat: Solusi Penyembuhan Sakit Medis karena Sihir & Dendam Setan",
+   "pemateri": "H. Willyuddin Abdul Rasyid Dhani",
+   "lokasi": "Masjid Alumni IPB",
+   "alamat": "Jl. Cidangiang (samping Botani Square), Kota Bogor",
+   "kota": "Bogor",
+   "tanggal": "2026-12-07",
+   "mulai": "08:00",
+   "selesai": "",
+   "kategori": "Kajian Tematik",
+   "deskripsi": "Kajian umum ikhwan dan akhwat (satu sumber agregator).",
+   "online": false,
+   "tautan": "",
+   "sumber": [
+    "https://majlis.id/events/5391086a-ea6c-4ee8-9e97-05db5f33e349"
+   ],
+   "terakhir_terlihat": "2026-12-07",
+   "confidence": "sedang"
+  },
+  {
+   "judul": "To Be A Better Family",
+   "pemateri": "Ustadz Felix Siauw",
+   "lokasi": "Masjid Raya Al Muttaqin",
+   "alamat": "Jalan Achmad Adnawijaya 112, Tegal Gundil, Bogor Utara, Kota Bogor",
+   "kota": "Bogor",
+   "tanggal": "2026-12-07",
+   "mulai": "08:00",
+   "selesai": "",
+   "kategori": "Kajian Tematik",
+   "deskripsi": "Kajian umum ikhwan dan akhwat (satu sumber agregator, belum terkonfirmasi sumber lain).",
+   "online": false,
+   "tautan": "",
+   "sumber": [
+    "https://majlis.id/events/707a50bb-0d70-45d1-b44c-921b0792c3c8"
+   ],
+   "terakhir_terlihat": "2026-12-07",
+   "confidence": "rendah"
+  },
+  {
+   "judul": "Tadabbur Rahasia Sholat",
+   "pemateri": "Ustadz Abu Bakar Al Akhdhory",
+   "lokasi": "Musholla Al-Ikhlash Emerald Land",
+   "alamat": "Nanggewer, Kec. Cibinong, Kabupaten Bogor",
+   "kota": "Bogor",
+   "tanggal": "2026-12-07",
+   "mulai": "08:30",
+   "selesai": "10:00",
+   "kategori": "Kajian Tematik",
+   "deskripsi": "Tercantum 08.30-10.00 WIB di agregator kajiansunnah.info.",
+   "online": false,
+   "tautan": "",
+   "sumber": [
+    "https://kajiansunnah.info/kajian/tadabbur-rahasia-sholat-ustad-abubakar-alkhdhory/"
+   ],
+   "terakhir_terlihat": "2026-12-07",
+   "confidence": "sedang"
+  },
+  {
+   "judul": "Al-Aqidah Al-Wasithiyah: Sifat Ketinggian, Kedekatan, Keazalian & Keabadian Allah (Bagian ke-4)",
+   "pemateri": "Ustadz Mahfudz Umri, Lc.",
+   "lokasi": "Masjid Mu'adz bin Jabal",
+   "alamat": "Jl. H. Iping, Kav. Bulog, Bojong Kulur, Kec. Gunung Putri, Kabupaten Bogor",
+   "kota": "Bogor",
+   "tanggal": "2026-12-07",
+   "mulai": "18:15",
+   "selesai": "",
+   "kategori": "Kajian Kitab",
+   "deskripsi": "Ba'da Maghrib - selesai, disiarkan langsung di YouTube dan Telegram masjid.",
+   "online": false,
+   "tautan": "https://youtube.com/live/SUolyIoJwR4",
+   "sumber": [
+    "https://t.me/s/muadzbinjabal/9709",
+    "https://t.me/s/jadwalkajianID/388072",
+    "https://kajiansunnah.info/kajian/al-aqidah-al-wasithiyah-sifat-ketinggian-kedekatan-keazalian-keabadian-allah-bagian-ke-4-ustadz-mahfudz-umri-lc/"
+   ],
+   "terakhir_terlihat": "2026-12-06",
+   "confidence": "tinggi"
+  },
+  {
+   "judul": "Bincang Buku & Menggali Ilmu: Yang Allah Pilihkan untuk Perempuan (Kajian Akhwat)",
+   "pemateri": "Ummu Abia",
+   "lokasi": "Edensor Hills Sentul",
+   "alamat": "Bojong Koneng, Babakan Madang, Kabupaten Bogor 16810",
+   "kota": "Bogor",
+   "tanggal": "2026-12-09",
+   "mulai": "09:00",
+   "selesai": "",
+   "kategori": "Kajian Muslimah",
+   "deskripsi": "Kajian akhwat, bincang buku (satu sumber agregator).",
+   "online": false,
+   "tautan": "",
+   "sumber": [
+    "https://majlis.id/events/8e1f3b84-1d6a-4b0a-ba2b-15914cac98e9"
+   ],
+   "terakhir_terlihat": "2026-12-07",
+   "confidence": "sedang"
+  },
+  {
+   "judul": "Kajian Akhwat Bogor Bertauhid",
+   "pemateri": "Ustadzah Ummu Ihsan Choiriyah",
+   "lokasi": "Masjid Alumni IPB",
+   "alamat": "Jl. Cidangiang, Kota Bogor (samping Botani Square)",
+   "kota": "Bogor",
+   "tanggal": "2026-12-10",
+   "mulai": "09:00",
+   "selesai": "",
+   "kategori": "Kajian Muslimah",
+   "deskripsi": "Jadwal kajian Bogor Bertauhid, kajian akhwat.",
+   "online": false,
+   "tautan": "",
+   "sumber": [
+    "https://majlis.id/events/7c1a251b-403d-4086-816d-6218049d0139"
+   ],
+   "terakhir_terlihat": "2026-12-07",
+   "confidence": "sedang"
+  },
+  {
+   "judul": "Curhat Pra Nikah Syar'i (SAMDAY CPNS)",
+   "pemateri": "Ust Maliki, S.P., M.Pd.",
+   "lokasi": "Masjid Raya Al Muttaqin",
+   "alamat": "Jalan Achmad Adnawijaya 112, Tegal Gundil, Bogor Utara, Kota Bogor",
+   "kota": "Bogor",
+   "tanggal": "2026-12-12",
+   "mulai": "19:30",
+   "selesai": "",
+   "kategori": "Kajian Tematik",
+   "deskripsi": "Kajian umum ikhwan dan akhwat (satu sumber agregator).",
+   "online": false,
+   "tautan": "",
+   "sumber": [
+    "https://majlis.id/events/7cd31d2f-51f6-4a80-875e-9b77e3968072"
+   ],
+   "terakhir_terlihat": "2026-12-07",
+   "confidence": "sedang"
+  },
+  {
+   "judul": "Dauroh Bedah Buku: Dari Ibunda Aisyah Kita Belajar",
+   "pemateri": "Ustadz Riza Afrizal, Lc., M.Ag.",
+   "lokasi": "Masjid Al-Ikhlas Tamansari Persada Bogor",
+   "alamat": "Tamansari Persada, Bogor",
+   "kota": "Bogor",
+   "tanggal": "2026-12-13",
+   "mulai": "07:00",
+   "selesai": "12:00",
+   "kategori": "Dauroh",
+   "deskripsi": "Kajian dauroh bedah buku untuk umum, 07.00-12.00 WIB.",
+   "online": false,
+   "tautan": "",
+   "sumber": [
+    "https://majlis.id/events/14d991a3-e138-4815-9d8b-d472a9fa1cc0"
+   ],
+   "terakhir_terlihat": "2026-12-07",
+   "confidence": "sedang"
+  },
+  {
+   "judul": "Kajian Umum Bogor Bertauhid",
+   "pemateri": "Ustadz Sofyan Chalid Ruray, Lc",
+   "lokasi": "Masjid Alumni IPB",
+   "alamat": "Jl. Cidangiang, Kota Bogor (samping Botani Square)",
+   "kota": "Bogor",
+   "tanggal": "2026-12-14",
+   "mulai": "13:00",
+   "selesai": "",
+   "kategori": "Kajian Tematik",
+   "deskripsi": "Jadwal kajian Bogor Bertauhid, kajian umum ikhwan dan akhwat.",
+   "online": false,
+   "tautan": "",
+   "sumber": [
+    "https://majlis.id/events/ddeff6f1-3f3b-4a99-87e8-ce92ed645c2e"
+   ],
+   "terakhir_terlihat": "2026-12-07",
+   "confidence": "sedang"
+  },
+  {
+   "judul": "Kajian Akhwat Bogor Bertauhid",
+   "pemateri": "Ustadz Ruslan Nurhadi, Lc",
+   "lokasi": "Masjid Alumni IPB",
+   "alamat": "Jl. Cidangiang, Kota Bogor (samping Botani Square)",
+   "kota": "Bogor",
+   "tanggal": "2026-12-17",
+   "mulai": "09:00",
+   "selesai": "",
+   "kategori": "Kajian Muslimah",
+   "deskripsi": "Jadwal kajian Bogor Bertauhid, kajian akhwat.",
+   "online": false,
+   "tautan": "",
+   "sumber": [
+    "https://majlis.id/events/ce3c9d00-b20d-4fec-b500-1ec4ac4ae349"
+   ],
+   "terakhir_terlihat": "2026-12-07",
+   "confidence": "sedang"
+  },
+  {
+   "judul": "Kajian Dhuha - Kitab Fiqih Muyassar",
+   "pemateri": "Ustadz Abu Bakar Al Akhdhory, Lc, M.Pd",
+   "lokasi": "Masjid Al Jannah Graha Cilebut Cluster",
+   "alamat": "Graha Cilebut Cluster, Cilebut Timur, Sukaraja, Kabupaten Bogor",
+   "kota": "Bogor",
+   "tanggal": "2026-12-19",
+   "mulai": "09:00",
+   "selesai": "",
+   "kategori": "Kajian Kitab",
+   "deskripsi": "Kajian rutin akhir pekan (Sabtu pukul 09.00); tanggal 19 Des 2026 menurut agregator kajiansunnah.info.",
+   "online": false,
+   "tautan": "",
+   "sumber": [
+    "https://kajiansunnah.info/kajian/kitab-fiqih-muyassar-ustadz-abu-bakar-al-akhdhory-lc-m-pd-2/",
+    "https://t.me/s/jadwalkajianID/387727"
+   ],
+   "terakhir_terlihat": "2026-12-04",
+   "confidence": "sedang"
+  },
+  {
+   "judul": "Kajian Spesial Forum Sahabat Ukhuwah - Untuk Hati yang Hampir Menyerah",
+   "pemateri": "Ustadz H. Dede Ahmad Muhtarom, M.Pd.",
+   "lokasi": "Aula Kecamatan Bogor Timur",
+   "alamat": "Jl. Raya Pajajaran No.16, RT.03/RW.04, Baranangsiang, Kec. Bogor Timur, Kota Bogor 16143",
+   "kota": "Bogor",
+   "tanggal": "2026-12-20",
+   "mulai": "08:30",
+   "selesai": "",
+   "kategori": "Kajian Tematik",
+   "deskripsi": "Kajian umum ikhwan dan akhwat (satu sumber agregator).",
+   "online": false,
+   "tautan": "",
+   "sumber": [
+    "https://majlis.id/events/65a48f69-dea6-42fd-a609-f186c8a4a9e7"
+   ],
+   "terakhir_terlihat": "2026-12-07",
    "confidence": "sedang"
   }
  ]
