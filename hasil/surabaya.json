@@ -1,6 +1,6 @@
 {
  "kota": "Surabaya",
- "dicek": "2026-12-02",
+ "dicek": "2026-12-08",
  "kajian": [
   {
    "judul": "Kitab Bulughul Maram",
@@ -30,14 +30,14 @@
    "mulai": "18:15",
    "selesai": "",
    "kategori": "Aqidah",
-   "deskripsi": "Kajian rutin Surabaya Mengaji setiap Selasa ba'da Maghrib; diumumkan LIBUR pada pekan 1 Des 2026 karena ustadz berhalangan.",
+   "deskripsi": "Kajian rutin Surabaya Mengaji setiap Selasa ba'da Maghrib (pertemuan ke-66 pada 8 Des 2026), gratis untuk umum.",
    "sumber": [
+    "https://t.me/surabayamengaji/45242",
     "https://t.me/surabayamengaji/45116",
     "https://t.me/surabayamengaji/44987",
-    "https://t.me/surabayamengaji/44857",
-    "https://t.me/s/surabayamengaji"
+    "https://t.me/surabayamengaji/44857"
    ],
-   "terakhir_terlihat": "2026-11-29",
+   "terakhir_terlihat": "2026-12-07",
    "confidence": "sedang"
   },
   {
@@ -50,14 +50,14 @@
    "mulai": "15:30",
    "selesai": "",
    "kategori": "Kajian Muslimah",
-   "deskripsi": "Rutin setiap Ahad sore khusus muslimah, diselenggarakan Surabaya Mengaji (hadits ke-48 pada 15 Nov 2026).",
+   "deskripsi": "Rutin setiap Ahad sore khusus muslimah, diselenggarakan Surabaya Mengaji (hadits ke-50 pada 6 Des 2026).",
    "sumber": [
+    "https://t.me/surabayamengaji/45205",
     "https://t.me/surabayamengaji/45097",
     "https://t.me/surabayamengaji/44949",
-    "https://t.me/surabayamengaji/44836",
-    "https://t.me/s/surabayamengaji"
+    "https://t.me/surabayamengaji/44836"
    ],
-   "terakhir_terlihat": "2026-11-28",
+   "terakhir_terlihat": "2026-12-05",
    "confidence": "sedang"
   },
   {
@@ -72,10 +72,11 @@
    "kategori": "Hadits",
    "deskripsi": "Rabu ba'da Maghrib; Kitab Arba'in Nawawi setiap Rabu ganjil dan Kitab Qowa'idul Arba' setiap Rabu genap, gratis untuk umum.",
    "sumber": [
+    "https://t.me/surabayamengaji/45254",
     "https://t.me/surabayamengaji/45132",
     "https://t.me/surabayamengaji/45002"
    ],
-   "terakhir_terlihat": "2026-11-30",
+   "terakhir_terlihat": "2026-12-07",
    "confidence": "sedang"
   },
   {
@@ -106,13 +107,14 @@
    "mulai": "05:00",
    "selesai": "",
    "kategori": "Hadits",
-   "deskripsi": "Sabtu ba'da Shubuh; tercantum di jadwal Surabaya Mengaji dua Sabtu berturut-turut (21 & 28 Nov 2026), tanpa keterangan 'rutin' — cek sebelum datang.",
+   "deskripsi": "Sabtu ba'da Shubuh; tercantum di jadwal Surabaya Mengaji tiga Sabtu berturut-turut (21, 28 Nov & 5 Des 2026), tanpa keterangan 'rutin' — cek sebelum datang.",
    "sumber": [
+    "https://t.me/surabayamengaji/45197",
     "https://t.me/surabayamengaji/45082",
     "https://t.me/surabayamengaji/44943"
    ],
-   "terakhir_terlihat": "2026-11-27",
-   "confidence": "rendah"
+   "terakhir_terlihat": "2026-12-04",
+   "confidence": "sedang"
   },
   {
    "judul": "100 Hadis Tentang Tauhid",
@@ -135,43 +137,42 @@
  ],
  "agenda": [
   {
-   "judul": "Zikir Dengan Tasbih, Emang Boleh? — Serba-serbi Doa dan Dzikir (Fiqhul Ad'iyah wal Adzkar)",
-   "pemateri": "Ustadz Muhammad Azhari, Lc., M.A.",
-   "lokasi": "Masjid Assalam Purimas",
-   "alamat": "Jl. Jimbaran No. 2A, Purimas, Gunung Anyar, Surabaya",
+   "judul": "Kesyirikan Sekarang Lebih Parah Daripada Dahulu (Bag. 2) — Kitab Qowa'idul Arba'",
+   "pemateri": "Ustadz Gemma Ilhamy, M.Pd.I.",
+   "lokasi": "Masjid Jami' Makkah",
+   "alamat": "Jl. Bendul Merisi Tengah No. 52, Surabaya",
    "kota": "Surabaya",
-   "tanggal": "2026-12-03",
+   "tanggal": "2026-12-09",
    "mulai": "18:15",
    "selesai": "",
    "kategori": "Kajian Tematik",
-   "deskripsi": "Kajian rutin Surabaya Mengaji setiap Kamis pekan ke-1 & ke-3, Kamis ba'da Maghrib.",
+   "deskripsi": "Kajian rutin Surabaya Mengaji setiap Rabu genap (pertemuan ke-28), Rabu ba'da Maghrib, gratis untuk umum.",
    "online": false,
    "tautan": "",
    "sumber": [
-    "https://t.me/surabayamengaji/45145"
+    "https://t.me/surabayamengaji/45254"
    ],
-   "terakhir_terlihat": "2026-12-02",
+   "terakhir_terlihat": "2026-12-07",
    "confidence": "tinggi"
   },
   {
-   "judul": "Kajian Anak: Anak-anak Shalih di Sekitar Nabi (Bag. 11) — Sa'id bin al Ash",
-   "pemateri": "Ustadz Zakariya Rizky, S.Ag., Lc.",
-   "lokasi": "Masjid Ibrahim Bin Muhammad",
-   "alamat": "Jl. Semolowaru Bahari II No. 9, Kompleks Rumdis TNI AL Semolowaru Bahari, Surabaya",
+   "judul": "Islam Itu Agamaku: Begini Sikapku di Tengah Ramainya Akhir Tahun",
+   "pemateri": "Ustadz Ega Abu Fahd, Lc.",
+   "lokasi": "Zoom",
+   "alamat": "",
    "kota": "Surabaya",
-   "tanggal": "2026-12-06",
-   "mulai": "08:00",
-   "selesai": "",
-   "kategori": "Kajian Anak",
-   "deskripsi": "Kajian anak rutin Ahad pertama (usia 4–10 tahun) oleh MT Yaa Bunayya bersama Surabaya Mengaji.",
-   "online": false,
-   "tautan": "https://ysmo.link/kajiananak67",
+   "tanggal": "2026-12-20",
+   "mulai": "20:00",
+   "selesai": "21:30",
+   "kategori": "Kajian Online",
+   "deskripsi": "Kajian tematik online gratis Surabaya Mengaji via Zoom; link dibagikan di komunitas WhatsApp setelah mendaftar.",
+   "online": true,
+   "tautan": "https://ysmo.link/mabar11",
    "sumber": [
-    "https://t.me/surabayamengaji/45139",
-    "https://t.me/surabayamengaji/45043",
-    "https://t.me/s/surabayamengaji"
+    "https://t.me/surabayamengaji/45217",
+    "https://t.me/surabayamengaji/45194"
    ],
-   "terakhir_terlihat": "2026-12-01",
+   "terakhir_terlihat": "2026-12-05",
    "confidence": "tinggi"
   }
  ]

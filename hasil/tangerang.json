@@ -1,6 +1,6 @@
 {
  "kota": "Tangerang",
- "dicek": "2026-12-02",
+ "dicek": "2026-12-08",
  "kajian": [
   {
    "judul": "Tanbihat 'ala Ahkamin Takhtashshu Bil Mu'minat",
@@ -80,15 +80,15 @@
    "mulai": "18:15",
    "selesai": "",
    "kategori": "Fiqih",
-   "deskripsi": "Kajian kitab fiqih setiap Selasa ba'da sholat Maghrib (tercantum lagi di rekap Selasa 1 Des 2026).",
+   "deskripsi": "Kajian kitab fiqih setiap Selasa malam Rabu ba'da sholat Maghrib; pengumuman 8 Des 2026 menyebut kitab Qaulul Mubiin fii Akhtha'il Mushalliin, sedangkan kajiansunnah.info menulis Al-Fiqh Al-Muyassar.",
    "sumber": [
+    "https://t.me/jadwalkajianID/388154",
+    "https://kajiansunnah.info/kajian/al-fiqh-al-muyassar-kajian-kitab-ustadz-agil-pradana-lc/",
     "https://t.me/jadwalkajianID/387250",
-    "https://t.me/jadwalkajianID/386238",
-    "https://t.me/jadwalkajianID/385259",
-    "https://t.me/s/jadwalkajianID"
+    "https://t.me/jadwalkajianID/386238"
    ],
-   "terakhir_terlihat": "2026-12-01",
-   "confidence": "sedang"
+   "terakhir_terlihat": "2026-12-07",
+   "confidence": "tinggi"
   },
   {
    "judul": "Kajian Kitab Rutin Jum'at (Kitab Tauhid)",
@@ -102,11 +102,12 @@
    "kategori": "Aqidah",
    "deskripsi": "Kajian kitab rutin setiap Jum'at ba'da Maghrib untuk umum ikhwan & akhwat, kitab Tauhid karya Syaikh Shalih bin Fauzan al-Fauzan.",
    "sumber": [
+    "https://t.me/jadwalkajianID/387626",
     "https://t.me/jadwalkajianID/386658",
     "https://t.me/jadwalkajianID/385677",
     "https://t.me/s/jadwalkajianID"
    ],
-   "terakhir_terlihat": "2026-11-26",
+   "terakhir_terlihat": "2026-12-03",
    "confidence": "sedang"
   },
   {
@@ -294,10 +295,11 @@
    "kategori": "Aqidah",
    "deskripsi": "Kajian rutin Jum'at ba'da Maghrib, terbuka untuk umum ikhwan & akhwat.",
    "sumber": [
+    "https://t.me/jadwalkajianID/387625",
     "https://t.me/jadwalkajianID/386656",
     "https://t.me/jadwalkajianID/385673"
    ],
-   "terakhir_terlihat": "2026-11-26",
+   "terakhir_terlihat": "2026-12-03",
    "confidence": "sedang"
   },
   {
@@ -312,9 +314,10 @@
    "kategori": "Aqidah",
    "deskripsi": "Kajian rutin bedah kitab Syarhus Sunnah (prinsip dasar manhaj Ahlusunnah wal Jamaah), Jum'at ba'da Maghrib.",
    "sumber": [
+    "https://t.me/jadwalkajianID/387629",
     "https://t.me/jadwalkajianID/385675"
    ],
-   "terakhir_terlihat": "2026-11-19",
+   "terakhir_terlihat": "2026-12-03",
    "confidence": "sedang"
   },
   {
@@ -440,163 +443,100 @@
    ],
    "terakhir_terlihat": "2026-11-29",
    "confidence": "rendah"
+  },
+  {
+   "judul": "Kajian Rutin Khusus Akhwat: Fikih Asma'ul Husna",
+   "pemateri": "Ustadz Hamdi Solah Al Bakry, Lc.",
+   "lokasi": "Masjid Ar Rahman Discovery Lumina",
+   "alamat": "Discovery Lumina, Bintaro (Parigi, Pondok Aren), Tangerang Selatan",
+   "kota": "Tangerang",
+   "hari": 2,
+   "mulai": "09:30",
+   "selesai": "",
+   "kategori": "Muslimah",
+   "deskripsi": "Kajian rutin khusus akhwat MT Nurul Athifa, Selasa 09.30–selesai (pertemuan ke-36 pada 8 Des 2026); parkir terbatas di blok J.",
+   "sumber": [
+    "https://t.me/jadwalkajianID/388157",
+    "https://kajiansunnah.info/kajian/fikih-asmaul-husna-nama-allah-al-hamid-pertemuan-ke-36-ustadz-hamdi-solah-al-bakry-lc/"
+   ],
+   "terakhir_terlihat": "2026-12-07",
+   "confidence": "sedang"
+  },
+  {
+   "judul": "Kajian Rutin Muslimah MT Al Kautsar: Kitab Rintangan Setelah Kematian",
+   "pemateri": "Ustadz Jajang Ibnu Hajar",
+   "lokasi": "Musholla Ar Raudhah",
+   "alamat": "Belakang Pendopo Islamic, Kelapa Dua, Tangerang",
+   "kota": "Tangerang",
+   "hari": 2,
+   "mulai": "09:00",
+   "selesai": "11:00",
+   "kategori": "Muslimah",
+   "deskripsi": "Kajian rutin muslimah MT Al Kautsar (diumumkan untuk Selasa 8 Des 2026, Bab 7); baru terlihat sekali — cek sebelum datang.",
+   "sumber": [
+    "https://t.me/jadwalkajianID/388155",
+    "https://kajiansunnah.info/kajian/para-penghuni-neraka-bab-vii-buku-rintangan-setelah-kematian-ustadz-jajang-ibnu-hajar/"
+   ],
+   "terakhir_terlihat": "2026-12-07",
+   "confidence": "rendah"
+  },
+  {
+   "judul": "Kajian Rutin MT Al Khansa (Khusus Akhwat): Kitab Al Adab Al Mufrad",
+   "pemateri": "Ustadz Jajang Ibnu Hajar",
+   "lokasi": "Musholah Baiti Jannati",
+   "alamat": "Kompleks Baitti Jannati, Islamic Village, Tangerang",
+   "kota": "Tangerang",
+   "hari": 1,
+   "mulai": "09:00",
+   "selesai": "11:00",
+   "kategori": "Muslimah",
+   "deskripsi": "Kajian rutin MT Al Khansa khusus akhwat (diumumkan untuk Senin 7 Des 2026); hari Senin baru terlihat sekali — cek sebelum datang.",
+   "sumber": [
+    "https://t.me/jadwalkajianID/388067"
+   ],
+   "terakhir_terlihat": "2026-12-06",
+   "confidence": "rendah"
   }
  ],
  "agenda": [
   {
-   "judul": "Bahasan Kitab 40 Karakteristik Mereka yang Dicintai Allah",
-   "pemateri": "Ustadz Subhan Bawazier",
-   "lokasi": "Masjid At-Tawwaab (Al-Bayan Islamic School)",
-   "alamat": "Jl. Basoka Raya No. 96, Larangan Indah, Kota Tangerang",
-   "kota": "Tangerang",
-   "tanggal": "2026-12-02",
-   "mulai": "08:30",
-   "selesai": "",
-   "kategori": "Kajian Tematik",
-   "deskripsi": "Rabu pagi 08.30–selesai di Masjid At Tawwaab Larangan Indah.",
-   "online": false,
-   "tautan": "",
-   "sumber": [
-    "https://kajiansunnah.info/kajian/bahasan-kitab-40-karakteristik-mereka-yang-dicintai-allah-ustadz-subhan-bawazier/"
-   ],
-   "terakhir_terlihat": "2026-12-02",
-   "confidence": "sedang"
-  },
-  {
-   "judul": "Aqidah Ath-Thohawiyah (Pertemuan ke-1) — Kajian Rabu Dhuha",
-   "pemateri": "Ustadz Fachrudin Nu'man, Lc., M.Pd.",
-   "lokasi": "Masjid Jami' Utsman bin Affan",
-   "alamat": "Jl. Murjaya, Jurangmangu Barat, Pd. Aren, Tangerang Selatan",
-   "kota": "Tangerang",
-   "tanggal": "2026-12-02",
-   "mulai": "09:00",
-   "selesai": "",
-   "kategori": "Aqidah",
-   "deskripsi": "Kajian Rabu Dhuha MT Baaburrahmah untuk ikhwan & akhwat, pertemuan pertama kitab Aqidah Ath-Thohawiyah.",
-   "online": false,
-   "tautan": "",
-   "sumber": [
-    "https://t.me/jadwalkajianID/387321",
-    "https://kajiansunnah.info/kajian/pembahasan-kitab-aqidah-ath-thohawiyah-pertemuan-ke-1-ustadz-dr-hc-fachruddin-numan-lc-m-pd/"
-   ],
-   "terakhir_terlihat": "2026-12-01",
-   "confidence": "sedang"
-  },
-  {
-   "judul": "At-Taqshir Fit Tarbiyah: Bab Terlalu Pelit & Kikir Terhadap Anak",
-   "pemateri": "Ustadz Abu Salma Muhammad",
-   "lokasi": "Masjid Al Hakim",
-   "alamat": "Komplek Kehakiman, Tanah Tinggi, Kec. Tangerang, Kota Tangerang",
-   "kota": "Tangerang",
-   "tanggal": "2026-12-02",
-   "mulai": "09:30",
-   "selesai": "",
-   "kategori": "Parenting",
-   "deskripsi": "Kajian rutin bulanan kitab At-Taqshir Fit Tarbiyah (Kesalahan di Dalam Mendidik Anak) karya Syaikh Muhammad Ibrahim Al-Hamd.",
-   "online": false,
-   "tautan": "https://linktr.ee/kajianshafwan",
-   "sumber": [
-    "https://t.me/jadwalkajianID/387319",
-    "https://kajiansunnah.info/kajian/kitab-at-taqshir-fit-tarbiyah-bab-terlalu-pelit-kikir-terhadap-anak-karya-syaikh-muhammad-ibrahim-al-hamd-ustadz-abu-salma-muhammad/"
-   ],
-   "terakhir_terlihat": "2026-12-01",
-   "confidence": "sedang"
-  },
-  {
-   "judul": "Al-Mulakhos Syarah Kitab Tauhid",
-   "pemateri": "Ustadz Abu Yahya Badrusalam, Lc.",
+   "judul": "Muslimah & Wirausaha (Kajian Selasa Dhuha Khusus Akhwat)",
+   "pemateri": "Ustadzah Ummu Ihsan Choiriyah",
    "lokasi": "Masjid Al Ukhuwah BSD",
-   "alamat": "Jl. Raya Cisauk Lapan, Sampora, Kec. Cisauk, Kabupaten Tangerang",
+   "alamat": "Sampora, Cisauk",
    "kota": "Tangerang",
-   "tanggal": "2026-12-02",
-   "mulai": "09:30",
-   "selesai": "",
-   "kategori": "Aqidah",
-   "deskripsi": "Kajian Rabu pagi terbuka untuk ikhwan dan akhwat.",
+   "tanggal": "2026-12-08",
+   "mulai": "09:00",
+   "selesai": "11:00",
+   "kategori": "Kajian Muslimah",
+   "deskripsi": "Kajian Selasa Dhuha khusus akhwat; jam 09.00–11.00 dari kajiansunnah.info (post Telegram tidak menyebut jam).",
    "online": false,
    "tautan": "",
    "sumber": [
-    "https://t.me/jadwalkajianID/387325",
-    "https://kajiansunnah.info/kajian/al-mulakhos-syarah-kitab-tauhid-karya-syaikh-shalih-bin-fauzan-bin-abdullah-al-fauzan-ustadz-abu-yahya-badru-salam-lc/"
+    "https://kajiansunnah.info/kajian/muslimah-wirausaha-ustadzah-ummu-ihsan-choiriyah/",
+    "https://t.me/jadwalkajianID/388159"
    ],
-   "terakhir_terlihat": "2026-12-01",
+   "terakhir_terlihat": "2026-12-07",
    "confidence": "sedang"
   },
   {
-   "judul": "Hukum Syarikah (Perkongsian), Lanjutan Bagian 2 — Kitab Fiqih Praktis Madzhab Syafi'i (Matan Abu Syuja)",
-   "pemateri": "Ustadz Erwandi Tarmizi",
-   "lokasi": "Masjid Al Barkah Sawah Baru",
-   "alamat": "Ciputat",
+   "judul": "Muslimah Hebat di Tengah Umat",
+   "pemateri": "Ustadzah Ummu Ihsan Choiriyah",
+   "lokasi": "Masjid As-Sunnah VCM",
+   "alamat": "Komplek Villa Cinere Mas, Jl. Matahari Raya - Gelagah, Pisangan, Ciputat Timur, Tangerang Selatan",
    "kota": "Tangerang",
-   "tanggal": "2026-12-02",
-   "mulai": "09:30",
-   "selesai": "",
-   "kategori": "Fiqih",
-   "deskripsi": "Rabu pagi 09.30–selesai di Masjid Al Barkah Sawah Baru, Ciputat.",
+   "tanggal": "2026-12-08",
+   "mulai": "13:00",
+   "selesai": "14:30",
+   "kategori": "Kajian Muslimah",
+   "deskripsi": "Kajian khusus muslimah rutin setiap Selasa ke-2, diselenggarakan DKM Masjid As Sunnah VCM & MT Muslimah Mengaji.",
    "online": false,
    "tautan": "",
    "sumber": [
-    "https://kajiansunnah.info/kajian/hukum-syarikah-perkongsian-lanjutan-pembahasan-bagian-2-kitab-fiqih-praktis-madzhab-syafii-matan-abu-syuja-ustadz-dr-erwandi-tarmizi-m-a/"
+    "https://t.me/jadwalkajianID/388158",
+    "https://kajiansunnah.info/kajian/muslimah-hebat-di-tengah-umat-ustadzah-ummu-ihsan-choiriyah/"
    ],
-   "terakhir_terlihat": "2026-12-02",
-   "confidence": "sedang"
-  },
-  {
-   "judul": "Fiqih Do'a dan Dzikir, Pertemuan ke-46: Tempat-Tempat yang Ditekankan Padanya Alhamdu (Pujian)",
-   "pemateri": "Ustadz Ahmad Ali Rozaq, Lc.",
-   "lokasi": "Masjid Jami' Al-Jihad, Ciledug",
-   "alamat": "",
-   "kota": "Tangerang",
-   "tanggal": "2026-12-02",
-   "mulai": "18:15",
-   "selesai": "",
-   "kategori": "Kajian Tematik",
-   "deskripsi": "Info kajian BITV untuk umum, Rabu ba'da Maghrib; kitab Adz-Zikr wa Ad-Du'a karya Syaikh Abdurrazaq al-Badr.",
-   "online": false,
-   "tautan": "",
-   "sumber": [
-    "https://t.me/jadwalkajianID/387320",
-    "https://kajiansunnah.info/kajian/kitab-fiqih-doa-dan-dzikir-adz-zikr-wa-ad-dua-fi-ad-dzhoi-al-kitab-wa-assunnah-karya-syaikh-prof-dr-abdurrazaq-bin-abdul-muhsin-al-badr-pertemuan-ke-46-tempat-tempat-yang-ditekankan-padanya/"
-   ],
-   "terakhir_terlihat": "2026-12-01",
-   "confidence": "sedang"
-  },
-  {
-   "judul": "Sandal Rasulullah ﷺ (Bab ke-11) — Kitab Asy-Syamaail Al-Muhammadiyyah",
-   "pemateri": "Ustadz Afdhallul Ziqri",
-   "lokasi": "Masjid Al Barkah Sawah Baru",
-   "alamat": "Ciputat",
-   "kota": "Tangerang",
-   "tanggal": "2026-12-02",
-   "mulai": "18:15",
-   "selesai": "",
-   "kategori": "Sirah",
-   "deskripsi": "Rabu ba'da Maghrib–selesai di Masjid Al Barkah Sawah Baru, Ciputat.",
-   "online": false,
-   "tautan": "",
-   "sumber": [
-    "https://kajiansunnah.info/kajian/sandal-rasulullah-%ef%b7%ba-pembahasan-bab-ke-11-kitab-asy-syamaail-al-muhammadiyyah-karya-abu-isa-muhammad-bin-isa-at-tirmidzi-ustadz-afdhallul-ziqri-lc/"
-   ],
-   "terakhir_terlihat": "2026-12-02",
-   "confidence": "sedang"
-  },
-  {
-   "judul": "Kedudukan Sunnah dalam Islam",
-   "pemateri": "Ustadz Muhammad Nur Syamsul Qamar",
-   "lokasi": "Masjid Al Barkah Sawah Baru",
-   "alamat": "Ciputat",
-   "kota": "Tangerang",
-   "tanggal": "2026-12-05",
-   "mulai": "18:15",
-   "selesai": "",
-   "kategori": "Kajian Tematik",
-   "deskripsi": "Ba'da Maghrib – selesai.",
-   "online": false,
-   "tautan": "",
-   "sumber": [
-    "https://kajiansunnah.info/kajian/kedudukan-sunnah-dalam-islam-ustadz-muhammad-nur-syamsul-qamar-lc/"
-   ],
-   "terakhir_terlihat": "2026-12-02",
+   "terakhir_terlihat": "2026-12-07",
    "confidence": "sedang"
   }
  ]
