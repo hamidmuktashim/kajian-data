@@ -126,3 +126,11 @@ https://t.me/s/surabayamengaji — hidup dan aktif (242 post 23 Nov–7 Des 2026
 https://kajiansunnah.info/kota/kota-tangerang/ , /kota/kota-tangerang-selatan/ , /kota/kabupaten-tangerang/ — hidup, hanya memuat kajian bertanggal hari ini (8 Des 2026); dipakai sebagai sumber kedua (2026-12-08)
 https://jadwalkajian.com/jadwal-kajian/tangerang/ dan /surabaya/ , https://masjidrayabintarojaya.org — tidak dicoba (masih dalam masa jeda sampai 2026-12-26) (2026-12-08)
 Pencarian web umum Tangerang Selatan/Surabaya — hanya berita Ramadan, jadwal sholat/imsakiyah & kegiatan ormas; tidak ada jadwal kajian rutin berhari+jam+lokasi yang baru (2026-12-08)
+https://t.me/s/jadwalkajianID — hidup; riwayat `?before=` terbaca mundur sampai 2 Des 2026 (45 halaman, 616 post, 129 tanpa teks) lalu melompat ke arsip 2021; semua post "<< BANDUNG >>", "<< PASAR SENEN >>" dan "<< BENDUNGAN HILIR >>" hanya poster tanpa teks (tidak diambil) (2026-12-09)
+https://masjidcutmeutia.com/pengajian-tri-in-one/ — halaman verifikasi bot (tidak dilewati) (2026-12-09); entri Pengajian Tri In One tidak terverifikasi ulang sejak 2026-12-03
+https://islamdownload.net/125275-kajian-sunnah-salafi-cimahi-bandung-barat.html — hidup, tapi terbit 2016-07-27 / diubah 2020-10-28; entri Masjid Agung Cimahi ternyata salah judul ("khusus wanita" milik masjid lain di halaman itu) dan datanya >24 bulan → dikeluarkan dari kajian.json (2026-12-09), tidak perlu dicek ulang
+https://www.alhijrahbandung.com/p/jadwal-kajian.html — hidup, jadwal Manglayang tidak berubah; "Kajian Cimahi" masih tanpa nama tempat (2026-12-09)
+https://kajiansunnah.info/kota/jakarta-pusat/ — hidup, hanya memuat 3 kajian bertanggal 9 Des 2026 (2026-12-09)
+https://majlis.id/events — hidup, halaman 1 (12 dari 76 agenda 9 Des) tanpa acara Jakarta Pusat/Utara/Kab. Bandung (2026-12-09)
+https://istiqlal.or.id , https://masjid-sundakelapa.id , https://sunnah.me , https://tarbiyahsunnah.com , https://kajiansunnahbandung.web.id , https://daaralatsarindonesia.com — tidak dicoba (masih dalam masa jeda sampai 2026-12-12 s.d. 2027-01-02) (2026-12-09)
+Pencarian web umum Cimahi/Soreang/Cileunyi/Jakarta Pusat/Jakarta Utara — hanya jurnal, berita Ramadan & jadwal sholat/imsakiyah; tidak ada jadwal kajian rutin berhari+jam+lokasi yang baru (2026-12-09)

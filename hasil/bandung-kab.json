@@ -1,6 +1,6 @@
 {
  "kota": "Bandung",
- "dicek": "2026-12-03",
+ "dicek": "2026-12-09",
  "kajian": [
   {
    "judul": "Kajian Kitab Syama'il Muhammadiyah",
@@ -88,7 +88,7 @@
    "confidence": "rendah"
   },
   {
-   "judul": "Kajian Khusus Wanita Ba'da Ashar",
+   "judul": "Kajian Tematik Ahad Ba'da Ashar",
    "pemateri": "Bergantian mingguan: Ust. Zainal Abidin Syamsuddin, Ust. Resa Gunarsa, Ust. Abu Abdul Aziz Muhtarom, dll.",
    "lokasi": "Masjid Agung Cimahi",
    "alamat": "Alun-alun Kota Cimahi",
@@ -96,13 +96,13 @@
    "hari": 7,
    "mulai": "15:30",
    "selesai": "",
-   "kategori": "Majelis Taklim",
-   "deskripsi": "Kajian rutin khusus wanita ba'da Ashar hingga menjelang Maghrib setiap Ahad, pemateri dan tema bergantian tiap pekan; dikonfirmasi masih berjalan saat verifikasi ulang.",
+   "kategori": "Kajian Tematik",
+   "deskripsi": "Setiap hari Ahad ba'da Ashar – menjelang Maghrib; tema & narasumber bergantian setiap pekan (halaman sumber terakhir diubah 2020-10-28).",
    "sumber": [
     "https://islamdownload.net/125275-kajian-sunnah-salafi-cimahi-bandung-barat.html"
    ],
-   "terakhir_terlihat": "2026-09-28",
-   "confidence": "sedang"
+   "terakhir_terlihat": "2020-10-28",
+   "confidence": "rendah"
   },
   {
    "judul": "Kajian Tafsir Taisir Al-Karim Ar-Rahman",
@@ -118,7 +118,7 @@
    "sumber": [
     "https://www.alhijrahbandung.com/p/jadwal-kajian.html"
    ],
-   "terakhir_terlihat": "2026-12-03",
+   "terakhir_terlihat": "2026-12-09",
    "confidence": "tinggi"
   },
   {
@@ -135,7 +135,7 @@
    "sumber": [
     "https://www.alhijrahbandung.com/p/jadwal-kajian.html"
    ],
-   "terakhir_terlihat": "2026-12-03",
+   "terakhir_terlihat": "2026-12-09",
    "confidence": "tinggi"
   },
   {
@@ -152,7 +152,7 @@
    "sumber": [
     "https://www.alhijrahbandung.com/p/jadwal-kajian.html"
    ],
-   "terakhir_terlihat": "2026-12-03",
+   "terakhir_terlihat": "2026-12-09",
    "confidence": "tinggi"
   },
   {
@@ -169,7 +169,7 @@
    "sumber": [
     "https://www.alhijrahbandung.com/p/jadwal-kajian.html"
    ],
-   "terakhir_terlihat": "2026-12-03",
+   "terakhir_terlihat": "2026-12-09",
    "confidence": "tinggi"
   },
   {
@@ -186,7 +186,7 @@
    "sumber": [
     "https://www.alhijrahbandung.com/p/jadwal-kajian.html"
    ],
-   "terakhir_terlihat": "2026-12-03",
+   "terakhir_terlihat": "2026-12-09",
    "confidence": "tinggi"
   },
   {
@@ -203,7 +203,7 @@
    "sumber": [
     "https://www.alhijrahbandung.com/p/jadwal-kajian.html"
    ],
-   "terakhir_terlihat": "2026-12-03",
+   "terakhir_terlihat": "2026-12-09",
    "confidence": "tinggi"
   },
   {
@@ -220,7 +220,7 @@
    "sumber": [
     "https://www.alhijrahbandung.com/p/jadwal-kajian.html"
    ],
-   "terakhir_terlihat": "2026-12-03",
+   "terakhir_terlihat": "2026-12-09",
    "confidence": "tinggi"
   },
   {
@@ -237,7 +237,7 @@
    "sumber": [
     "https://www.alhijrahbandung.com/p/jadwal-kajian.html"
    ],
-   "terakhir_terlihat": "2026-12-03",
+   "terakhir_terlihat": "2026-12-09",
    "confidence": "tinggi"
   },
   {
@@ -254,7 +254,7 @@
    "sumber": [
     "https://www.alhijrahbandung.com/p/jadwal-kajian.html"
    ],
-   "terakhir_terlihat": "2026-12-03",
+   "terakhir_terlihat": "2026-12-09",
    "confidence": "tinggi"
   },
   {
