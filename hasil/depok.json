@@ -1,6 +1,6 @@
 {
  "kota": "Depok",
- "dicek": "2026-12-04",
+ "dicek": "2026-12-10",
  "kajian": [
   {
    "judul": "Kajian Muslimah Kamis",
@@ -16,7 +16,7 @@
    "sumber": [
     "https://www.masjidarrahim.org/p/jadwal-kegiatan-rutin-masjid-ar-rahim.html"
    ],
-   "terakhir_terlihat": "2026-12-04",
+   "terakhir_terlihat": "2026-12-10",
    "confidence": "tinggi"
   },
   {
@@ -33,7 +33,7 @@
    "sumber": [
     "https://www.masjidarrahim.org/p/jadwal-kegiatan-rutin-masjid-ar-rahim.html"
    ],
-   "terakhir_terlihat": "2026-12-04",
+   "terakhir_terlihat": "2026-12-10",
    "confidence": "tinggi"
   },
   {
@@ -50,7 +50,7 @@
    "sumber": [
     "https://www.masjidarrahim.org/p/jadwal-kegiatan-rutin-masjid-ar-rahim.html"
    ],
-   "terakhir_terlihat": "2026-12-04",
+   "terakhir_terlihat": "2026-12-10",
    "confidence": "tinggi"
   },
   {
@@ -67,7 +67,7 @@
    "sumber": [
     "https://www.masjidarrahim.org/p/jadwal-kegiatan-rutin-masjid-ar-rahim.html"
    ],
-   "terakhir_terlihat": "2026-12-04",
+   "terakhir_terlihat": "2026-12-10",
    "confidence": "tinggi"
   },
   {
@@ -84,7 +84,7 @@
    "sumber": [
     "https://www.masjidarrahim.org/p/jadwal-kegiatan-rutin-masjid-ar-rahim.html"
    ],
-   "terakhir_terlihat": "2026-12-04",
+   "terakhir_terlihat": "2026-12-10",
    "confidence": "tinggi"
   },
   {
@@ -101,7 +101,7 @@
    "sumber": [
     "https://masjidalihsanpermatadepok.com/kegiatan/kajian.html"
    ],
-   "terakhir_terlihat": "2026-12-04",
+   "terakhir_terlihat": "2026-12-10",
    "confidence": "tinggi"
   },
   {
@@ -286,11 +286,12 @@
    "mulai": "09:30",
    "selesai": "11:00",
    "kategori": "Kajian Kitab",
-   "deskripsi": "Kajian rutin untuk umum, disiarkan di YouTube MT Ash Shalihah.",
+   "deskripsi": "Kajian rutin untuk umum, disiarkan di YouTube MT Ash Shalihah. Senin 7 Des 2026 jam & tempat sama diisi Ustadz Dr. Fauzi Hamid Batulthana (tema lain) — pemateri bisa berganti.",
    "sumber": [
+    "https://t.me/jadwalkajianID/388113",
     "https://t.me/s/jadwalkajianID"
    ],
-   "terakhir_terlihat": "2026-10-05",
+   "terakhir_terlihat": "2026-12-07",
    "confidence": "sedang"
   },
   {
@@ -340,12 +341,12 @@
    "kategori": "Kajian",
    "deskripsi": "\"Ba'da Maghrib - Selesai\". Pemateri & kitab bergantian tiap pekan; pola pekanan disimpulkan dari daftar kajian resmi masjid (Mei–Nov 2026).",
    "sumber": [
+    "https://t.me/jadwalkajianID/388220",
     "https://t.me/jadwalkajianID/387211",
     "https://t.me/jadwalkajianID/386268",
-    "https://www.miasdepok.com/kajian",
-    "https://t.me/jadwalkajianID/385283"
+    "https://www.miasdepok.com/kajian"
    ],
-   "terakhir_terlihat": "2026-11-30",
+   "terakhir_terlihat": "2026-12-08",
    "confidence": "sedang"
   },
   {
@@ -360,12 +361,12 @@
    "kategori": "Kajian",
    "deskripsi": "\"Ba'da Maghrib - Selesai\". Pemateri & kitab bergantian tiap pekan; pola pekanan disimpulkan dari daftar kajian resmi masjid (Mei–Nov 2026).",
    "sumber": [
+    "https://t.me/jadwalkajianID/388422",
     "https://t.me/jadwalkajianID/387467",
     "https://t.me/jadwalkajianID/386509",
-    "https://www.miasdepok.com/kajian",
-    "https://t.me/jadwalkajianID/385522"
+    "https://www.miasdepok.com/kajian"
    ],
-   "terakhir_terlihat": "2026-12-02",
+   "terakhir_terlihat": "2026-12-09",
    "confidence": "sedang"
   },
   {
@@ -454,9 +455,10 @@
    "kategori": "Kajian",
    "deskripsi": "Kajian rutin MT As-Sunnah Depok; pemateri & tema berganti (26 Nov 2026: Ustadz Muhamad Nursamsul Qamar, Lc. — Dibalik Normalisasi Kemungkaran).",
    "sumber": [
+    "https://t.me/jadwalkajianID/388425",
     "https://t.me/jadwalkajianID/386511"
    ],
-   "terakhir_terlihat": "2026-11-25",
+   "terakhir_terlihat": "2026-12-09",
    "confidence": "sedang"
   },
   {
@@ -471,91 +473,92 @@
    "kategori": "Kajian Kitab",
    "deskripsi": "Rekap Tim Jadwal Kajian Kaskus: \"Ba'da Maghrib – selesai (setiap rabu)\".",
    "sumber": [
+    "https://t.me/jadwalkajianID/388333",
     "https://t.me/jadwalkajianID/387374"
    ],
-   "terakhir_terlihat": "2026-12-02",
+   "terakhir_terlihat": "2026-12-09",
    "confidence": "sedang"
   }
  ],
  "agenda": [
   {
-   "judul": "Kajian Kitab Dosa-Dosa yang Dianggap Biasa: Hapus Data",
-   "pemateri": "Ustadz Subhan Bawazier",
-   "lokasi": "Rumil Al-Hilya",
-   "alamat": "Jln Bukit Barisan Raya blok J / 222 Komp. Megapolitan Cinere Estate",
+   "judul": "Kajian Rutin SEHATI: Kitab Mulia dengan Manhaj Salaf",
+   "pemateri": "Ustadz Fatahillah Aly, S.Ag., M.Ag.",
+   "lokasi": "Masjid Ibaadusshalihiin, Anja Global Islamic School",
+   "alamat": "Jl. Abdul Wahhab No. 1, Cinangka, Depok",
    "kota": "Depok",
-   "tanggal": "2026-12-04",
-   "mulai": "09:00",
+   "tanggal": "2026-12-10",
+   "mulai": "08:30",
    "selesai": "",
    "kategori": "Kajian Kitab",
-   "deskripsi": "Kajian offline dan live streaming, \"Pukul 09.00 - Selesai\".",
+   "deskripsi": "Kajian Rutin SEHATI #12, terbuka untuk umum; pengumuman Telegram menulis 08.30 WIB, agregator kajiansunnah.info menulis 08.00.",
    "online": false,
-   "tautan": "https://youtube.com/live/UGNJ1CIjrQQ",
+   "tautan": "",
    "sumber": [
-    "https://t.me/jadwalkajianID/387639",
+    "https://t.me/jadwalkajianID/388426",
     "https://kajiansunnah.info/kota/kota-depok/"
    ],
-   "terakhir_terlihat": "2026-12-03",
+   "terakhir_terlihat": "2026-12-09",
    "confidence": "sedang"
   },
   {
-   "judul": "Kajian Muslimah MT As-Sunnah Depok: Ketika Allah Ta'ala Cemburu",
-   "pemateri": "Ustadzah Yasaroh Ummu Unaisah",
-   "lokasi": "Masjid Al-Lathiif Lantai 3 Pesona Square",
+   "judul": "Kajian Spesial Tematik MT As-Sunnah Depok: Kiat Agar Mudah Menjawab Pertanyaan Munkar dan Nakir di Alam Kubur",
+   "pemateri": "Ustadz Najmi Umar Bakkar",
+   "lokasi": "Masjid Al-Lathiif Lantai 3 Pesona Square Mall",
    "alamat": "Jl. Ir. H. Juanda No.22a, Kota Depok",
    "kota": "Depok",
-   "tanggal": "2026-12-04",
+   "tanggal": "2026-12-10",
+   "mulai": "09:00",
+   "selesai": "11:00",
+   "kategori": "Kajian Tematik",
+   "deskripsi": "Kajian spesial tematik MT As-Sunnah Depok, siaran langsung di YouTube MT As Sunnah Depok.",
+   "online": false,
+   "tautan": "",
+   "sumber": [
+    "https://t.me/jadwalkajianID/388425",
+    "https://kajiansunnah.info/kota/kota-depok/"
+   ],
+   "terakhir_terlihat": "2026-12-09",
+   "confidence": "sedang"
+  },
+  {
+   "judul": "Kajian Kamis Dhuha: Mengapa Memilih Manhaj Salaf?",
+   "pemateri": "Ustadz Arman Amri, Lc",
+   "lokasi": "Baitul Quran Cinere",
+   "alamat": "Jl. Puncak Pesanggrahan I No.31, Komplek Bukit Cinere Indah (BCI), Cinere, Depok",
+   "kota": "Depok",
+   "tanggal": "2026-12-10",
    "mulai": "09:00",
    "selesai": "10:30",
-   "kategori": "Muslimah",
-   "deskripsi": "Kajian Muslimah MT As-Sunnah Depok; tidak ada siaran langsung.",
-   "online": false,
-   "tautan": "",
-   "sumber": [
-    "https://t.me/jadwalkajianID/387637",
-    "https://kajiansunnah.info/kota/kota-depok/"
-   ],
-   "terakhir_terlihat": "2026-12-03",
-   "confidence": "sedang"
-  },
-  {
-   "judul": "Kajian Kitab Al Adab Al Mufrad",
-   "pemateri": "Ustadz Abu Ya'la Kurnaedi, Lc., M.Pd.",
-   "lokasi": "Masjid Asy Syakirin",
-   "alamat": "Perumahan Mekarsari Permai, Jl. Bulak Permai I Blok S-12, Cimanggis, Depok",
-   "kota": "Depok",
-   "tanggal": "2026-12-04",
-   "mulai": "18:00",
-   "selesai": "",
    "kategori": "Kajian Kitab",
-   "deskripsi": "Kajian Jum'at malam ke-1 & 3; \"Jam 18.00 (Ba'da Maghrib - Selesai)\".",
+   "deskripsi": "Kajian rutin Kamis pekan ke-2, untuk umum ikhwan & akhwat.",
    "online": false,
    "tautan": "",
    "sumber": [
-    "https://t.me/jadwalkajianID/387640",
+    "https://t.me/jadwalkajianID/388423",
     "https://kajiansunnah.info/kota/kota-depok/"
    ],
-   "terakhir_terlihat": "2026-12-03",
+   "terakhir_terlihat": "2026-12-09",
    "confidence": "sedang"
   },
   {
-   "judul": "Tabligh Akbar: Seputar Urgensi Tauhid",
-   "pemateri": "Ustadz Abdul Barr Kaisinda & Ustadz Muflih Safitra, M.Sc.",
-   "lokasi": "Masjid Ar Riyadh Depok",
-   "alamat": "Jl. Kolintang 2, Mekarjaya, Sukmajaya, Depok 2 Tengah",
+   "judul": "Berburu Cahaya Allah",
+   "pemateri": "Ustadz Abu Haidar As-Sundawy",
+   "lokasi": "Masjid Babussalam",
+   "alamat": "Jl. Swadaya 3 No.40, Mekarsari, Cimanggis, Depok",
    "kota": "Depok",
-   "tanggal": "2026-12-04",
-   "mulai": "18:15",
+   "tanggal": "2026-12-10",
+   "mulai": "09:30",
    "selesai": "",
-   "kategori": "Tabligh Akbar",
-   "deskripsi": "Tabligh akbar bersama dua pemateri, terbuka untuk umum; \"Ba'da Maghrib s.d. Selesai\".",
+   "kategori": "Kajian Tematik",
+   "deskripsi": "Kajian ilmiah MT Babussalam, live di YouTube Babussalam As-Sunnah.",
    "online": false,
    "tautan": "",
    "sumber": [
-    "https://t.me/jadwalkajianID/387636",
+    "https://t.me/jadwalkajianID/388424",
     "https://kajiansunnah.info/kota/kota-depok/"
    ],
-   "terakhir_terlihat": "2026-12-03",
+   "terakhir_terlihat": "2026-12-09",
    "confidence": "sedang"
   },
   {
@@ -574,7 +577,7 @@
    "sumber": [
     "https://kajiansunnah.info/kota/kota-depok/"
    ],
-   "terakhir_terlihat": "2026-12-04",
+   "terakhir_terlihat": "2026-12-10",
    "confidence": "sedang"
   }
  ]

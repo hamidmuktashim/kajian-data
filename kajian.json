@@ -1,6 +1,6 @@
 {
  "versi": 2,
- "diperbarui": "2026-12-09T08:13+07:00",
+ "diperbarui": "2026-12-10T08:15+07:00",
  "kota": [
   "Bandung",
   "Bekasi",
@@ -17,7 +17,7 @@
   "Yogyakarta"
  ],
  "jumlah": 324,
- "jumlah_agenda": 23,
+ "jumlah_agenda": 35,
  "kajian": [
   {
    "judul": "Kajian Tafsir Taisir Al-Karim Ar-Rahman",
@@ -537,7 +537,7 @@
    "sumber": [
     "https://attaqwarawalumbu.org/kajian-rutin-khusus-muslimah/"
    ],
-   "terakhir_terlihat": "2026-12-04",
+   "terakhir_terlihat": "2026-12-10",
    "confidence": "tinggi",
    "id": "kj_b7037d3e32",
    "pertama_terlihat": "2026-11-16"
@@ -554,9 +554,10 @@
    "kategori": "Kajian Kitab",
    "deskripsi": "Kajian rutin Senin untuk umum, live streaming @mt_sahla.",
    "sumber": [
+    "https://t.me/jadwalkajianID/388081",
     "https://t.me/s/jadwalkajianID"
    ],
-   "terakhir_terlihat": "2026-10-05",
+   "terakhir_terlihat": "2026-12-06",
    "confidence": "sedang",
    "id": "kj_fe396e2dec",
    "pertama_terlihat": "2026-10-05"
@@ -575,7 +576,7 @@
    "sumber": [
     "https://mawaqit.net/id/m/at-taqwa-harapan-baru-regency-kota-bekasi-17133-indonesia"
    ],
-   "terakhir_terlihat": "2026-12-04",
+   "terakhir_terlihat": "2026-12-10",
    "confidence": "tinggi",
    "id": "kj_4e9607bb75",
    "pertama_terlihat": "2026-11-22"
@@ -611,9 +612,10 @@
    "kategori": "Kajian Kitab",
    "deskripsi": "Rekap Tim Jadwal Kajian Kaskus: \"Ba'da Subuh – selesai (setiap selasa & kamis)\".",
    "sumber": [
+    "https://kajiansunnah.info/kota/kota-bekasi/",
     "https://t.me/jadwalkajianID/387508"
    ],
-   "terakhir_terlihat": "2026-12-03",
+   "terakhir_terlihat": "2026-12-10",
    "confidence": "sedang",
    "id": "kj_117236fbe5",
    "pertama_terlihat": "2026-12-04"
@@ -630,10 +632,11 @@
    "kategori": "Muslimah",
    "deskripsi": "Kitab Al-Adab al-Mufrad; \"setiap Selasa ke 2-5\" (Selasa pekan pertama tidak ada), khusus akhwat.",
    "sumber": [
-    "https://t.me/jadwalkajianID/386302",
-    "https://kajiansunnah.info/kota/kota-bekasi/"
+    "https://t.me/jadwalkajianID/388221",
+    "https://kajiansunnah.info/kota/kota-bekasi/",
+    "https://t.me/jadwalkajianID/386302"
    ],
-   "terakhir_terlihat": "2026-12-04",
+   "terakhir_terlihat": "2026-12-10",
    "confidence": "tinggi",
    "id": "kj_9cb2910463",
    "pertama_terlihat": "2026-11-28"
@@ -650,12 +653,12 @@
    "kategori": "Kajian Kitab",
    "deskripsi": "Kajian rutin Selasa Kajian Sahabat Muslimah; pemateri/kitab bergantian tiap pekan (1 Des 2026: Ustadz Novtriadi, Lc, MPi, kitab 221 Kesalahan dalam Shalat; 24 Nov: Ustadz Abu Hanif Ali Patada, Al-Kaba'ir).",
    "sumber": [
+    "https://t.me/jadwalkajianID/388171",
     "https://t.me/jadwalkajianID/387195",
     "https://t.me/jadwalkajianID/386252",
-    "https://t.me/jadwalkajianID/385276",
-    "https://t.me/jadwalkajianID/378861"
+    "https://t.me/jadwalkajianID/385276"
    ],
-   "terakhir_terlihat": "2026-11-30",
+   "terakhir_terlihat": "2026-12-07",
    "confidence": "sedang",
    "id": "kj_72abce0fa7",
    "pertama_terlihat": "2026-09-29"
@@ -674,7 +677,7 @@
    "sumber": [
     "https://mawaqit.net/id/m/at-taqwa-harapan-baru-regency-kota-bekasi-17133-indonesia"
    ],
-   "terakhir_terlihat": "2026-12-04",
+   "terakhir_terlihat": "2026-12-10",
    "confidence": "tinggi",
    "id": "kj_f7c6ca7ce1",
    "pertama_terlihat": "2026-11-22"
@@ -693,7 +696,7 @@
    "sumber": [
     "https://attaqwarawalumbu.org/kajian-isya/"
    ],
-   "terakhir_terlihat": "2026-12-04",
+   "terakhir_terlihat": "2026-12-10",
    "confidence": "tinggi",
    "id": "kj_36713b8817",
    "pertama_terlihat": "2026-09-17"
@@ -729,10 +732,11 @@
    "kategori": "Al-Qur'an",
    "deskripsi": "Telegram: \"Ba'da Subuh – selesai (rabu & kamis)\".",
    "sumber": [
+    "https://t.me/jadwalkajianID/388334",
     "https://t.me/jadwalkajianID/385422",
     "https://t.me/jadwalkajianID/382693"
    ],
-   "terakhir_terlihat": "2026-11-18",
+   "terakhir_terlihat": "2026-12-09",
    "confidence": "sedang",
    "id": "kj_dc78061a3b",
    "pertama_terlihat": "2026-10-29"
@@ -749,9 +753,10 @@
    "kategori": "Muslimah",
    "deskripsi": "Kajian rutin khusus akhwat (25 Nov 2026: Ustadz Khoirul Maktum, Lc. — Kaidah-kaidah Penyucian Jiwa).",
    "sumber": [
+    "https://t.me/jadwalkajianID/388274",
     "https://t.me/jadwalkajianID/386365"
    ],
-   "terakhir_terlihat": "2026-11-24",
+   "terakhir_terlihat": "2026-12-08",
    "confidence": "sedang",
    "id": "kj_de7a43b212",
    "pertama_terlihat": "2026-11-28"
@@ -789,7 +794,7 @@
    "sumber": [
     "https://mawaqit.net/id/m/at-taqwa-harapan-baru-regency-kota-bekasi-17133-indonesia"
    ],
-   "terakhir_terlihat": "2026-12-04",
+   "terakhir_terlihat": "2026-12-10",
    "confidence": "tinggi",
    "id": "kj_a20021c8ac",
    "pertama_terlihat": "2026-11-22"
@@ -825,9 +830,10 @@
    "kategori": "Kajian Kitab",
    "deskripsi": "Telegram: \"Ba'da Subuh – selesai (setiap kamis)\".",
    "sumber": [
+    "https://t.me/jadwalkajianID/388413",
     "https://t.me/jadwalkajianID/382693"
    ],
-   "terakhir_terlihat": "2026-10-29",
+   "terakhir_terlihat": "2026-12-09",
    "confidence": "sedang",
    "id": "kj_e068a5c76e",
    "pertama_terlihat": "2026-10-29"
@@ -884,7 +890,7 @@
    "sumber": [
     "https://attaqwarawalumbu.org/kajian-rutin-khusus-muslimah/"
    ],
-   "terakhir_terlihat": "2026-12-04",
+   "terakhir_terlihat": "2026-12-10",
    "confidence": "tinggi",
    "id": "kj_d1003a0fc7",
    "pertama_terlihat": "2026-11-16"
@@ -982,7 +988,7 @@
    "sumber": [
     "https://attaqwarawalumbu.org/kajian-rutin-khusus-muslimah/"
    ],
-   "terakhir_terlihat": "2026-12-04",
+   "terakhir_terlihat": "2026-12-10",
    "confidence": "tinggi",
    "id": "kj_282ebaa684",
    "pertama_terlihat": "2026-09-17"
@@ -1001,7 +1007,7 @@
    "sumber": [
     "https://mawaqit.net/id/m/at-taqwa-harapan-baru-regency-kota-bekasi-17133-indonesia"
    ],
-   "terakhir_terlihat": "2026-12-04",
+   "terakhir_terlihat": "2026-12-10",
    "confidence": "tinggi",
    "id": "kj_ff079824a7",
    "pertama_terlihat": "2026-11-22"
@@ -1061,7 +1067,7 @@
    "sumber": [
     "https://mawaqit.net/id/m/at-taqwa-harapan-baru-regency-kota-bekasi-17133-indonesia"
    ],
-   "terakhir_terlihat": "2026-12-04",
+   "terakhir_terlihat": "2026-12-10",
    "confidence": "tinggi",
    "id": "kj_a73948612a",
    "pertama_terlihat": "2026-11-22"
@@ -1080,7 +1086,7 @@
    "sumber": [
     "https://attaqwarawalumbu.org/kajian-isya/"
    ],
-   "terakhir_terlihat": "2026-12-04",
+   "terakhir_terlihat": "2026-12-10",
    "confidence": "tinggi",
    "id": "kj_b8839f1183",
    "pertama_terlihat": "2026-09-17"
@@ -1156,7 +1162,7 @@
    "sumber": [
     "https://mawaqit.net/id/m/at-taqwa-harapan-baru-regency-kota-bekasi-17133-indonesia"
    ],
-   "terakhir_terlihat": "2026-12-04",
+   "terakhir_terlihat": "2026-12-10",
    "confidence": "tinggi",
    "id": "kj_1935b76013",
    "pertama_terlihat": "2026-11-22"
@@ -1175,7 +1181,7 @@
    "sumber": [
     "https://attaqwarawalumbu.org/kajian-isya/"
    ],
-   "terakhir_terlihat": "2026-12-04",
+   "terakhir_terlihat": "2026-12-10",
    "confidence": "tinggi",
    "id": "kj_40d731e39e",
    "pertama_terlihat": "2026-09-17"
@@ -1702,11 +1708,12 @@
    "mulai": "09:30",
    "selesai": "11:00",
    "kategori": "Kajian Kitab",
-   "deskripsi": "Kajian rutin untuk umum, disiarkan di YouTube MT Ash Shalihah.",
+   "deskripsi": "Kajian rutin untuk umum, disiarkan di YouTube MT Ash Shalihah. Senin 7 Des 2026 jam & tempat sama diisi Ustadz Dr. Fauzi Hamid Batulthana (tema lain) — pemateri bisa berganti.",
    "sumber": [
+    "https://t.me/jadwalkajianID/388113",
     "https://t.me/s/jadwalkajianID"
    ],
-   "terakhir_terlihat": "2026-10-05",
+   "terakhir_terlihat": "2026-12-07",
    "confidence": "sedang",
    "id": "kj_cd1a0f2dc9",
    "pertama_terlihat": "2026-10-05"
@@ -1799,12 +1806,12 @@
    "kategori": "Kajian",
    "deskripsi": "\"Ba'da Maghrib - Selesai\". Pemateri & kitab bergantian tiap pekan; pola pekanan disimpulkan dari daftar kajian resmi masjid (Mei–Nov 2026).",
    "sumber": [
+    "https://t.me/jadwalkajianID/388220",
     "https://t.me/jadwalkajianID/387211",
     "https://t.me/jadwalkajianID/386268",
-    "https://www.miasdepok.com/kajian",
-    "https://t.me/jadwalkajianID/385283"
+    "https://www.miasdepok.com/kajian"
    ],
-   "terakhir_terlihat": "2026-11-30",
+   "terakhir_terlihat": "2026-12-08",
    "confidence": "sedang",
    "id": "kj_8fb8e32d88",
    "pertama_terlihat": "2026-11-22"
@@ -1899,9 +1906,10 @@
    "kategori": "Kajian Kitab",
    "deskripsi": "Rekap Tim Jadwal Kajian Kaskus: \"Ba'da Maghrib – selesai (setiap rabu)\".",
    "sumber": [
+    "https://t.me/jadwalkajianID/388333",
     "https://t.me/jadwalkajianID/387374"
    ],
-   "terakhir_terlihat": "2026-12-02",
+   "terakhir_terlihat": "2026-12-09",
    "confidence": "sedang",
    "id": "kj_ef358b88e9",
    "pertama_terlihat": "2026-12-04"
@@ -1939,7 +1947,7 @@
    "sumber": [
     "https://www.masjidarrahim.org/p/jadwal-kegiatan-rutin-masjid-ar-rahim.html"
    ],
-   "terakhir_terlihat": "2026-12-04",
+   "terakhir_terlihat": "2026-12-10",
    "confidence": "tinggi",
    "id": "kj_37f36efdb1",
    "pertama_terlihat": "2026-09-17"
@@ -1956,9 +1964,10 @@
    "kategori": "Kajian",
    "deskripsi": "Kajian rutin MT As-Sunnah Depok; pemateri & tema berganti (26 Nov 2026: Ustadz Muhamad Nursamsul Qamar, Lc. — Dibalik Normalisasi Kemungkaran).",
    "sumber": [
+    "https://t.me/jadwalkajianID/388425",
     "https://t.me/jadwalkajianID/386511"
    ],
-   "terakhir_terlihat": "2026-11-25",
+   "terakhir_terlihat": "2026-12-09",
    "confidence": "sedang",
    "id": "kj_06f23e3c13",
    "pertama_terlihat": "2026-11-28"
@@ -1994,12 +2003,12 @@
    "kategori": "Kajian",
    "deskripsi": "\"Ba'da Maghrib - Selesai\". Pemateri & kitab bergantian tiap pekan; pola pekanan disimpulkan dari daftar kajian resmi masjid (Mei–Nov 2026).",
    "sumber": [
+    "https://t.me/jadwalkajianID/388422",
     "https://t.me/jadwalkajianID/387467",
     "https://t.me/jadwalkajianID/386509",
-    "https://www.miasdepok.com/kajian",
-    "https://t.me/jadwalkajianID/385522"
+    "https://www.miasdepok.com/kajian"
    ],
-   "terakhir_terlihat": "2026-12-02",
+   "terakhir_terlihat": "2026-12-09",
    "confidence": "sedang",
    "id": "kj_f0d4a981ce",
    "pertama_terlihat": "2026-11-22"
@@ -2018,7 +2027,7 @@
    "sumber": [
     "https://www.masjidarrahim.org/p/jadwal-kegiatan-rutin-masjid-ar-rahim.html"
    ],
-   "terakhir_terlihat": "2026-12-04",
+   "terakhir_terlihat": "2026-12-10",
    "confidence": "tinggi",
    "id": "kj_8a2f3244fe",
    "pertama_terlihat": "2026-09-17"
@@ -2059,7 +2068,7 @@
    "sumber": [
     "https://www.masjidarrahim.org/p/jadwal-kegiatan-rutin-masjid-ar-rahim.html"
    ],
-   "terakhir_terlihat": "2026-12-04",
+   "terakhir_terlihat": "2026-12-10",
    "confidence": "tinggi",
    "id": "kj_d0c2823d3e",
    "pertama_terlihat": "2026-09-23"
@@ -2117,7 +2126,7 @@
    "sumber": [
     "https://masjidalihsanpermatadepok.com/kegiatan/kajian.html"
    ],
-   "terakhir_terlihat": "2026-12-04",
+   "terakhir_terlihat": "2026-12-10",
    "confidence": "tinggi",
    "id": "kj_d0373b0eb1",
    "pertama_terlihat": "2026-09-23"
@@ -2157,7 +2166,7 @@
    "sumber": [
     "https://www.masjidarrahim.org/p/jadwal-kegiatan-rutin-masjid-ar-rahim.html"
    ],
-   "terakhir_terlihat": "2026-12-04",
+   "terakhir_terlihat": "2026-12-10",
    "confidence": "tinggi",
    "id": "kj_db900c9004",
    "pertama_terlihat": "2026-09-17"
@@ -2176,7 +2185,7 @@
    "sumber": [
     "https://www.masjidarrahim.org/p/jadwal-kegiatan-rutin-masjid-ar-rahim.html"
    ],
-   "terakhir_terlihat": "2026-12-04",
+   "terakhir_terlihat": "2026-12-10",
    "confidence": "tinggi",
    "id": "kj_30c309d547",
    "pertama_terlihat": "2026-09-17"
@@ -6418,50 +6427,6 @@
  ],
  "agenda": [
   {
-   "judul": "Muslimah & Wirausaha (Kajian Selasa Dhuha Khusus Akhwat)",
-   "pemateri": "Ustadzah Ummu Ihsan Choiriyah",
-   "lokasi": "Masjid Al Ukhuwah BSD",
-   "alamat": "Sampora, Cisauk",
-   "kota": "Tangerang",
-   "tanggal": "2026-12-08",
-   "mulai": "09:00",
-   "selesai": "11:00",
-   "kategori": "Kajian Muslimah",
-   "deskripsi": "Kajian Selasa Dhuha khusus akhwat; jam 09.00–11.00 dari kajiansunnah.info (post Telegram tidak menyebut jam).",
-   "online": false,
-   "tautan": "",
-   "sumber": [
-    "https://kajiansunnah.info/kajian/muslimah-wirausaha-ustadzah-ummu-ihsan-choiriyah/",
-    "https://t.me/jadwalkajianID/388159"
-   ],
-   "terakhir_terlihat": "2026-12-07",
-   "confidence": "sedang",
-   "id": "ag_c58896cd4c",
-   "pertama_terlihat": "2026-12-08"
-  },
-  {
-   "judul": "Muslimah Hebat di Tengah Umat",
-   "pemateri": "Ustadzah Ummu Ihsan Choiriyah",
-   "lokasi": "Masjid As-Sunnah VCM",
-   "alamat": "Komplek Villa Cinere Mas, Jl. Matahari Raya - Gelagah, Pisangan, Ciputat Timur, Tangerang Selatan",
-   "kota": "Tangerang",
-   "tanggal": "2026-12-08",
-   "mulai": "13:00",
-   "selesai": "14:30",
-   "kategori": "Kajian Muslimah",
-   "deskripsi": "Kajian khusus muslimah rutin setiap Selasa ke-2, diselenggarakan DKM Masjid As Sunnah VCM & MT Muslimah Mengaji.",
-   "online": false,
-   "tautan": "",
-   "sumber": [
-    "https://t.me/jadwalkajianID/388158",
-    "https://kajiansunnah.info/kajian/muslimah-hebat-di-tengah-umat-ustadzah-ummu-ihsan-choiriyah/"
-   ],
-   "terakhir_terlihat": "2026-12-07",
-   "confidence": "sedang",
-   "id": "ag_29e1f38511",
-   "pertama_terlihat": "2026-12-08"
-  },
-  {
    "judul": "Bincang Buku & Menggali Ilmu: Yang Allah Pilihkan untuk Perempuan (Kajian Akhwat)",
    "pemateri": "Ummu Abia",
    "lokasi": "Edensor Hills Sentul",
@@ -6568,6 +6533,113 @@
    "pertama_terlihat": "2026-12-08"
   },
   {
+   "judul": "Kajian Khusus Muslimah: Kitab Fiqih Muamalah – Bab Akad Salam",
+   "pemateri": "Ustadz Kautsar Eka Perkasa, Lc",
+   "lokasi": "Masjid Al Mukmin Blok T Dukuh Zamrud",
+   "alamat": "Perum Dukuh Zamrud Kota Legenda, Cimuning, Mustika Jaya, Bekasi",
+   "kota": "Bekasi",
+   "tanggal": "2026-12-10",
+   "mulai": "08:30",
+   "selesai": "10:00",
+   "kategori": "Kajian Kitab",
+   "deskripsi": "Kajian khusus muslimah MT Al Mumtaz Shalihah, Kamis pekan ke-2.",
+   "online": false,
+   "tautan": "",
+   "sumber": [
+    "https://t.me/jadwalkajianID/388403",
+    "https://kajiansunnah.info/kota/kota-bekasi/"
+   ],
+   "terakhir_terlihat": "2026-12-09",
+   "confidence": "sedang",
+   "id": "ag_33af5db724",
+   "pertama_terlihat": "2026-12-10"
+  },
+  {
+   "judul": "Kajian Rutin SEHATI: Kitab Mulia dengan Manhaj Salaf",
+   "pemateri": "Ustadz Fatahillah Aly, S.Ag., M.Ag.",
+   "lokasi": "Masjid Ibaadusshalihiin, Anja Global Islamic School",
+   "alamat": "Jl. Abdul Wahhab No. 1, Cinangka, Depok",
+   "kota": "Depok",
+   "tanggal": "2026-12-10",
+   "mulai": "08:30",
+   "selesai": "",
+   "kategori": "Kajian Kitab",
+   "deskripsi": "Kajian Rutin SEHATI #12, terbuka untuk umum; pengumuman Telegram menulis 08.30 WIB, agregator kajiansunnah.info menulis 08.00.",
+   "online": false,
+   "tautan": "",
+   "sumber": [
+    "https://t.me/jadwalkajianID/388426",
+    "https://kajiansunnah.info/kota/kota-depok/"
+   ],
+   "terakhir_terlihat": "2026-12-09",
+   "confidence": "sedang",
+   "id": "ag_4c69670b5e",
+   "pertama_terlihat": "2026-12-10"
+  },
+  {
+   "judul": "100 Dosa yang Diremehkan Wanita",
+   "pemateri": "Ustadz Syahrul Fatwa",
+   "lokasi": "Masjid Ar-Rahman Pasirsari",
+   "alamat": "Pasirsari, Cikarang Selatan, Kabupaten Bekasi",
+   "kota": "Bekasi",
+   "tanggal": "2026-12-10",
+   "mulai": "09:00",
+   "selesai": "11:00",
+   "kategori": "Kajian Tematik",
+   "deskripsi": "Dari daftar agregator kajiansunnah.info (Kabupaten Bekasi).",
+   "online": false,
+   "tautan": "",
+   "sumber": [
+    "https://kajiansunnah.info/kota/kabupaten-bekasi/"
+   ],
+   "terakhir_terlihat": "2026-12-10",
+   "confidence": "sedang",
+   "id": "ag_bc4ace3cba",
+   "pertama_terlihat": "2026-12-10"
+  },
+  {
+   "judul": "Aqidah Ahlussunnah Wal Jamaah",
+   "pemateri": "Ustadz Sulam Mustareja",
+   "lokasi": "Masjid Ali bin Abi Thalib (ABAT)",
+   "alamat": "Jatikramat, Jatiasih, Kota Bekasi",
+   "kota": "Bekasi",
+   "tanggal": "2026-12-10",
+   "mulai": "09:00",
+   "selesai": "",
+   "kategori": "Kajian Tematik",
+   "deskripsi": "Dari daftar agregator kajiansunnah.info.",
+   "online": false,
+   "tautan": "",
+   "sumber": [
+    "https://kajiansunnah.info/kota/kota-bekasi/"
+   ],
+   "terakhir_terlihat": "2026-12-10",
+   "confidence": "sedang",
+   "id": "ag_b1090c6e07",
+   "pertama_terlihat": "2026-12-10"
+  },
+  {
+   "judul": "Kajian Kitab Tafsir Al-Mu'awwidzat (Surah Al-Ikhlas, Al-Falaq dan An-Nas)",
+   "pemateri": "Ustadz Nizar Sa'ad Jabal",
+   "lokasi": "Masjid Baiturrahman MRC",
+   "alamat": "Mediterania Regency Cikunir, Jaka Mulya, Bekasi Selatan",
+   "kota": "Bekasi",
+   "tanggal": "2026-12-10",
+   "mulai": "09:00",
+   "selesai": "",
+   "kategori": "Kajian Kitab",
+   "deskripsi": "Dari daftar agregator kajiansunnah.info.",
+   "online": false,
+   "tautan": "",
+   "sumber": [
+    "https://kajiansunnah.info/kota/kota-bekasi/"
+   ],
+   "terakhir_terlihat": "2026-12-10",
+   "confidence": "sedang",
+   "id": "ag_a9cbef4032",
+   "pertama_terlihat": "2026-12-10"
+  },
+  {
    "judul": "Kajian Akhwat Bogor Bertauhid",
    "pemateri": "Ustadzah Ummu Ihsan Choiriyah",
    "lokasi": "Masjid Alumni IPB",
@@ -6587,6 +6659,136 @@
    "confidence": "sedang",
    "id": "ag_03270db1af",
    "pertama_terlihat": "2026-12-07"
+  },
+  {
+   "judul": "Kajian Spesial Tematik MT As-Sunnah Depok: Kiat Agar Mudah Menjawab Pertanyaan Munkar dan Nakir di Alam Kubur",
+   "pemateri": "Ustadz Najmi Umar Bakkar",
+   "lokasi": "Masjid Al-Lathiif Lantai 3 Pesona Square Mall",
+   "alamat": "Jl. Ir. H. Juanda No.22a, Kota Depok",
+   "kota": "Depok",
+   "tanggal": "2026-12-10",
+   "mulai": "09:00",
+   "selesai": "11:00",
+   "kategori": "Kajian Tematik",
+   "deskripsi": "Kajian spesial tematik MT As-Sunnah Depok, siaran langsung di YouTube MT As Sunnah Depok.",
+   "online": false,
+   "tautan": "",
+   "sumber": [
+    "https://t.me/jadwalkajianID/388425",
+    "https://kajiansunnah.info/kota/kota-depok/"
+   ],
+   "terakhir_terlihat": "2026-12-09",
+   "confidence": "sedang",
+   "id": "ag_fc949f2df9",
+   "pertama_terlihat": "2026-12-10"
+  },
+  {
+   "judul": "Kajian Kamis Dhuha: Mengapa Memilih Manhaj Salaf?",
+   "pemateri": "Ustadz Arman Amri, Lc",
+   "lokasi": "Baitul Quran Cinere",
+   "alamat": "Jl. Puncak Pesanggrahan I No.31, Komplek Bukit Cinere Indah (BCI), Cinere, Depok",
+   "kota": "Depok",
+   "tanggal": "2026-12-10",
+   "mulai": "09:00",
+   "selesai": "10:30",
+   "kategori": "Kajian Kitab",
+   "deskripsi": "Kajian rutin Kamis pekan ke-2, untuk umum ikhwan & akhwat.",
+   "online": false,
+   "tautan": "",
+   "sumber": [
+    "https://t.me/jadwalkajianID/388423",
+    "https://kajiansunnah.info/kota/kota-depok/"
+   ],
+   "terakhir_terlihat": "2026-12-09",
+   "confidence": "sedang",
+   "id": "ag_1768a819e7",
+   "pertama_terlihat": "2026-12-10"
+  },
+  {
+   "judul": "Kekhususan Rasulullah di Antara Nabi yang Lain (Kitab Membenahi Akidah)",
+   "pemateri": "Ustadz Luthfi Abdul Jabbar, Lc.",
+   "lokasi": "Masjid Al-Muhajirin Taman Permata Cikunir",
+   "alamat": "Taman Permata Cikunir, Jaka Mulya, Bekasi Selatan",
+   "kota": "Bekasi",
+   "tanggal": "2026-12-10",
+   "mulai": "09:30",
+   "selesai": "11:30",
+   "kategori": "Kajian Kitab",
+   "deskripsi": "Kajian Kitab Panduan Lengkap Membenahi Akidah; jam selesai 11.30 menurut kajiansunnah.info.",
+   "online": false,
+   "tautan": "",
+   "sumber": [
+    "https://t.me/jadwalkajianID/388412",
+    "https://kajiansunnah.info/kota/kota-bekasi/"
+   ],
+   "terakhir_terlihat": "2026-12-09",
+   "confidence": "sedang",
+   "id": "ag_e443711dc9",
+   "pertama_terlihat": "2026-12-10"
+  },
+  {
+   "judul": "Kitab Umdatul Ahkam Hadits ke-169: Apa yang Diwajibkan pada Harta Terpendam",
+   "pemateri": "Ustadz Abu Hanif Ali Patada",
+   "lokasi": "Masjid Al Furqon Taman Galaxy",
+   "alamat": "Jaka Setia, Bekasi Selatan",
+   "kota": "Bekasi",
+   "tanggal": "2026-12-10",
+   "mulai": "09:30",
+   "selesai": "11:00",
+   "kategori": "Kajian Kitab",
+   "deskripsi": "Dari daftar agregator kajiansunnah.info.",
+   "online": false,
+   "tautan": "",
+   "sumber": [
+    "https://kajiansunnah.info/kota/kota-bekasi/"
+   ],
+   "terakhir_terlihat": "2026-12-10",
+   "confidence": "sedang",
+   "id": "ag_1b3c9dd1ce",
+   "pertama_terlihat": "2026-12-10"
+  },
+  {
+   "judul": "Berburu Cahaya Allah",
+   "pemateri": "Ustadz Abu Haidar As-Sundawy",
+   "lokasi": "Masjid Babussalam",
+   "alamat": "Jl. Swadaya 3 No.40, Mekarsari, Cimanggis, Depok",
+   "kota": "Depok",
+   "tanggal": "2026-12-10",
+   "mulai": "09:30",
+   "selesai": "",
+   "kategori": "Kajian Tematik",
+   "deskripsi": "Kajian ilmiah MT Babussalam, live di YouTube Babussalam As-Sunnah.",
+   "online": false,
+   "tautan": "",
+   "sumber": [
+    "https://t.me/jadwalkajianID/388424",
+    "https://kajiansunnah.info/kota/kota-depok/"
+   ],
+   "terakhir_terlihat": "2026-12-09",
+   "confidence": "sedang",
+   "id": "ag_57cf1c4ac8",
+   "pertama_terlihat": "2026-12-10"
+  },
+  {
+   "judul": "Lanjutan Amalan Hati: Kiat-Kiat Menjaga Kesehatan Hati (Syaikhul Islam Ibnu Taimiyyah)",
+   "pemateri": "Ustadz Muhammad Dahri",
+   "lokasi": "Masjid Jami' Al-Iman Narogong",
+   "alamat": "Jl. Narogong Permai IC, Taman Narogong Indah, Pengasinan, Kec. Rawalumbu, Kota Bekasi",
+   "kota": "Bekasi",
+   "tanggal": "2026-12-10",
+   "mulai": "10:00",
+   "selesai": "11:00",
+   "kategori": "Kajian Kitab",
+   "deskripsi": "Dari daftar agregator kajiansunnah.info.",
+   "online": false,
+   "tautan": "",
+   "sumber": [
+    "https://kajiansunnah.info/kota/kota-bekasi/"
+   ],
+   "terakhir_terlihat": "2026-12-10",
+   "confidence": "sedang",
+   "id": "ag_6a385eb55f",
+   "pertama_terlihat": "2026-12-10"
   },
   {
    "judul": "Dauroh Tauhid: 4 Kaedah Penting Seputar Tauhid & Syirik (Kitab Qawaidul Arba')",
@@ -6667,10 +6869,31 @@
    "sumber": [
     "https://kajiansunnah.info/kota/kota-bekasi/"
    ],
-   "terakhir_terlihat": "2026-12-04",
+   "terakhir_terlihat": "2026-12-10",
    "confidence": "sedang",
    "id": "ag_2cc6c74eb5",
    "pertama_terlihat": "2026-12-04"
+  },
+  {
+   "judul": "Lanjutan Al-Wajiz: Ensiklopedi Fiqih Islam dalam Al-Qur'an dan As-Sunnah As-Shahihah",
+   "pemateri": "Ustadzah Ummi Yunengsih",
+   "lokasi": "Masjid Jami' Al-Iman Narogong",
+   "alamat": "Jl. Narogong Permai IC, Taman Narogong Indah, Pengasinan, Kec. Rawalumbu, Kota Bekasi",
+   "kota": "Bekasi",
+   "tanggal": "2026-12-14",
+   "mulai": "10:00",
+   "selesai": "",
+   "kategori": "Kajian Kitab",
+   "deskripsi": "Khusus akhwat; dari daftar agregator kajiansunnah.info.",
+   "online": false,
+   "tautan": "",
+   "sumber": [
+    "https://kajiansunnah.info/kota/kota-bekasi/"
+   ],
+   "terakhir_terlihat": "2026-12-10",
+   "confidence": "sedang",
+   "id": "ag_0f24228f0b",
+   "pertama_terlihat": "2026-12-10"
   },
   {
    "judul": "Kajian Umum Bogor Bertauhid",
@@ -6709,7 +6932,7 @@
    "sumber": [
     "https://kajiansunnah.info/kota/kota-bekasi/"
    ],
-   "terakhir_terlihat": "2026-12-04",
+   "terakhir_terlihat": "2026-12-10",
    "confidence": "sedang",
    "id": "ag_114097a0e2",
    "pertama_terlihat": "2026-12-04"
@@ -6752,7 +6975,7 @@
    "sumber": [
     "https://kajiansunnah.info/kota/kota-depok/"
    ],
-   "terakhir_terlihat": "2026-12-04",
+   "terakhir_terlihat": "2026-12-10",
    "confidence": "sedang",
    "id": "ag_40f8b243b5",
    "pertama_terlihat": "2026-12-04"
@@ -6822,6 +7045,27 @@
    "pertama_terlihat": "2026-12-07"
   },
   {
+   "judul": "Minhajus Salikin",
+   "pemateri": "Ustadz Imam Santoso",
+   "lokasi": "Musholla Al Istiqamah Wanasari",
+   "alamat": "Wanasari, Cibitung, Kabupaten Bekasi",
+   "kota": "Bekasi",
+   "tanggal": "2026-12-20",
+   "mulai": "18:15",
+   "selesai": "",
+   "kategori": "Kajian Kitab",
+   "deskripsi": "Ba'da Maghrib – selesai; dari daftar agregator kajiansunnah.info (Kabupaten Bekasi).",
+   "online": false,
+   "tautan": "",
+   "sumber": [
+    "https://kajiansunnah.info/kota/kabupaten-bekasi/"
+   ],
+   "terakhir_terlihat": "2026-12-10",
+   "confidence": "sedang",
+   "id": "ag_a57f124cce",
+   "pertama_terlihat": "2026-12-10"
+  },
+  {
    "judul": "Islam Itu Agamaku: Begini Sikapku di Tengah Ramainya Akhir Tahun",
    "pemateri": "Ustadz Ega Abu Fahd, Lc.",
    "lokasi": "Zoom",
@@ -6844,6 +7088,27 @@
    "pertama_terlihat": "2026-12-08"
   },
   {
+   "judul": "Lanjutan Al-Wajiz: Ensiklopedi Fiqih Islam dalam Al-Qur'an dan As-Sunnah As-Shahihah",
+   "pemateri": "Ustadzah Ummi Yunengsih",
+   "lokasi": "Masjid Jami' Al-Iman Narogong",
+   "alamat": "Jl. Narogong Permai IC, Taman Narogong Indah, Pengasinan, Kec. Rawalumbu, Kota Bekasi",
+   "kota": "Bekasi",
+   "tanggal": "2026-12-21",
+   "mulai": "10:00",
+   "selesai": "",
+   "kategori": "Kajian Kitab",
+   "deskripsi": "Khusus akhwat; dari daftar agregator kajiansunnah.info.",
+   "online": false,
+   "tautan": "",
+   "sumber": [
+    "https://kajiansunnah.info/kota/kota-bekasi/"
+   ],
+   "terakhir_terlihat": "2026-12-10",
+   "confidence": "sedang",
+   "id": "ag_c0f68b0fba",
+   "pertama_terlihat": "2026-12-10"
+  },
+  {
    "judul": "Tafsir Juz 'Amma (Syaikh Muhammad bin Shalih Al-Utsaimin)",
    "pemateri": "Ustadz Muhammad Shoim",
    "lokasi": "Masjid Ar Risalah Pejuang",
@@ -6859,7 +7124,7 @@
    "sumber": [
     "https://kajiansunnah.info/kota/kota-bekasi/"
    ],
-   "terakhir_terlihat": "2026-12-04",
+   "terakhir_terlihat": "2026-12-10",
    "confidence": "sedang",
    "id": "ag_4aa247f890",
    "pertama_terlihat": "2026-12-04"
@@ -6880,7 +7145,7 @@
    "sumber": [
     "https://kajiansunnah.info/kota/kota-bekasi/"
    ],
-   "terakhir_terlihat": "2026-12-04",
+   "terakhir_terlihat": "2026-12-10",
    "confidence": "sedang",
    "id": "ag_1727b32d7d",
    "pertama_terlihat": "2026-12-04"
@@ -6901,7 +7166,7 @@
    "sumber": [
     "https://kajiansunnah.info/kota/kota-bekasi/"
    ],
-   "terakhir_terlihat": "2026-12-04",
+   "terakhir_terlihat": "2026-12-10",
    "confidence": "sedang",
    "id": "ag_e4b3891d68",
    "pertama_terlihat": "2026-12-04"
