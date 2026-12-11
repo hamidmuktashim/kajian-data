@@ -1,6 +1,6 @@
 {
  "versi": 2,
- "diperbarui": "2026-12-10T08:15+07:00",
+ "diperbarui": "2026-12-11T08:12+07:00",
  "kota": [
   "Bandung",
   "Bekasi",
@@ -17,7 +17,7 @@
   "Yogyakarta"
  ],
  "jumlah": 324,
- "jumlah_agenda": 35,
+ "jumlah_agenda": 30,
  "kajian": [
   {
    "judul": "Kajian Tafsir Taisir Al-Karim Ar-Rahman",
@@ -4558,7 +4558,7 @@
     "https://sites.google.com/view/assunnahmakassar/jadwal-kajian",
     "https://t.me/passunnahmks/4953"
    ],
-   "terakhir_terlihat": "2026-12-05",
+   "terakhir_terlihat": "2026-12-11",
    "confidence": "tinggi",
    "id": "kj_b21cd25c6c",
    "pertama_terlihat": "2026-09-18"
@@ -4651,11 +4651,12 @@
    "kategori": "Hadits",
    "deskripsi": "Kajian rutin Selasa ba'da Maghrib, kitab karya Muhammad bin Ismail Al-Bukhariy.",
    "sumber": [
+    "https://t.me/passunnahmks/5089",
     "https://t.me/passunnahmks/5069",
     "https://sites.google.com/view/assunnahmakassar/jadwal-kajian",
     "https://t.me/passunnahmks/4958"
    ],
-   "terakhir_terlihat": "2026-12-05",
+   "terakhir_terlihat": "2026-12-11",
    "confidence": "tinggi",
    "id": "kj_084bbe40ea",
    "pertama_terlihat": "2026-09-18"
@@ -4752,7 +4753,7 @@
     "https://sites.google.com/view/assunnahmakassar/jadwal-kajian",
     "https://t.me/passunnahmks/4963"
    ],
-   "terakhir_terlihat": "2026-12-05",
+   "terakhir_terlihat": "2026-12-11",
    "confidence": "tinggi",
    "id": "kj_fc17ef893a",
    "pertama_terlihat": "2026-09-18"
@@ -5789,12 +5790,12 @@
    "kategori": "Kajian Umum",
    "deskripsi": "Majelis Taman Surga hari Senin, kajian pagi dengan pemateri bergantian tiap pekan.",
    "sumber": [
+    "https://t.me/masjidpogungdalangan/12478",
     "https://t.me/masjidpogungdalangan/12428",
     "https://t.me/masjidpogungdalangan/12325",
-    "https://t.me/masjidpogungdalangan/12283",
-    "https://t.me/masjidpogungdalangan/12233"
+    "https://t.me/masjidpogungdalangan/12283"
    ],
-   "terakhir_terlihat": "2026-11-29",
+   "terakhir_terlihat": "2026-12-06",
    "confidence": "tinggi",
    "id": "kj_c7050c1ec4",
    "pertama_terlihat": "2026-11-17"
@@ -5811,12 +5812,12 @@
    "kategori": "Kajian Umum",
    "deskripsi": "Kajian jelang buka puasa sunnah Senin, pukul 16.45 sampai Maghrib, pemateri bergantian.",
    "sumber": [
+    "https://t.me/masjidpogungdalangan/12478",
     "https://t.me/masjidpogungdalangan/12428",
     "https://t.me/masjidpogungdalangan/12325",
-    "https://t.me/masjidpogungdalangan/12283",
-    "https://t.me/masjidpogungdalangan/12233"
+    "https://t.me/masjidpogungdalangan/12283"
    ],
-   "terakhir_terlihat": "2026-11-29",
+   "terakhir_terlihat": "2026-12-06",
    "confidence": "tinggi",
    "id": "kj_5e89b12c56",
    "pertama_terlihat": "2026-11-17"
@@ -5833,12 +5834,12 @@
    "kategori": "Kajian Umum",
    "deskripsi": "Kajian rutin Senin pukul 17.00 WIB sampai menjelang maghrib, terbuka untuk umum, pemateri bergantian.",
    "sumber": [
+    "https://t.me/masjidpogungraya/8630",
     "https://t.me/masjidpogungraya/8617",
     "https://t.me/masjidpogungraya/8606",
-    "https://t.me/masjidpogungraya/8591",
-    "https://t.me/masjidpogungraya/8578"
+    "https://t.me/masjidpogungraya/8591"
    ],
-   "terakhir_terlihat": "2026-11-30",
+   "terakhir_terlihat": "2026-12-06",
    "confidence": "tinggi",
    "id": "kj_c62d6bde78",
    "pertama_terlihat": "2026-11-17"
@@ -5874,12 +5875,12 @@
    "kategori": "Kajian Umum",
    "deskripsi": "Kajian malam Senin \"Bada Maghrib - Isya\"; sempat diliburkan pada 2 dan 9 November 2026.",
    "sumber": [
+    "https://t.me/masjidpogungdalangan/12478",
     "https://t.me/masjidpogungdalangan/12428",
     "https://t.me/masjidpogungdalangan/12325",
-    "https://t.me/masjidpogungdalangan/12283",
-    "https://t.me/masjidpogungdalangan/12233"
+    "https://t.me/masjidpogungdalangan/12283"
    ],
-   "terakhir_terlihat": "2026-11-29",
+   "terakhir_terlihat": "2026-12-06",
    "confidence": "tinggi",
    "id": "kj_7a0b986ec9",
    "pertama_terlihat": "2026-11-17"
@@ -5894,14 +5895,14 @@
    "mulai": "19:30",
    "selesai": "20:30",
    "kategori": "Hadits",
-   "deskripsi": "Kajian rutin kitab Riyadhus Shalihin Senin malam (malam Selasa) ba'da Isya, terbuka untuk umum; diumumkan per pertemuan (19 Okt & 9 Nov 2026).",
+   "deskripsi": "Kajian rutin Riyadhus Shalihin Senin malam ba'da Isya, terbuka untuk umum; sumber berbeda jam: kanal Rumaysho menulis 19.30, kanal kajianjogja menulis \"Bakda Isya, pukul 20.45\" (7 Des 2026).",
    "sumber": [
+    "https://t.me/kajianjogja/23701",
+    "https://t.me/rumayshocom/10575",
     "https://t.me/kajianjogja/23682",
-    "https://t.me/kajianjogja/23638",
-    "https://t.me/kajianjogja/23614",
-    "https://t.me/s/kajianjogja"
+    "https://t.me/kajianjogja/23638"
    ],
-   "terakhir_terlihat": "2026-11-30",
+   "terakhir_terlihat": "2026-12-07",
    "confidence": "sedang",
    "id": "kj_7a3632d1e0",
    "pertama_terlihat": "2026-11-11"
@@ -5937,11 +5938,12 @@
    "kategori": "Kajian Muslimah",
    "deskripsi": "Kajian rutin Selasa pagi khusus muslimah membahas Bulughul Maram (pertemuan perdana 10 Nov 2026), disiarkan Rumaysho TV.",
    "sumber": [
+    "https://t.me/rumayshocom/10580",
     "https://t.me/kajianjogja/23659",
     "https://t.me/kajianjogja/23617",
     "https://t.me/s/kajianjogja"
    ],
-   "terakhir_terlihat": "2026-11-23",
+   "terakhir_terlihat": "2026-12-08",
    "confidence": "sedang",
    "id": "kj_7762a36417",
    "pertama_terlihat": "2026-11-11"
@@ -5996,12 +5998,12 @@
    "kategori": "Kajian Kitab",
    "deskripsi": "\"Ba'da Maghrib - selesai\", membahas buku Menjaga Qalbu karya Syaikh Abdurrazzaq bin Abdil Muhsin; diliburkan pada Selasa 17 November 2026.",
    "sumber": [
+    "https://t.me/masjidpogungdalangan/12486",
     "https://t.me/masjidpogungdalangan/12433",
     "https://t.me/masjidpogungdalangan/12384",
-    "https://t.me/masjidpogungdalangan/12242",
-    "https://t.me/masjidpogungdalangan/12331"
+    "https://t.me/masjidpogungdalangan/12242"
    ],
-   "terakhir_terlihat": "2026-11-30",
+   "terakhir_terlihat": "2026-12-07",
    "confidence": "tinggi",
    "id": "kj_e674ad0f68",
    "pertama_terlihat": "2026-11-17"
@@ -6018,12 +6020,12 @@
    "kategori": "Kajian Kitab",
    "deskripsi": "\"Ba'da Maghrib - Selesai\", pembahasan kitab Mendulang Mutiara Faidah dari Kisah Nabi dan Rasul.",
    "sumber": [
+    "https://t.me/masjidpogungraya/8631",
     "https://t.me/masjidpogungraya/8618",
     "https://t.me/masjidpogungraya/8607",
-    "https://t.me/masjidpogungraya/8592",
-    "https://t.me/masjidpogungraya/8579"
+    "https://t.me/masjidpogungraya/8592"
    ],
-   "terakhir_terlihat": "2026-11-30",
+   "terakhir_terlihat": "2026-12-08",
    "confidence": "tinggi",
    "id": "kj_33d24ccc79",
    "pertama_terlihat": "2026-11-17"
@@ -6080,12 +6082,12 @@
    "kategori": "Kajian Kitab",
    "deskripsi": "\"Ba'da Maghrib - selesai\", membahas kitab Sunanun Nabiyya wa Adzkaruhul Yaumiyyah karya Syaikh Abdullah bin Hamud Al Farih.",
    "sumber": [
+    "https://t.me/masjidpogungdalangan/12494",
     "https://t.me/masjidpogungdalangan/12440",
     "https://t.me/masjidpogungdalangan/12390",
-    "https://t.me/masjidpogungdalangan/12338",
-    "https://t.me/masjidpogungdalangan/12290"
+    "https://t.me/masjidpogungdalangan/12338"
    ],
-   "terakhir_terlihat": "2026-12-01",
+   "terakhir_terlihat": "2026-12-08",
    "confidence": "tinggi",
    "id": "kj_c5e3a6fcb1",
    "pertama_terlihat": "2026-11-17"
@@ -6102,12 +6104,12 @@
    "kategori": "Kajian Kitab",
    "deskripsi": "\"Ba'da Maghrib - selesai\", kitab Ad-Daa' wa Ad-Dawaa' karya Ibnul Qayyim; pada 4 November 2026 diisi Ustadz Sulaiman Rasyid.",
    "sumber": [
+    "https://t.me/masjidpogungraya/8633",
     "https://t.me/masjidpogungraya/8621",
     "https://t.me/masjidpogungraya/8609",
-    "https://t.me/masjidpogungraya/8594",
-    "https://t.me/masjidpogungraya/8581"
+    "https://t.me/masjidpogungraya/8594"
    ],
-   "terakhir_terlihat": "2026-12-01",
+   "terakhir_terlihat": "2026-12-08",
    "confidence": "tinggi",
    "id": "kj_10204febe1",
    "pertama_terlihat": "2026-11-17"
@@ -6122,13 +6124,14 @@
    "mulai": "19:30",
    "selesai": "21:00",
    "kategori": "Kajian Kitab",
-   "deskripsi": "Kajian Rutin Malam Kamis (Rabu malam) di Gunungkidul, terbuka untuk muslim dan muslimah.",
+   "deskripsi": "Kajian Rutin Malam Kamis (Rabu malam), terbuka untuk muslim dan muslimah; kajianjogja menulis 19.30–21.00, kanal Rumaysho menulis 20.00 - selesai (9 Des 2026).",
    "sumber": [
+    "https://t.me/kajianjogja/23704",
+    "https://t.me/rumayshocom/10597",
     "https://t.me/kajianjogja/23688",
-    "https://t.me/kajianjogja/23668",
-    "https://t.me/kajianjogja/23647"
+    "https://t.me/kajianjogja/23668"
    ],
-   "terakhir_terlihat": "2026-12-02",
+   "terakhir_terlihat": "2026-12-09",
    "confidence": "sedang",
    "id": "kj_4fdb71398d",
    "pertama_terlihat": "2026-11-29"
@@ -6145,12 +6148,12 @@
    "kategori": "Kajian Muslimah",
    "deskripsi": "Majelis Taman Surga hari Kamis, kajian muslimah; diliburkan pada 12 November 2026.",
    "sumber": [
+    "https://t.me/masjidpogungdalangan/12502",
     "https://t.me/masjidpogungdalangan/12454",
     "https://t.me/masjidpogungdalangan/12399",
-    "https://t.me/masjidpogungdalangan/12348",
-    "https://t.me/masjidpogungdalangan/12259"
+    "https://t.me/masjidpogungdalangan/12348"
    ],
-   "terakhir_terlihat": "2026-12-02",
+   "terakhir_terlihat": "2026-12-10",
    "confidence": "tinggi",
    "id": "kj_f3de6ba18f",
    "pertama_terlihat": "2026-11-17"
@@ -6195,7 +6198,7 @@
   },
   {
    "judul": "Kajian Jelang Buka Puasa Sunnah Kamis MPD",
-   "pemateri": "Ustadz Ristiyan Ragil P., S.T., M.T.",
+   "pemateri": "Ustadz Ristiyan Ragil, S.T., M.T. / Ustadz Wiwit Hardi Priyanto (pemateri berganti antarpekan)",
    "lokasi": "Masjid Pogung Dalangan",
    "alamat": "Pogung Kampung Hijrah, Yogyakarta",
    "kota": "Yogyakarta",
@@ -6203,14 +6206,14 @@
    "mulai": "16:45",
    "selesai": "",
    "kategori": "Kajian Umum",
-   "deskripsi": "Kajian jelang buka puasa sunnah Kamis sampai menjelang Maghrib; pengumuman 12 Nov menulis 16.45, pengumuman 5 Nov menulis 16.30.",
+   "deskripsi": "Kajian jelang buka puasa sunnah Kamis, pukul 16.45 WIB - menjelang Maghrib; pemateri berganti (26 Nov 2026 Ustadz Ristiyan Ragil, 10 Des 2026 Ustadz Wiwit Hardi Priyanto).",
    "sumber": [
+    "https://t.me/masjidpogungdalangan/12502",
     "https://t.me/masjidpogungdalangan/12454",
     "https://t.me/masjidpogungdalangan/12399",
-    "https://t.me/masjidpogungdalangan/12348",
-    "https://t.me/masjidpogungdalangan/12300"
+    "https://t.me/masjidpogungdalangan/12348"
    ],
-   "terakhir_terlihat": "2026-12-02",
+   "terakhir_terlihat": "2026-12-10",
    "confidence": "tinggi",
    "id": "kj_b86e803242",
    "pertama_terlihat": "2026-11-17"
@@ -6227,12 +6230,12 @@
    "kategori": "Kajian Umum",
    "deskripsi": "Kajian rutin Kamis pukul 17.00 sampai selesai, terbuka untuk umum, pemateri bergantian.",
    "sumber": [
+    "https://t.me/masjidpogungraya/8635",
     "https://t.me/masjidpogungraya/8623",
     "https://t.me/masjidpogungraya/8611",
-    "https://t.me/masjidpogungraya/8597",
-    "https://t.me/masjidpogungraya/8583"
+    "https://t.me/masjidpogungraya/8597"
    ],
-   "terakhir_terlihat": "2026-12-02",
+   "terakhir_terlihat": "2026-12-10",
    "confidence": "tinggi",
    "id": "kj_5e9171f1ad",
    "pertama_terlihat": "2026-11-17"
@@ -6249,12 +6252,12 @@
    "kategori": "Kajian Kitab",
    "deskripsi": "Kajian rutin Kamis malam (Maghrib–Isya) untuk umum, kitab Riyadhus Shalihin dan Matan Taqrib, dengan tanya jawab.",
    "sumber": [
+    "https://t.me/masjidpogungdalangan/12502",
+    "https://t.me/rumayshocom/10603",
     "https://t.me/masjidpogungdalangan/12454",
-    "https://t.me/masjidpogungdalangan/12399",
-    "https://t.me/kajianjogja/23674",
-    "https://t.me/masjidpogungdalangan/12348"
+    "https://t.me/masjidpogungdalangan/12399"
    ],
-   "terakhir_terlihat": "2026-12-02",
+   "terakhir_terlihat": "2026-12-10",
    "confidence": "tinggi",
    "id": "kj_c9978a1fcc",
    "pertama_terlihat": "2026-11-11"
@@ -6290,12 +6293,12 @@
    "kategori": "Parenting",
    "deskripsi": "Kajian parenting hari Jumat \"Ba'da Maghrib - Isya\", pemateri bergantian; diliburkan pada 6 November 2026.",
    "sumber": [
+    "https://t.me/masjidpogungdalangan/12509",
     "https://t.me/masjidpogungdalangan/12460",
     "https://t.me/masjidpogungdalangan/12406",
-    "https://t.me/masjidpogungdalangan/12356",
-    "https://t.me/masjidpogungdalangan/12308"
+    "https://t.me/masjidpogungdalangan/12356"
    ],
-   "terakhir_terlihat": "2026-12-03",
+   "terakhir_terlihat": "2026-12-10",
    "confidence": "tinggi",
    "id": "kj_354d908b58",
    "pertama_terlihat": "2026-11-17"
@@ -6312,12 +6315,12 @@
    "kategori": "Fiqih",
    "deskripsi": "Ba'da Maghrib - selesai; pembahasan Kitab Arbaunal Qalbiyyah karya Syaikh Muhammad Shalih Al-Munajjid, terbuka untuk umum (putra dan putri).",
    "sumber": [
+    "https://t.me/masjidpogungraya/8638",
     "https://t.me/masjidpogungraya/8626",
     "https://t.me/masjidpogungraya/8601",
-    "https://t.me/masjidpogungraya/8587",
-    "https://t.me/masjidpogungraya/8574"
+    "https://t.me/masjidpogungraya/8587"
    ],
-   "terakhir_terlihat": "2026-12-04",
+   "terakhir_terlihat": "2026-12-10",
    "confidence": "tinggi",
    "id": "kj_c684357ffa",
    "pertama_terlihat": "2026-11-17"
@@ -6363,7 +6366,7 @@
   },
   {
    "judul": "Kajian Sabtu Malam MPD",
-   "pemateri": "Ustadz Ristiyan Ragil, S.T., M.T.",
+   "pemateri": "Ustadz Ristiyan Ragil, S.T., M.T. / Ustadz Yulian Purnama, S.Kom. (pemateri berganti antarpekan)",
    "lokasi": "Masjid Pogung Dalangan",
    "alamat": "Pogung Kampung Hijrah, Yogyakarta",
    "kota": "Yogyakarta",
@@ -6371,14 +6374,14 @@
    "mulai": "18:15",
    "selesai": "",
    "kategori": "Aqidah",
-   "deskripsi": "Kajian Sabtu malam ba'da Maghrib - selesai, membahas Kitab Ushulus Sunnah; pemateri bisa berganti (21 Nov 2026 diisi Ustadz Ristiyan Ragil, S.T., M.T.).",
+   "deskripsi": "Kajian Sabtu malam ba'da Maghrib - selesai, membahas Kitab Ushulus Sunnah; pemateri berganti (28 Nov 2026 Ustadz Ristiyan Ragil, 5 Des 2026 Ustadz Yulian Purnama).",
    "sumber": [
+    "https://t.me/masjidpogungdalangan/12469",
     "https://t.me/masjidpogungdalangan/12416",
     "https://t.me/masjidpogungdalangan/12364",
-    "https://t.me/masjidpogungdalangan/12316",
-    "https://t.me/masjidpogungdalangan/12276"
+    "https://t.me/masjidpogungdalangan/12316"
    ],
-   "terakhir_terlihat": "2026-11-28",
+   "terakhir_terlihat": "2026-12-05",
    "confidence": "tinggi",
    "id": "kj_1a56aefca1",
    "pertama_terlihat": "2026-11-17"
@@ -6393,15 +6396,15 @@
    "mulai": "18:15",
    "selesai": "",
    "kategori": "Kajian Umum",
-   "deskripsi": "\"Yuk Ngaji Bareng Sabtu Malam di Masjid Pogung Raya\", ba'da Maghrib - selesai, terbuka untuk umum; diumumkan tiap Sabtu (31 Okt, 7, 14, 21 Nov 2026) dengan pemateri berganti.",
+   "deskripsi": "\"Yuk Ngaji Bareng Sabtu Malam di Masjid Pogung Raya\", ba'da Maghrib - selesai, terbuka untuk umum; diumumkan tiap Sabtu dengan pemateri berganti (5 Des 2026 Ustadz Doni Saputra).",
    "sumber": [
+    "https://t.me/masjidpogungraya/8628",
     "https://t.me/masjidpogungraya/8614",
     "https://t.me/masjidpogungraya/8604",
-    "https://t.me/masjidpogungraya/8589",
-    "https://t.me/masjidpogungraya/8576"
+    "https://t.me/masjidpogungraya/8589"
    ],
-   "terakhir_terlihat": "2026-11-27",
-   "confidence": "sedang",
+   "terakhir_terlihat": "2026-12-05",
+   "confidence": "tinggi",
    "id": "kj_2cae076d66",
    "pertama_terlihat": "2026-11-23"
   },
@@ -6426,112 +6429,6 @@
   }
  ],
  "agenda": [
-  {
-   "judul": "Bincang Buku & Menggali Ilmu: Yang Allah Pilihkan untuk Perempuan (Kajian Akhwat)",
-   "pemateri": "Ummu Abia",
-   "lokasi": "Edensor Hills Sentul",
-   "alamat": "Bojong Koneng, Babakan Madang, Kabupaten Bogor 16810",
-   "kota": "Bogor",
-   "tanggal": "2026-12-09",
-   "mulai": "09:00",
-   "selesai": "",
-   "kategori": "Kajian Muslimah",
-   "deskripsi": "Kajian akhwat, bincang buku (satu sumber agregator).",
-   "online": false,
-   "tautan": "",
-   "sumber": [
-    "https://majlis.id/events/8e1f3b84-1d6a-4b0a-ba2b-15914cac98e9"
-   ],
-   "terakhir_terlihat": "2026-12-07",
-   "confidence": "sedang",
-   "id": "ag_3b42eeeefe",
-   "pertama_terlihat": "2026-12-07"
-  },
-  {
-   "judul": "50 Sebab Terhindar dari Siksa Kubur",
-   "pemateri": "Ustadz Najmi Umar Bakkar",
-   "lokasi": "Masjid At Taufiq Cempaka Putih Timur",
-   "alamat": "Cempaka Putih Timur, Kec. Cempaka Putih, Jakarta Pusat",
-   "kota": "Jakarta Pusat",
-   "tanggal": "2026-12-09",
-   "mulai": "09:30",
-   "selesai": "",
-   "kategori": "Kajian Tematik",
-   "deskripsi": "09.30 WIB – selesai.",
-   "online": false,
-   "tautan": "",
-   "sumber": [
-    "https://kajiansunnah.info/kajian/50-sebab-terhindar-dari-siksa-kubur-ustadz-najmi-bin-umar-bakkar/"
-   ],
-   "terakhir_terlihat": "2026-12-09",
-   "confidence": "sedang",
-   "id": "ag_b9bb3bae42",
-   "pertama_terlihat": "2026-12-09"
-  },
-  {
-   "judul": "Arbain Nawawi: Agama Adalah Nasihat",
-   "pemateri": "Ustadz Habib Taufiq Al Haddad, ST., SH., MM",
-   "lokasi": "Masjid Baitul Huda Kebon Kacang",
-   "alamat": "Jl. Kebun Kacang No. 31, Tanah Abang, Jakarta Pusat",
-   "kota": "Jakarta Pusat",
-   "tanggal": "2026-12-09",
-   "mulai": "18:15",
-   "selesai": "",
-   "kategori": "Kajian Kitab",
-   "deskripsi": "Ba'da Maghrib – selesai; terbuka untuk umum (gratis).",
-   "online": false,
-   "tautan": "",
-   "sumber": [
-    "https://t.me/jadwalkajianID/388289",
-    "https://kajiansunnah.info/kajian/arbain-nawawi-agama-adalah-nasihat-ustadz-habib-taufiq-al-haddad-st-sh-mm/"
-   ],
-   "terakhir_terlihat": "2026-12-08",
-   "confidence": "sedang",
-   "id": "ag_279a546b45",
-   "pertama_terlihat": "2026-12-09"
-  },
-  {
-   "judul": "Kajian Kitab Al-Adab Al-Mufrad",
-   "pemateri": "Ustadz Gigih Surya Nugraha, SH",
-   "lokasi": "Masjid Al Istiqomah",
-   "alamat": "Jl. Kelapa Sawit Raya, Kelapa Gading Timur, Jakarta Utara",
-   "kota": "Jakarta Utara",
-   "tanggal": "2026-12-09",
-   "mulai": "18:15",
-   "selesai": "",
-   "kategori": "Kajian Kitab",
-   "deskripsi": "Ba'da Maghrib – Isya; kajian rutin Rabu pekan ke-2 & ke-4, terbuka untuk ikhwan dan akhwat.",
-   "online": false,
-   "tautan": "",
-   "sumber": [
-    "https://t.me/jadwalkajianID/388328"
-   ],
-   "terakhir_terlihat": "2026-12-08",
-   "confidence": "sedang",
-   "id": "ag_9bf6b1539d",
-   "pertama_terlihat": "2026-12-09"
-  },
-  {
-   "judul": "Kesyirikan Sekarang Lebih Parah Daripada Dahulu (Bag. 2) — Kitab Qowa'idul Arba'",
-   "pemateri": "Ustadz Gemma Ilhamy, M.Pd.I.",
-   "lokasi": "Masjid Jami' Makkah",
-   "alamat": "Jl. Bendul Merisi Tengah No. 52, Surabaya",
-   "kota": "Surabaya",
-   "tanggal": "2026-12-09",
-   "mulai": "18:15",
-   "selesai": "",
-   "kategori": "Kajian Tematik",
-   "deskripsi": "Kajian rutin Surabaya Mengaji setiap Rabu genap (pertemuan ke-28), Rabu ba'da Maghrib, gratis untuk umum.",
-   "online": false,
-   "tautan": "",
-   "sumber": [
-    "https://t.me/surabayamengaji/45254"
-   ],
-   "terakhir_terlihat": "2026-12-07",
-   "confidence": "tinggi",
-   "id": "ag_29f1028b0e",
-   "pertama_terlihat": "2026-12-08"
-  },
   {
    "judul": "Kajian Khusus Muslimah: Kitab Fiqih Muamalah – Bab Akad Salam",
    "pemateri": "Ustadz Kautsar Eka Perkasa, Lc",
@@ -6797,19 +6694,20 @@
    "alamat": "",
    "kota": "Yogyakarta",
    "tanggal": "2026-12-12",
-   "mulai": "07:30",
+   "mulai": "07:00",
    "selesai": "14:30",
    "kategori": "Dauroh",
-   "deskripsi": "Umum (ikhwan & akhawat), kuota 300 orang, offline di Masjid Pogung Dalangan atau online via Zoom; pendaftaran ditutup 10 Desember 2026.",
+   "deskripsi": "Umum (ikhwan & akhawat), kitab panduan dan makan siang gratis, siaran langsung YouTube; pengumuman 5 Des menulis 07.00–14.30 (pengumuman awal 21 Nov menulis 07.30).",
    "online": false,
    "tautan": "https://daftarsakinah.com",
    "sumber": [
+    "https://t.me/masjidpogungdalangan/12474",
     "https://t.me/masjidpogungdalangan/12366"
    ],
-   "terakhir_terlihat": "2026-11-21",
+   "terakhir_terlihat": "2026-12-05",
    "confidence": "tinggi",
-   "id": "ag_2d6077ec51",
-   "pertama_terlihat": "2026-11-23"
+   "id": "ag_191c6ced5a",
+   "pertama_terlihat": "2026-12-11"
   },
   {
    "judul": "Curhat Pra Nikah Syar'i (SAMDAY CPNS)",

@@ -137,3 +137,5 @@ Pencarian web umum Cimahi/Soreang/Cileunyi/Jakarta Pusat/Jakarta Utara — hanya
 https://jadwalkajian.com/jadwal-kajian/depok/ , https://jadwalkajian.com/jadwal-kajian/bekasi/ — tidak dicoba (404 berulang sejak 2026-09-17) (2026-12-10)
 https://www.miasdepok.com/kajian — hidup tapi hanya kerangka aplikasi JavaScript, jadwal tidak terbaca tanpa browser; MIAS diverifikasi lewat Telegram (2026-12-10)
 Pencarian web umum Depok/Bekasi — hanya jadwal sholat/imsakiyah & berita; tidak ada jadwal kajian rutin berhari+jam+lokasi yang baru (2026-12-10)
+https://masjidjogokariyan.com — HTTP 523 (origin tidak terjangkau), dicoba 2x (2026-12-11), jangan coba lagi sampai 2027-01-10
+Pencarian web umum Yogyakarta/Sleman/Makassar — hanya berita liputan & jadwal sholat; tidak ada jadwal kajian rutin berhari+jam yang baru (2026-12-11)
