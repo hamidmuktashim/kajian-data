@@ -139,3 +139,14 @@ https://www.miasdepok.com/kajian — hidup tapi hanya kerangka aplikasi JavaScri
 Pencarian web umum Depok/Bekasi — hanya jadwal sholat/imsakiyah & berita; tidak ada jadwal kajian rutin berhari+jam+lokasi yang baru (2026-12-10)
 https://masjidjogokariyan.com — HTTP 523 (origin tidak terjangkau), dicoba 2x (2026-12-11), jangan coba lagi sampai 2027-01-10
 Pencarian web umum Yogyakarta/Sleman/Makassar — hanya berita liputan & jadwal sholat; tidak ada jadwal kajian rutin berhari+jam yang baru (2026-12-11)
+https://tarbiyahsunnah.com/event_tag/kajian-rutin/ — hidup lagi (2026-12-12): Al-Ukhuwwah Kamis/Jumat terlihat 3–4 Des 2026; MIMBA TV Kamis 20.00 berganti kitab ke Jami' min Bulughil Maram (3 Des); tidak ada acara Kota Bandung yang akan datang
+https://kajiansunnahbandung.web.id — masih diretas (post spam kasino terbaru 4 Des 2026) (2026-12-12), jangan coba lagi sampai 2027-01-11
+https://t.me/s/infokajianbandung — hidup tapi tidak aktif, post terakhir 11 Jun 2026 (2026-12-12), tidak perlu dicek ulang sampai 2027-01-11
+https://almultazambandung.com/jadwal-kajian — HTTP 500 (2026-12-12), jangan coba lagi sampai 2027-01-11
+https://kajiansunnah.info/kota/bandung/ — 404 (2026-12-12)
+https://kabarharmoni.com , https://masjidrayaaljabbar.com , https://alsofwa.com — hidup, tetap tanpa jadwal berhari+jam (berita umum / "tiap ba'da Subuh dan Dzuhur" / tanpa jam) (2026-12-12)
+https://t.me/s/markazilmuofficial — hidup, post terbaru 3 Des 2026 hanya faedah ilmiah, tanpa agenda bertanggal Bandung (2026-12-12)
+https://www.masjidagungalazhar.com/program/... — curl kena halaman verifikasi bot, tetapi terbaca lewat WebFetch; 7 majelis tidak berubah (2026-12-12)
+https://majlis.id/organizers/masjid-nurul%20iman%20blok%20m%20square — hidup dan kini memuat jadwal 10–13 Des 2026 (dipakai untuk agenda); label judul tampak tertukar antar-sesi (2026-12-12)
+https://masjidrayapondokindah.com — tidak dicoba (jeda sampai 2026-12-12); entri Pondok Indah tidak terverifikasi ulang sejak 2026-09-19
+Pencarian web umum Kota Bandung/Jakarta Selatan — hanya berita, jurnal & jadwal sholat; tidak ada jadwal kajian rutin berhari+jam+lokasi yang baru (2026-12-12)

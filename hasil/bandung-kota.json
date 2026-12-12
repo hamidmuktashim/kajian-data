@@ -1,6 +1,6 @@
 {
  "kota": "Bandung",
- "dicek": "2026-12-06",
+ "dicek": "2026-12-12",
  "kajian": [
   {
    "judul": "Kajian Tafsir Taisir Al-Karim Ar-Rahman",
@@ -16,7 +16,7 @@
    "sumber": [
     "https://www.alhijrahbandung.com/p/jadwal-kajian.html"
    ],
-   "terakhir_terlihat": "2026-12-06",
+   "terakhir_terlihat": "2026-12-12",
    "confidence": "tinggi"
   },
   {
@@ -33,7 +33,7 @@
    "sumber": [
     "https://www.alhijrahbandung.com/p/jadwal-kajian.html"
    ],
-   "terakhir_terlihat": "2026-12-06",
+   "terakhir_terlihat": "2026-12-12",
    "confidence": "tinggi"
   },
   {
@@ -50,7 +50,7 @@
    "sumber": [
     "https://www.alhijrahbandung.com/p/jadwal-kajian.html"
    ],
-   "terakhir_terlihat": "2026-12-06",
+   "terakhir_terlihat": "2026-12-12",
    "confidence": "tinggi"
   },
   {
@@ -67,7 +67,7 @@
    "sumber": [
     "https://www.alhijrahbandung.com/p/jadwal-kajian.html"
    ],
-   "terakhir_terlihat": "2026-12-06",
+   "terakhir_terlihat": "2026-12-12",
    "confidence": "tinggi"
   },
   {
@@ -84,26 +84,8 @@
    "sumber": [
     "https://www.alhijrahbandung.com/p/jadwal-kajian.html"
    ],
-   "terakhir_terlihat": "2026-12-06",
+   "terakhir_terlihat": "2026-12-12",
    "confidence": "tinggi"
-  },
-  {
-   "judul": "Kajian Kitab Arbain An-Nawawi",
-   "pemateri": "Ustadz Hary Badar bin Marwan",
-   "lokasi": "Studio MIMBA TV",
-   "alamat": "Jl. Kebon Gedang No. 99, Gatot Subroto, Kota Bandung",
-   "kota": "Bandung",
-   "hari": 4,
-   "mulai": "20:00",
-   "selesai": "21:00",
-   "kategori": "Hadits",
-   "deskripsi": "Kajian rutin Kamis malam kitab Arbain An-Nawawi.",
-   "sumber": [
-    "https://tarbiyahsunnah.com/event/bahaya-memenuhi-perut-anjuran-makan-secukupnya-ustadz-hary-badar-bin-marwan/",
-    "https://tarbiyahsunnah.com/event_tag/kajian-rutin/"
-   ],
-   "terakhir_terlihat": "2026-11-05",
-   "confidence": "sedang"
   },
   {
    "judul": "Kajian Kitab Fiqhul Muyassar",
@@ -119,7 +101,7 @@
    "sumber": [
     "https://www.alhijrahbandung.com/p/jadwal-kajian.html"
    ],
-   "terakhir_terlihat": "2026-12-06",
+   "terakhir_terlihat": "2026-12-12",
    "confidence": "tinggi"
   },
   {
@@ -136,7 +118,7 @@
    "sumber": [
     "https://www.alhijrahbandung.com/p/jadwal-kajian.html"
    ],
-   "terakhir_terlihat": "2026-12-06",
+   "terakhir_terlihat": "2026-12-12",
    "confidence": "tinggi"
   },
   {
@@ -153,7 +135,7 @@
    "sumber": [
     "https://www.alhijrahbandung.com/p/jadwal-kajian.html"
    ],
-   "terakhir_terlihat": "2026-12-06",
+   "terakhir_terlihat": "2026-12-12",
    "confidence": "tinggi"
   },
   {
@@ -170,7 +152,7 @@
    "sumber": [
     "https://www.alhijrahbandung.com/p/jadwal-kajian.html"
    ],
-   "terakhir_terlihat": "2026-12-06",
+   "terakhir_terlihat": "2026-12-12",
    "confidence": "tinggi"
   },
   {
@@ -185,10 +167,10 @@
    "kategori": "Kajian Kitab",
    "deskripsi": "Kajian Bareng Offline terbuka untuk umum, Kamis sore pukul 16.00 WIB, Kitab A'malul Qulub; ditandai Kajian Rutin oleh Tarbiyah Sunnah.",
    "sumber": [
-    "https://tarbiyahsunnah.com/event/tingkatan-manusia-dalam-hal-wara-ustadz-abu-haidar-as-sundawy/",
-    "https://tarbiyahsunnah.com/event_tag/kajian-rutin/"
+    "https://tarbiyahsunnah.com/event_tag/kajian-rutin/",
+    "https://tarbiyahsunnah.com/event/tingkatan-manusia-dalam-hal-wara-ustadz-abu-haidar-as-sundawy/"
    ],
-   "terakhir_terlihat": "2026-11-05",
+   "terakhir_terlihat": "2026-12-03",
    "confidence": "sedang"
   },
   {
@@ -203,10 +185,10 @@
    "kategori": "Kajian Kitab",
    "deskripsi": "Kajian Bareng Offline terbuka untuk umum, Jumat sore pukul 16.00 WIB; ditandai Kajian Rutin oleh Tarbiyah Sunnah.",
    "sumber": [
-    "https://tarbiyahsunnah.com/event/mengkultuskan-orang-shalih-bag-02-ustadz-abu-haidar-as-sundawy/",
-    "https://tarbiyahsunnah.com/event_tag/kajian-rutin/"
+    "https://tarbiyahsunnah.com/event_tag/kajian-rutin/",
+    "https://tarbiyahsunnah.com/event/mengkultuskan-orang-shalih-bag-02-ustadz-abu-haidar-as-sundawy/"
    ],
-   "terakhir_terlihat": "2026-11-06",
+   "terakhir_terlihat": "2026-12-04",
    "confidence": "sedang"
   },
   {
@@ -221,12 +203,69 @@
    "kategori": "Kajian Muslimah",
    "deskripsi": "Kajian khusus muslimah 'Benteng Wanita Muslimah Dalam Menghadapi Gelombang Fitnah', Kamis pagi pukul 09.00 WIB; ditandai Kajian Rutin oleh Tarbiyah Sunnah.",
    "sumber": [
-    "https://tarbiyahsunnah.com/event/membekali-diri-dengan-taqwa-ustadz-abu-haidar-as-sundawy/",
+    "https://tarbiyahsunnah.com/event_tag/kajian-rutin/",
+    "https://tarbiyahsunnah.com/event/membekali-diri-dengan-taqwa-ustadz-abu-haidar-as-sundawy/"
+   ],
+   "terakhir_terlihat": "2026-12-03",
+   "confidence": "sedang"
+  },
+  {
+   "judul": "Kajian Kitab Jami' min Bulughil Maram (Kamis Malam)",
+   "pemateri": "Ustadz Hary Badar bin Marwan",
+   "lokasi": "Studio MIMBA TV",
+   "alamat": "Jl. Kebon Gedang No. 99, Gatot Subroto, Kota Bandung",
+   "kota": "Bandung",
+   "hari": 4,
+   "mulai": "20:00",
+   "selesai": "21:00",
+   "kategori": "Hadits",
+   "deskripsi": "Kajian Kamis malam Ustadz Hary Badar di Studio MIMBA TV; sejak 3 Des 2026 membahas Jami' min Bulughil Maram (sebelumnya Arbain An-Nawawi).",
+   "sumber": [
+    "https://tarbiyahsunnah.com/event_tag/kajian-rutin/page/2/",
     "https://tarbiyahsunnah.com/event_tag/kajian-rutin/"
    ],
-   "terakhir_terlihat": "2026-11-05",
+   "terakhir_terlihat": "2026-12-03",
    "confidence": "sedang"
   }
  ],
- "agenda": []
+ "agenda": [
+  {
+   "judul": "Kajian Anak: Bicara yang Baik atau Diam",
+   "pemateri": "Kak Yogi Triandi, B.A.",
+   "lokasi": "Masjid Besar Nurul Iman Sukaluyu",
+   "alamat": "Sukaluyu, Cibeunying Kaler, Bandung",
+   "kota": "Bandung",
+   "tanggal": "2026-12-12",
+   "mulai": "07:30",
+   "selesai": "",
+   "kategori": "Kajian Anak",
+   "deskripsi": "Kajian anak usia 6-12 tahun tentang menjaga lisan.",
+   "online": false,
+   "tautan": "",
+   "sumber": [
+    "https://t.me/jadwalkajianID/388628"
+   ],
+   "terakhir_terlihat": "2026-12-11",
+   "confidence": "sedang"
+  },
+  {
+   "judul": "Kajian Anak: Bercanda Boleh Aja, Tapi Jangan Keterlaluan Yaa!",
+   "pemateri": "Kak Yogi Triandi, B.A.",
+   "lokasi": "Masjid Besar Baitul Muttaqin",
+   "alamat": "Jl. Purwakarta No.171, Antapani Tengah, Bandung",
+   "kota": "Bandung",
+   "tanggal": "2026-12-12",
+   "mulai": "13:00",
+   "selesai": "",
+   "kategori": "Kajian Anak",
+   "deskripsi": "Kajian untuk anak usia SD, gratis dan terbuka untuk umum.",
+   "online": false,
+   "tautan": "",
+   "sumber": [
+    "https://t.me/jadwalkajianID/388629"
+   ],
+   "terakhir_terlihat": "2026-12-11",
+   "confidence": "sedang"
+  }
+ ]
 }
