@@ -150,3 +150,9 @@ https://www.masjidagungalazhar.com/program/... — curl kena halaman verifikasi 
 https://majlis.id/organizers/masjid-nurul%20iman%20blok%20m%20square — hidup dan kini memuat jadwal 10–13 Des 2026 (dipakai untuk agenda); label judul tampak tertukar antar-sesi (2026-12-12)
 https://masjidrayapondokindah.com — tidak dicoba (jeda sampai 2026-12-12); entri Pondok Indah tidak terverifikasi ulang sejak 2026-09-19
 Pencarian web umum Kota Bandung/Jakarta Selatan — hanya berita, jurnal & jadwal sholat; tidak ada jadwal kajian rutin berhari+jam+lokasi yang baru (2026-12-12)
+https://jadwalkajian.com/jadwal-kajian/jakarta-barat/ — masih 404 (2026-12-13), jangan coba lagi sampai 2027-01-12; /bogor/ dan /jakarta-timur/ tidak dicoba (jeda sampai 2027-01-06)
+https://t.me/s/jadwalkajianID — hidup; riwayat `?before=` terbaca mundur sampai 6 Des 2026 (44 halaman, 606 post, 119 tanpa teks) lalu melompat ke arsip 2021; post Srengseng, Kebon Jeruk, Tajurhalang dan sebagian Cibinong/Condet/Kalideres hanya poster tanpa teks (tidak diambil); post Masjid Hijau Cilangkap tanpa hari/jam (2026-12-13)
+https://t.me/s/muadzbinjabal — hidup dan aktif; Ahad 13 Des 2026 ba'da Maghrib diisi "Al-Ishbah" (Ustadz Abu Ya'la Hizbul Majid), bukan Riyadhus Shalihin seperti empat Ahad sebelumnya — entri rutin Ahad malam tidak diperbarui tanggalnya (2026-12-13)
+https://kajiansunnah.info/kota/jakarta-timur/ , /kota/jakarta-barat/ , /kota/kota-bogor/ , /kota/kabupaten-bogor/ — hidup, memuat kajian bertanggal 13–19 Des 2026 (dipakai untuk agenda dan sumber kedua); entri Masjid Asy-Syarifah Cibinong 13 Des tidak diambil karena teks post Telegram-nya masih bertanggal 8 Nov 2026 (2026-12-13)
+https://majlis.id/events — hidup, 49 agenda (5 halaman); tidak ada acara Jakarta Timur/Barat yang layak, 9 acara Bogor (2026-12-13)
+Pencarian web umum Bogor/Jakarta Timur/Jakarta Barat — hanya jadwal sholat/imsakiyah & berita; tidak ada jadwal kajian rutin berhari+jam+lokasi yang baru (2026-12-13)
