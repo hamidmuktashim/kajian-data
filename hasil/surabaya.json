@@ -1,6 +1,6 @@
 {
  "kota": "Surabaya",
- "dicek": "2026-12-08",
+ "dicek": "2026-12-14",
  "kajian": [
   {
    "judul": "Kitab Bulughul Maram",
@@ -30,14 +30,14 @@
    "mulai": "18:15",
    "selesai": "",
    "kategori": "Aqidah",
-   "deskripsi": "Kajian rutin Surabaya Mengaji setiap Selasa ba'da Maghrib (pertemuan ke-66 pada 8 Des 2026), gratis untuk umum.",
+   "deskripsi": "Kajian rutin Surabaya Mengaji setiap Selasa ba'da Maghrib (pertemuan ke-67 pada 15 Des 2026), gratis untuk umum.",
    "sumber": [
+    "https://t.me/surabayamengaji/45346",
     "https://t.me/surabayamengaji/45242",
     "https://t.me/surabayamengaji/45116",
-    "https://t.me/surabayamengaji/44987",
-    "https://t.me/surabayamengaji/44857"
+    "https://t.me/surabayamengaji/44987"
    ],
-   "terakhir_terlihat": "2026-12-07",
+   "terakhir_terlihat": "2026-12-13",
    "confidence": "sedang"
   },
   {
@@ -89,12 +89,14 @@
    "mulai": "05:00",
    "selesai": "",
    "kategori": "Aqidah",
-   "deskripsi": "Sabtu ba'da Shubuh; tercantum di jadwal Surabaya Mengaji dua Sabtu berturut-turut (21 & 28 Nov 2026), tanpa keterangan 'rutin' — cek sebelum datang.",
+   "deskripsi": "Sabtu ba'da Shubuh; tercantum di jadwal Surabaya Mengaji 21 & 28 Nov serta 12 Des 2026 (tidak tercantum 5 Des), tanpa keterangan 'rutin' — cek sebelum datang.",
    "sumber": [
+    "https://t.me/surabayamengaji/45313",
+    "https://t.me/jadwalkajianID/388597",
     "https://t.me/surabayamengaji/45082",
     "https://t.me/surabayamengaji/44943"
    ],
-   "terakhir_terlihat": "2026-11-27",
+   "terakhir_terlihat": "2026-12-11",
    "confidence": "rendah"
   },
   {
@@ -107,13 +109,14 @@
    "mulai": "05:00",
    "selesai": "",
    "kategori": "Hadits",
-   "deskripsi": "Sabtu ba'da Shubuh; tercantum di jadwal Surabaya Mengaji tiga Sabtu berturut-turut (21, 28 Nov & 5 Des 2026), tanpa keterangan 'rutin' — cek sebelum datang.",
+   "deskripsi": "Sabtu ba'da Shubuh; tercantum di jadwal Surabaya Mengaji enam Sabtu berturut-turut (7 Nov–12 Des 2026), tanpa keterangan 'rutin' — cek sebelum datang.",
    "sumber": [
+    "https://t.me/surabayamengaji/45313",
+    "https://t.me/jadwalkajianID/388597",
     "https://t.me/surabayamengaji/45197",
-    "https://t.me/surabayamengaji/45082",
-    "https://t.me/surabayamengaji/44943"
+    "https://t.me/surabayamengaji/45082"
    ],
-   "terakhir_terlihat": "2026-12-04",
+   "terakhir_terlihat": "2026-12-11",
    "confidence": "sedang"
   },
   {
@@ -137,25 +140,6 @@
  ],
  "agenda": [
   {
-   "judul": "Kesyirikan Sekarang Lebih Parah Daripada Dahulu (Bag. 2) — Kitab Qowa'idul Arba'",
-   "pemateri": "Ustadz Gemma Ilhamy, M.Pd.I.",
-   "lokasi": "Masjid Jami' Makkah",
-   "alamat": "Jl. Bendul Merisi Tengah No. 52, Surabaya",
-   "kota": "Surabaya",
-   "tanggal": "2026-12-09",
-   "mulai": "18:15",
-   "selesai": "",
-   "kategori": "Kajian Tematik",
-   "deskripsi": "Kajian rutin Surabaya Mengaji setiap Rabu genap (pertemuan ke-28), Rabu ba'da Maghrib, gratis untuk umum.",
-   "online": false,
-   "tautan": "",
-   "sumber": [
-    "https://t.me/surabayamengaji/45254"
-   ],
-   "terakhir_terlihat": "2026-12-07",
-   "confidence": "tinggi"
-  },
-  {
    "judul": "Islam Itu Agamaku: Begini Sikapku di Tengah Ramainya Akhir Tahun",
    "pemateri": "Ustadz Ega Abu Fahd, Lc.",
    "lokasi": "Zoom",
@@ -169,10 +153,11 @@
    "online": true,
    "tautan": "https://ysmo.link/mabar11",
    "sumber": [
+    "https://t.me/surabayamengaji/45338",
     "https://t.me/surabayamengaji/45217",
     "https://t.me/surabayamengaji/45194"
    ],
-   "terakhir_terlihat": "2026-12-05",
+   "terakhir_terlihat": "2026-12-13",
    "confidence": "tinggi"
   }
  ]
