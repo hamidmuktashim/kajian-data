@@ -157,3 +157,13 @@ https://kajiansunnah.info/kota/jakarta-timur/ , /kota/jakarta-barat/ , /kota/kot
 https://majlis.id/events — hidup, 49 agenda (5 halaman); tidak ada acara Jakarta Timur/Barat yang layak, 9 acara Bogor (2026-12-13)
 Pencarian web umum Bogor/Jakarta Timur/Jakarta Barat — hanya jadwal sholat/imsakiyah & berita; tidak ada jadwal kajian rutin berhari+jam+lokasi yang baru (2026-12-13)
 https://kajiansunnah.info/tempat/masjid-an-naba-graha-raya-bintaro/ — 404, dicoba 2x (2026-12-14); satu-satunya sumber 4 entri Masjid An-Naba' Graha Raya Bintaro (entri lama dibiarkan, perlu dicek ulang). Jangan coba lagi sampai 2027-01-13
+https://tarbiyahsunnah.com/event_tag/kajian-rutin/ — koneksi gagal 3x (HTTP/2 PROTOCOL_ERROR, lalu "empty reply"; WebFetch mengembalikan halaman kosong) (2026-12-15); entri Cileunyi/Sabilurrasyad/Al-Muhajirin tidak terverifikasi ulang sejak 2026-09-28
+https://kajiansunnah.info/kota/kabupaten-bandung/ — 404 (2026-12-15)
+https://www.alhijrahbandung.com/p/jadwal-kajian.html — hidup, jadwal Manglayang tidak berubah; "Kajian Cimahi" Sabtu ba'da Ashar (16.15) masih tanpa nama tempat, tidak diambil (2026-12-15)
+https://masjidcutmeutia.com/pengajian-tri-in-one/ — terbaca lagi lewat WebFetch (2026-12-15): "setiap hari Senin sampai Kamis, selepas Maghrib hingga Isya", tidak berubah
+https://t.me/s/jadwalkajianID — hidup; riwayat `?before=` terbaca mundur sampai 8 Des 2026 (45 halaman, 620 post, 116 tanpa teks) lalu melompat ke arsip 2021; rekap harian hanya ada untuk 8, 9, 10 & 14 Des (tidak ada rekap Jumat–Ahad 11–13 Des); post "<< BANDUNG >>" dan "<< PASAR SENEN >>" hanya poster tanpa teks (2026-12-15)
+https://kajiansunnah.info/kota/jakarta-pusat/ , /kota/jakarta-utara/ — hidup, hanya memuat kajian bertanggal 15 Des 2026 (4 + 1, dipakai untuk agenda) (2026-12-15)
+https://majlis.id/events — hidup, 41 agenda (4 halaman); Jakarta Pusat hanya 3 acara 15 Des, Jakarta Utara & Kab. Bandung nihil (2026-12-15)
+https://istiqlal.or.id — 403 (2026-12-15), jangan coba lagi sampai 2027-01-14; https://masjid-sundakelapa.id — hidup, beranda hanya berita UPZ tanpa jadwal kajian; https://sunnah.me — hidup, hanya arsip audio tanpa jadwal berhari+jam (2026-12-15)
+https://sayahafiz.com/Kajian/8383/Jadwal.html — hidup, isinya tetap poster 9 Juni 2024 (Masjid Ad-Da'wah, Ahad ba'da Maghrib); tidak ada pembaruan (2026-12-15)
+Pencarian web umum Cimahi/Soreang/Cileunyi/Kab. Bandung/Jakarta Pusat/Jakarta Utara — hanya jadwal sholat, jurnal & berita; tidak ada jadwal kajian rutin berhari+jam+lokasi yang baru (2026-12-15)
