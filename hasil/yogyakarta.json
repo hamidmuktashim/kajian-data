@@ -1,314 +1,25 @@
 {
  "kota": "Yogyakarta",
- "dicek": "2026-12-11",
+ "dicek": "2026-12-17",
  "kajian": [
   {
-   "judul": "KARUMAH (Kajian Rutin Khusus Muslimah)",
-   "pemateri": "Ustadz Zaid Susanto, Lc",
-   "lokasi": "Masjid Pogung Raya",
-   "alamat": "Pogung Dalangan, Sleman",
-   "kota": "Yogyakarta",
-   "hari": 7,
-   "mulai": "16:00",
-   "selesai": "17:15",
-   "kategori": "Kajian Muslimah",
-   "deskripsi": "Kajian rutin khusus muslimah setiap Ahad.",
-   "sumber": [
-    "https://muslimah.or.id/jadwal-kajian-rutin"
-   ],
-   "terakhir_terlihat": "2026-09-24",
-   "confidence": "rendah"
-  },
-  {
-   "judul": "Kajian Musholla Teknik UGM (Selasa)",
-   "pemateri": "Ustadz Afifi Abdul Wadud dan Ustadz Noor Akhmad Setiawan, Ph.D",
-   "lokasi": "Musholla Teknologi, Fakultas Teknik UGM",
-   "alamat": "",
-   "kota": "Yogyakarta",
-   "hari": 2,
-   "mulai": "15:45",
-   "selesai": "17:15",
-   "kategori": "Kajian Kampus",
-   "deskripsi": "Kajian pekanan Selasa, bergantian Tafsir Surat Al-Fatihah (pekan 1&3) dan Syarah Hadits Arbain An-Nawawi (pekan 2&4).",
-   "sumber": [
-    "https://muslimah.or.id/jadwal-kajian-rutin"
-   ],
-   "terakhir_terlihat": "2026-09-24",
-   "confidence": "rendah"
-  },
-  {
-   "judul": "Kajian FKIM Rabu",
-   "pemateri": "",
-   "lokasi": "Musholla Teknologi, Fakultas Teknik UGM",
-   "alamat": "",
-   "kota": "Yogyakarta",
-   "hari": 3,
-   "mulai": "15:45",
-   "selesai": "17:00",
-   "kategori": "Kajian Kampus",
-   "deskripsi": "Kajian pekanan Forum Kajian Islam Mahasiswa (FKIM) setiap Rabu.",
-   "sumber": [
-    "https://muslimah.or.id/jadwal-kajian-rutin"
-   ],
-   "terakhir_terlihat": "2026-09-24",
-   "confidence": "rendah"
-  },
-  {
-   "judul": "Kajian FKIM Kamis",
-   "pemateri": "",
-   "lokasi": "Mushola Al-Ihsan, Fakultas Kehutanan UGM",
-   "alamat": "",
-   "kota": "Yogyakarta",
-   "hari": 4,
-   "mulai": "12:30",
-   "selesai": "",
-   "kategori": "Kajian Kampus",
-   "deskripsi": "Kajian pekanan FKIM setiap Kamis ba'da Dzuhur.",
-   "sumber": [
-    "https://muslimah.or.id/jadwal-kajian-rutin"
-   ],
-   "terakhir_terlihat": "2026-09-24",
-   "confidence": "rendah"
-  },
-  {
-   "judul": "Kitab Al-Kabair (Dosa-Dosa Besar)",
-   "pemateri": "Ustadz Zaid Susanto",
-   "lokasi": "Masjid Al-Hasanah Terban",
-   "alamat": "Jl. C. Simanjuntak No. 76, Terban, Gondokusuman, Yogyakarta",
-   "kota": "Yogyakarta",
-   "hari": 1,
-   "mulai": "18:15",
-   "selesai": "",
-   "kategori": "Kajian Kitab",
-   "deskripsi": "Kajian rutin Senin ba'da Maghrib, Kitab Al-Kabair karya Imam Adz-Dzahabi, disiarkan Radio Muslim Jogja.",
-   "sumber": [
-    "https://radiomuslim.com/hadirilah-kembali-kajian-rutin-pekanan/"
-   ],
-   "terakhir_terlihat": "2026-09-24",
-   "confidence": "sedang"
-  },
-  {
-   "judul": "Kajian Rabu Pagi Khusus Muslimah",
-   "pemateri": "Ustadz Dr. M. Abduh Tuasikal, M.Sc.",
-   "lokasi": "Sekar Kedhaton Restaurant",
-   "alamat": "Jl. Tegal Gendu No. 28, Prenggan, Kotagede, Yogyakarta",
-   "kota": "Yogyakarta",
-   "hari": 3,
-   "mulai": "09:00",
-   "selesai": "10:30",
-   "kategori": "Kajian Muslimah",
-   "deskripsi": "Kajian rutin Rabu pagi khusus muslimah, disiarkan langsung melalui Rumaysho TV.",
-   "sumber": [
-    "https://t.me/kajianjogja/23685",
-    "https://t.me/kajianjogja/23620",
-    "https://t.me/s/kajianjogja"
-   ],
-   "terakhir_terlihat": "2026-12-01",
-   "confidence": "sedang"
-  },
-  {
-   "judul": "Lubabul Hadits",
-   "pemateri": "Ustadz Ahmad Lutfian Antoni",
-   "lokasi": "Mushola Baitussalam",
-   "alamat": "Desa Wonokromo, Pleret, Bantul",
-   "kota": "Yogyakarta",
-   "hari": 1,
-   "mulai": "20:00",
-   "selesai": "21:00",
-   "kategori": "Hadits",
-   "deskripsi": "Kajian rutin Senin malam membahas kitab hadits Lubabul Hadits.",
-   "sumber": [
-    "https://kajianjogja.blogspot.com/p/kajian-rutin.html"
-   ],
-   "terakhir_terlihat": "2026-09-24",
-   "confidence": "sedang"
-  },
-  {
-   "judul": "Hukum-Hukum dalam Al-Qur'an (Al-Hakam)",
-   "pemateri": "Ustadz Ahmad Budi Setiawan",
-   "lokasi": "Masjid Darul Husna",
-   "alamat": "Jl. Veteran, Warungboto, Yogyakarta",
-   "kota": "Yogyakarta",
-   "hari": 2,
-   "mulai": "18:15",
-   "selesai": "",
-   "kategori": "Fiqih",
-   "deskripsi": "Kajian rutin Selasa ba'da Maghrib membahas hukum-hukum dalam Al-Qur'an.",
-   "sumber": [
-    "https://kajianjogja.blogspot.com/p/kajian-rutin.html"
-   ],
-   "terakhir_terlihat": "2026-09-24",
-   "confidence": "sedang"
-  },
-  {
-   "judul": "Majelis Jejak Nabi",
-   "pemateri": "Ustadz Salim A. Fillah",
-   "lokasi": "Masjid Jogokariyan",
-   "alamat": "Jl. Jogokariyan No. 36, Yogyakarta",
-   "kota": "Yogyakarta",
-   "hari": 4,
-   "mulai": "16:00",
-   "selesai": "17:30",
-   "kategori": "Sirah",
-   "deskripsi": "Kajian rutin Kamis sore membahas jejak kehidupan Nabi Muhammad.",
-   "sumber": [
-    "https://kajianjogja.blogspot.com/p/kajian-rutin.html"
-   ],
-   "terakhir_terlihat": "2026-09-24",
-   "confidence": "sedang"
-  },
-  {
-   "judul": "Kajian Non Tematik Darul Husna",
-   "pemateri": "",
-   "lokasi": "Masjid Darul Husna",
-   "alamat": "Jl. Veteran, Warungboto, Yogyakarta",
-   "kota": "Yogyakarta",
-   "hari": 4,
-   "mulai": "18:15",
-   "selesai": "",
-   "kategori": "Kajian Umum",
-   "deskripsi": "Kajian rutin Kamis ba'da Maghrib dengan pemateri bergilir.",
-   "sumber": [
-    "https://kajianjogja.blogspot.com/p/kajian-rutin.html"
-   ],
-   "terakhir_terlihat": "2026-09-24",
-   "confidence": "sedang"
-  },
-  {
-   "judul": "Kajian Hadits Bulughul Maram (Uzlifatul Jannah)",
-   "pemateri": "Ustadz Ma'ruf",
-   "lokasi": "Uzlifatul Jannah",
-   "alamat": "Jl. Prof. Dr. Soepomo No. 105, Warungboto, Umbulharjo, Yogyakarta",
+   "judul": "Kajian Sabtu Malam MPD",
+   "pemateri": "Ustadz Ristiyan Ragil, S.T., M.T. / Ustadz Yulian Purnama, S.Kom. (pemateri berganti antarpekan)",
+   "lokasi": "Masjid Pogung Dalangan",
+   "alamat": "Pogung Kampung Hijrah, Yogyakarta",
    "kota": "Yogyakarta",
    "hari": 6,
-   "mulai": "06:00",
-   "selesai": "07:00",
-   "kategori": "Hadits",
-   "deskripsi": "Kajian rutin Sabtu pagi membahas kitab Bulughul Maram.",
-   "sumber": [
-    "https://kajianjogja.blogspot.com/p/kajian-rutin.html"
-   ],
-   "terakhir_terlihat": "2026-09-24",
-   "confidence": "sedang"
-  },
-  {
-   "judul": "Kajian Rutin Riyadhus Shalihin (Imogiri)",
-   "pemateri": "Ustadz Dr. Muhammad Abduh Tuasikal",
-   "lokasi": "Musholla Al-Amin",
-   "alamat": "Lapangan Demi, Imogiri, Bantul",
-   "kota": "Yogyakarta",
-   "hari": 1,
-   "mulai": "19:30",
-   "selesai": "20:30",
-   "kategori": "Hadits",
-   "deskripsi": "Kajian rutin Riyadhus Shalihin Senin malam ba'da Isya, terbuka untuk umum; sumber berbeda jam: kanal Rumaysho menulis 19.30, kanal kajianjogja menulis \"Bakda Isya, pukul 20.45\" (7 Des 2026).",
-   "sumber": [
-    "https://t.me/kajianjogja/23701",
-    "https://t.me/rumayshocom/10575",
-    "https://t.me/kajianjogja/23682",
-    "https://t.me/kajianjogja/23638"
-   ],
-   "terakhir_terlihat": "2026-12-07",
-   "confidence": "sedang"
-  },
-  {
-   "judul": "Kajian Rutin Selasa Pagi Khusus Muslimah (Bulughul Maram)",
-   "pemateri": "Ustadz Dr. Muhammad Abduh Tuasikal",
-   "lokasi": "Masjid Mina Jakal KM 9,3",
-   "alamat": "Gondangan, Sardonoharjo, Ngaglik, Sleman",
-   "kota": "Yogyakarta",
-   "hari": 2,
-   "mulai": "09:00",
-   "selesai": "10:30",
-   "kategori": "Kajian Muslimah",
-   "deskripsi": "Kajian rutin Selasa pagi khusus muslimah membahas Bulughul Maram (pertemuan perdana 10 Nov 2026), disiarkan Rumaysho TV.",
-   "sumber": [
-    "https://t.me/rumayshocom/10580",
-    "https://t.me/kajianjogja/23659",
-    "https://t.me/kajianjogja/23617",
-    "https://t.me/s/kajianjogja"
-   ],
-   "terakhir_terlihat": "2026-12-08",
-   "confidence": "sedang"
-  },
-  {
-   "judul": "Kajian Rutin MPD + QnA",
-   "pemateri": "Ustadz Dr. Muhammad Abduh Tuasikal",
-   "lokasi": "Masjid Pogung Dalangan",
-   "alamat": "Pogung Kampung Hijrah, utara FT UGM, Sleman",
-   "kota": "Yogyakarta",
-   "hari": 4,
-   "mulai": "18:00",
-   "selesai": "19:00",
-   "kategori": "Kajian Kitab",
-   "deskripsi": "Kajian rutin Kamis malam (Maghrib–Isya) untuk umum, kitab Riyadhus Shalihin dan Matan Taqrib, dengan tanya jawab.",
-   "sumber": [
-    "https://t.me/masjidpogungdalangan/12502",
-    "https://t.me/rumayshocom/10603",
-    "https://t.me/masjidpogungdalangan/12454",
-    "https://t.me/masjidpogungdalangan/12399"
-   ],
-   "terakhir_terlihat": "2026-12-10",
-   "confidence": "tinggi"
-  },
-  {
-   "judul": "Kajian Senin Pagi MPD",
-   "pemateri": "",
-   "lokasi": "Masjid Pogung Dalangan",
-   "alamat": "Pogung Kampung Hijrah, Yogyakarta",
-   "kota": "Yogyakarta",
-   "hari": 1,
-   "mulai": "09:00",
-   "selesai": "10:30",
-   "kategori": "Kajian Umum",
-   "deskripsi": "Majelis Taman Surga hari Senin, kajian pagi dengan pemateri bergantian tiap pekan.",
-   "sumber": [
-    "https://t.me/masjidpogungdalangan/12478",
-    "https://t.me/masjidpogungdalangan/12428",
-    "https://t.me/masjidpogungdalangan/12325",
-    "https://t.me/masjidpogungdalangan/12283"
-   ],
-   "terakhir_terlihat": "2026-12-06",
-   "confidence": "tinggi"
-  },
-  {
-   "judul": "Kajian Jelang Buka Puasa Sunnah Senin MPD",
-   "pemateri": "",
-   "lokasi": "Masjid Pogung Dalangan",
-   "alamat": "Pogung Kampung Hijrah, Yogyakarta",
-   "kota": "Yogyakarta",
-   "hari": 1,
-   "mulai": "16:45",
-   "selesai": "",
-   "kategori": "Kajian Umum",
-   "deskripsi": "Kajian jelang buka puasa sunnah Senin, pukul 16.45 sampai Maghrib, pemateri bergantian.",
-   "sumber": [
-    "https://t.me/masjidpogungdalangan/12478",
-    "https://t.me/masjidpogungdalangan/12428",
-    "https://t.me/masjidpogungdalangan/12325",
-    "https://t.me/masjidpogungdalangan/12283"
-   ],
-   "terakhir_terlihat": "2026-12-06",
-   "confidence": "tinggi"
-  },
-  {
-   "judul": "Kajian Senin Malam MPD",
-   "pemateri": "Ustadz Ammi Nur Baits, S.T., B.A.",
-   "lokasi": "Masjid Pogung Dalangan",
-   "alamat": "Pogung Kampung Hijrah, Yogyakarta",
-   "kota": "Yogyakarta",
-   "hari": 1,
    "mulai": "18:15",
    "selesai": "",
-   "kategori": "Kajian Umum",
-   "deskripsi": "Kajian malam Senin \"Bada Maghrib - Isya\"; sempat diliburkan pada 2 dan 9 November 2026.",
+   "kategori": "Aqidah",
+   "deskripsi": "Kajian Sabtu malam ba'da Maghrib - selesai, membahas Kitab Ushulus Sunnah; pemateri berganti (28 Nov 2026 Ustadz Ristiyan Ragil, 5 Des 2026 Ustadz Yulian Purnama).",
    "sumber": [
-    "https://t.me/masjidpogungdalangan/12478",
-    "https://t.me/masjidpogungdalangan/12428",
-    "https://t.me/masjidpogungdalangan/12325",
-    "https://t.me/masjidpogungdalangan/12283"
+    "https://t.me/masjidpogungdalangan/12517",
+    "https://t.me/masjidpogungdalangan/12469",
+    "https://t.me/masjidpogungdalangan/12416",
+    "https://t.me/masjidpogungdalangan/12364"
    ],
-   "terakhir_terlihat": "2026-12-06",
+   "terakhir_terlihat": "2026-12-11",
    "confidence": "tinggi"
   },
   {
@@ -323,112 +34,12 @@
    "kategori": "Kajian Kitab",
    "deskripsi": "\"Ba'da Maghrib - selesai\", membahas buku Menjaga Qalbu karya Syaikh Abdurrazzaq bin Abdil Muhsin; diliburkan pada Selasa 17 November 2026.",
    "sumber": [
+    "https://t.me/masjidpogungdalangan/12537",
     "https://t.me/masjidpogungdalangan/12486",
     "https://t.me/masjidpogungdalangan/12433",
-    "https://t.me/masjidpogungdalangan/12384",
-    "https://t.me/masjidpogungdalangan/12242"
+    "https://t.me/masjidpogungdalangan/12384"
    ],
-   "terakhir_terlihat": "2026-12-07",
-   "confidence": "tinggi"
-  },
-  {
-   "judul": "Kajian Rabu Malam MPD",
-   "pemateri": "Ustadz Muhammad Romelan, Lc., M.Ag.",
-   "lokasi": "Masjid Pogung Dalangan",
-   "alamat": "Pogung Kampung Hijrah, Yogyakarta",
-   "kota": "Yogyakarta",
-   "hari": 3,
-   "mulai": "18:15",
-   "selesai": "",
-   "kategori": "Kajian Kitab",
-   "deskripsi": "\"Ba'da Maghrib - selesai\", membahas kitab Sunanun Nabiyya wa Adzkaruhul Yaumiyyah karya Syaikh Abdullah bin Hamud Al Farih.",
-   "sumber": [
-    "https://t.me/masjidpogungdalangan/12494",
-    "https://t.me/masjidpogungdalangan/12440",
-    "https://t.me/masjidpogungdalangan/12390",
-    "https://t.me/masjidpogungdalangan/12338"
-   ],
-   "terakhir_terlihat": "2026-12-08",
-   "confidence": "tinggi"
-  },
-  {
-   "judul": "Kajian Muslimah Kamis Pagi MPD",
-   "pemateri": "Ustadzah Maryam Ummu Saffaanah, M.H.I.",
-   "lokasi": "Masjid Pogung Dalangan",
-   "alamat": "Pogung Kampung Hijrah, Yogyakarta",
-   "kota": "Yogyakarta",
-   "hari": 4,
-   "mulai": "09:00",
-   "selesai": "10:30",
-   "kategori": "Kajian Muslimah",
-   "deskripsi": "Majelis Taman Surga hari Kamis, kajian muslimah; diliburkan pada 12 November 2026.",
-   "sumber": [
-    "https://t.me/masjidpogungdalangan/12502",
-    "https://t.me/masjidpogungdalangan/12454",
-    "https://t.me/masjidpogungdalangan/12399",
-    "https://t.me/masjidpogungdalangan/12348"
-   ],
-   "terakhir_terlihat": "2026-12-10",
-   "confidence": "tinggi"
-  },
-  {
-   "judul": "Kajian Jelang Buka Puasa Sunnah Kamis MPD",
-   "pemateri": "Ustadz Ristiyan Ragil, S.T., M.T. / Ustadz Wiwit Hardi Priyanto (pemateri berganti antarpekan)",
-   "lokasi": "Masjid Pogung Dalangan",
-   "alamat": "Pogung Kampung Hijrah, Yogyakarta",
-   "kota": "Yogyakarta",
-   "hari": 4,
-   "mulai": "16:45",
-   "selesai": "",
-   "kategori": "Kajian Umum",
-   "deskripsi": "Kajian jelang buka puasa sunnah Kamis, pukul 16.45 WIB - menjelang Maghrib; pemateri berganti (26 Nov 2026 Ustadz Ristiyan Ragil, 10 Des 2026 Ustadz Wiwit Hardi Priyanto).",
-   "sumber": [
-    "https://t.me/masjidpogungdalangan/12502",
-    "https://t.me/masjidpogungdalangan/12454",
-    "https://t.me/masjidpogungdalangan/12399",
-    "https://t.me/masjidpogungdalangan/12348"
-   ],
-   "terakhir_terlihat": "2026-12-10",
-   "confidence": "tinggi"
-  },
-  {
-   "judul": "Kajian Parenting Jumat Malam MPD",
-   "pemateri": "",
-   "lokasi": "Masjid Pogung Dalangan",
-   "alamat": "Pogung Kampung Hijrah, Yogyakarta",
-   "kota": "Yogyakarta",
-   "hari": 5,
-   "mulai": "18:15",
-   "selesai": "",
-   "kategori": "Parenting",
-   "deskripsi": "Kajian parenting hari Jumat \"Ba'da Maghrib - Isya\", pemateri bergantian; diliburkan pada 6 November 2026.",
-   "sumber": [
-    "https://t.me/masjidpogungdalangan/12509",
-    "https://t.me/masjidpogungdalangan/12460",
-    "https://t.me/masjidpogungdalangan/12406",
-    "https://t.me/masjidpogungdalangan/12356"
-   ],
-   "terakhir_terlihat": "2026-12-10",
-   "confidence": "tinggi"
-  },
-  {
-   "judul": "Kajian Sabtu Malam MPD",
-   "pemateri": "Ustadz Ristiyan Ragil, S.T., M.T. / Ustadz Yulian Purnama, S.Kom. (pemateri berganti antarpekan)",
-   "lokasi": "Masjid Pogung Dalangan",
-   "alamat": "Pogung Kampung Hijrah, Yogyakarta",
-   "kota": "Yogyakarta",
-   "hari": 6,
-   "mulai": "18:15",
-   "selesai": "",
-   "kategori": "Aqidah",
-   "deskripsi": "Kajian Sabtu malam ba'da Maghrib - selesai, membahas Kitab Ushulus Sunnah; pemateri berganti (28 Nov 2026 Ustadz Ristiyan Ragil, 5 Des 2026 Ustadz Yulian Purnama).",
-   "sumber": [
-    "https://t.me/masjidpogungdalangan/12469",
-    "https://t.me/masjidpogungdalangan/12416",
-    "https://t.me/masjidpogungdalangan/12364",
-    "https://t.me/masjidpogungdalangan/12316"
-   ],
-   "terakhir_terlihat": "2026-12-05",
+   "terakhir_terlihat": "2026-12-14",
    "confidence": "tinggi"
   },
   {
@@ -443,12 +54,12 @@
    "kategori": "Kajian Umum",
    "deskripsi": "Kajian rutin Senin pukul 17.00 WIB sampai menjelang maghrib, terbuka untuk umum, pemateri bergantian.",
    "sumber": [
+    "https://t.me/masjidpogungraya/8641",
     "https://t.me/masjidpogungraya/8630",
     "https://t.me/masjidpogungraya/8617",
-    "https://t.me/masjidpogungraya/8606",
-    "https://t.me/masjidpogungraya/8591"
+    "https://t.me/masjidpogungraya/8606"
    ],
-   "terakhir_terlihat": "2026-12-06",
+   "terakhir_terlihat": "2026-12-14",
    "confidence": "tinggi"
   },
   {
@@ -463,12 +74,12 @@
    "kategori": "Kajian Kitab",
    "deskripsi": "\"Ba'da Maghrib - Selesai\", pembahasan kitab Mendulang Mutiara Faidah dari Kisah Nabi dan Rasul.",
    "sumber": [
+    "https://t.me/masjidpogungraya/8642",
     "https://t.me/masjidpogungraya/8631",
     "https://t.me/masjidpogungraya/8618",
-    "https://t.me/masjidpogungraya/8607",
-    "https://t.me/masjidpogungraya/8592"
+    "https://t.me/masjidpogungraya/8607"
    ],
-   "terakhir_terlihat": "2026-12-08",
+   "terakhir_terlihat": "2026-12-14",
    "confidence": "tinggi"
   },
   {
@@ -483,12 +94,12 @@
    "kategori": "Kajian Kitab",
    "deskripsi": "\"Ba'da Maghrib - selesai\", kitab Ad-Daa' wa Ad-Dawaa' karya Ibnul Qayyim; pada 4 November 2026 diisi Ustadz Sulaiman Rasyid.",
    "sumber": [
+    "https://t.me/masjidpogungraya/8645",
     "https://t.me/masjidpogungraya/8633",
     "https://t.me/masjidpogungraya/8621",
-    "https://t.me/masjidpogungraya/8609",
-    "https://t.me/masjidpogungraya/8594"
+    "https://t.me/masjidpogungraya/8609"
    ],
-   "terakhir_terlihat": "2026-12-08",
+   "terakhir_terlihat": "2026-12-15",
    "confidence": "tinggi"
   },
   {
@@ -503,53 +114,53 @@
    "kategori": "Kajian Umum",
    "deskripsi": "Kajian rutin Kamis pukul 17.00 sampai selesai, terbuka untuk umum, pemateri bergantian.",
    "sumber": [
+    "https://t.me/masjidpogungraya/8647",
     "https://t.me/masjidpogungraya/8635",
     "https://t.me/masjidpogungraya/8623",
-    "https://t.me/masjidpogungraya/8611",
-    "https://t.me/masjidpogungraya/8597"
+    "https://t.me/masjidpogungraya/8611"
    ],
-   "terakhir_terlihat": "2026-12-10",
+   "terakhir_terlihat": "2026-12-16",
    "confidence": "tinggi"
   },
   {
-   "judul": "Kajian Rutin Jum'at Petang MPR",
-   "pemateri": "Ustadz Abu Umair, B.A., M.Pd.",
-   "lokasi": "Masjid Pogung Raya",
-   "alamat": "Pogung Kampung Hijrah, Yogyakarta",
+   "judul": "Kajian Rutin Riyadhus Shalihin (Imogiri)",
+   "pemateri": "Ustadz Dr. Muhammad Abduh Tuasikal",
+   "lokasi": "Musholla Al-Amin",
+   "alamat": "Lapangan Demi, Imogiri, Bantul",
    "kota": "Yogyakarta",
-   "hari": 5,
-   "mulai": "18:15",
-   "selesai": "",
-   "kategori": "Fiqih",
-   "deskripsi": "Ba'da Maghrib - selesai; pembahasan Kitab Arbaunal Qalbiyyah karya Syaikh Muhammad Shalih Al-Munajjid, terbuka untuk umum (putra dan putri).",
+   "hari": 1,
+   "mulai": "19:30",
+   "selesai": "20:45",
+   "kategori": "Hadits",
+   "deskripsi": "Kajian rutin Riyadhus Shalihin Senin malam ba'da Isya, terbuka untuk umum; sumber berbeda jam: kanal Rumaysho menulis 19.30, kanal kajianjogja menulis \"Bakda Isya, pukul 20.45\" (7 Des 2026).",
    "sumber": [
-    "https://t.me/masjidpogungraya/8638",
-    "https://t.me/masjidpogungraya/8626",
-    "https://t.me/masjidpogungraya/8601",
-    "https://t.me/masjidpogungraya/8587"
+    "https://t.me/kajianjogja/23713",
+    "https://t.me/kajianjogja/23701",
+    "https://t.me/rumayshocom/10575",
+    "https://t.me/kajianjogja/23682"
    ],
-   "terakhir_terlihat": "2026-12-10",
-   "confidence": "tinggi"
+   "terakhir_terlihat": "2026-12-14",
+   "confidence": "sedang"
   },
   {
-   "judul": "Ngaji Bareng Sabtu Malam MPR",
-   "pemateri": "",
-   "lokasi": "Masjid Pogung Raya",
-   "alamat": "Pogung Kampung Hijrah",
+   "judul": "Kajian Rabu Pagi Khusus Muslimah",
+   "pemateri": "Ustadz Dr. M. Abduh Tuasikal, M.Sc.",
+   "lokasi": "Sekar Kedhaton Restaurant",
+   "alamat": "Jl. Tegal Gendu No. 28, Prenggan, Kotagede, Yogyakarta",
    "kota": "Yogyakarta",
-   "hari": 6,
-   "mulai": "18:15",
-   "selesai": "",
-   "kategori": "Kajian Umum",
-   "deskripsi": "\"Yuk Ngaji Bareng Sabtu Malam di Masjid Pogung Raya\", ba'da Maghrib - selesai, terbuka untuk umum; diumumkan tiap Sabtu dengan pemateri berganti (5 Des 2026 Ustadz Doni Saputra).",
+   "hari": 3,
+   "mulai": "09:00",
+   "selesai": "10:30",
+   "kategori": "Kajian Muslimah",
+   "deskripsi": "Kajian rutin Rabu pagi khusus muslimah, disiarkan langsung melalui Rumaysho TV.",
    "sumber": [
-    "https://t.me/masjidpogungraya/8628",
-    "https://t.me/masjidpogungraya/8614",
-    "https://t.me/masjidpogungraya/8604",
-    "https://t.me/masjidpogungraya/8589"
+    "https://t.me/rumayshocom/10627",
+    "https://t.me/kajianjogja/23685",
+    "https://t.me/kajianjogja/23620",
+    "https://t.me/s/kajianjogja"
    ],
-   "terakhir_terlihat": "2026-12-05",
-   "confidence": "tinggi"
+   "terakhir_terlihat": "2026-12-16",
+   "confidence": "sedang"
   },
   {
    "judul": "Kajian Rutin Malam Kamis DS (Riyadhus Shalihin & Matan Taqrib)",
@@ -563,12 +174,12 @@
    "kategori": "Kajian Kitab",
    "deskripsi": "Kajian Rutin Malam Kamis (Rabu malam), terbuka untuk muslim dan muslimah; kajianjogja menulis 19.30–21.00, kanal Rumaysho menulis 20.00 - selesai (9 Des 2026).",
    "sumber": [
+    "https://t.me/kajianjogja/23718",
     "https://t.me/kajianjogja/23704",
     "https://t.me/rumayshocom/10597",
-    "https://t.me/kajianjogja/23688",
-    "https://t.me/kajianjogja/23668"
+    "https://t.me/kajianjogja/23688"
    ],
-   "terakhir_terlihat": "2026-12-09",
+   "terakhir_terlihat": "2026-12-16",
    "confidence": "sedang"
   },
   {
@@ -579,36 +190,376 @@
    "kota": "Yogyakarta",
    "hari": 5,
    "mulai": "19:30",
-   "selesai": "20:45",
+   "selesai": "20:30",
    "kategori": "Kajian Kitab",
    "deskripsi": "Jumat malam ba'da Isya di Gunungkidul, terbuka untuk umum; siaran langsung 4 Des 2026 mencantumkan \"19.30–20.45 WIB\" (pengumuman 20 Nov menulis \"Bakda Isya, pukul 20.30 WIB\").",
    "sumber": [
+    "https://t.me/rumayshocom/10610",
     "https://t.me/rumayshocom/10566",
     "https://t.me/kajianjogja/23653"
    ],
-   "terakhir_terlihat": "2026-12-04",
+   "terakhir_terlihat": "2026-12-11",
+   "confidence": "sedang"
+  },
+  {
+   "judul": "Kitabul Jami' min Bulughul Maram",
+   "pemateri": "Ustadz Muhammad Rezki Hr, S.T., M.Eng., Ph.D.",
+   "lokasi": "Masjid Al-Furqon Godean",
+   "alamat": "Komplek Balai Desa, Jalan Godean RW.11, Sidoarum, Godean, Sleman, DI Yogyakarta 55564",
+   "kota": "Yogyakarta",
+   "hari": 5,
+   "mulai": "05:00",
+   "selesai": "",
+   "kategori": "Kajian Rutin",
+   "deskripsi": "Rutin setiap Jumat, Ba’da Subuh - Syuruq (status \"berjalan\" di ayokajian.id, komunitas Godean Mengaji).",
+   "sumber": [
+    "https://ayokajian.id/kajian/kajian-kitabul-jami-min-bulughul-maram-min-adillatil-ahkam-masjid-al-furqon-godean-sleman/"
+   ],
+   "terakhir_terlihat": "2026-09-03",
+   "confidence": "sedang"
+  },
+  {
+   "judul": "Kajian Hidayah (Fiqh Sholat)",
+   "pemateri": "Ustadz Mahvudin Zukri",
+   "lokasi": "Masjid Al-Hidayah PWS",
+   "alamat": "Jl. Ngapak - Kentheng No.km 12, Area Sawah, Sidoluhur, Godean, Sleman, DI Yogyakarta 55264",
+   "kota": "Yogyakarta",
+   "hari": 1,
+   "mulai": "18:15",
+   "selesai": "",
+   "kategori": "Kajian Rutin",
+   "deskripsi": "Rutin setiap Senin, Ba’da Maghrib (status \"berjalan\" di ayokajian.id, komunitas Godean Mengaji).",
+   "sumber": [
+    "https://ayokajian.id/kajian/kajian-hidayah-masjid-al-hidayah-pws-godean-sleman/"
+   ],
+   "terakhir_terlihat": "2026-08-10",
+   "confidence": "sedang"
+  },
+  {
+   "judul": "Kajian Aqidah",
+   "pemateri": "Ustadz Abu Idris Enggar Suprantara",
+   "lokasi": "Masjid Al-Hidayah PWS",
+   "alamat": "Jl. Ngapak - Kentheng No.km 12, Area Sawah, Sidoluhur, Godean, Sleman, DI Yogyakarta 55264",
+   "kota": "Yogyakarta",
+   "hari": 4,
+   "mulai": "18:15",
+   "selesai": "",
+   "kategori": "Kajian Rutin",
+   "deskripsi": "Rutin setiap Kamis, Ba’da Maghrib - Isya (status \"berjalan\" di ayokajian.id, komunitas Godean Mengaji).",
+   "sumber": [
+    "https://ayokajian.id/kajian/kajian-aqidah-masjid-al-hidayah-pws-godean-sleman/"
+   ],
+   "terakhir_terlihat": "2026-08-10",
+   "confidence": "sedang"
+  },
+  {
+   "judul": "Kaidah-kaidah dalam Al-Qur'an untuk Jiwa dan Kehidupan",
+   "pemateri": "Ustadz Zulkarnaen Nurhasan",
+   "lokasi": "Masjid Al-Hidayah PWS",
+   "alamat": "Jl. Ngapak - Kentheng No.km 12, Area Sawah, Sidoluhur, Godean, Sleman, DI Yogyakarta 55264",
+   "kota": "Yogyakarta",
+   "hari": 2,
+   "mulai": "19:30",
+   "selesai": "",
+   "kategori": "Kajian Rutin",
+   "deskripsi": "Rutin setiap Selasa, Ba’da Isya (status \"berjalan\" di ayokajian.id, komunitas Godean Mengaji).",
+   "sumber": [
+    "https://ayokajian.id/kajian/kajian-kaidah-kaidah-dalam-al-quran-untuk-jiwa-dan-kehidupan-masjid-al-hidayah-pws-godean-sleman/"
+   ],
+   "terakhir_terlihat": "2026-08-10",
+   "confidence": "sedang"
+  },
+  {
+   "judul": "Sirah Nabawiyah",
+   "pemateri": "Ustadz Rizki Amipon Dasa",
+   "lokasi": "Masjid Darussalam",
+   "alamat": "Jl. Ngapak - Kentheng No.10, Area Sawah, Sidoagung, Godean, Sleman, DI Yogyakarta 55264",
+   "kota": "Yogyakarta",
+   "hari": 1,
+   "mulai": "05:00",
+   "selesai": "",
+   "kategori": "Kajian Rutin",
+   "deskripsi": "Rutin setiap Senin, Ba’da Subuh - Syuruq (status \"berjalan\" di ayokajian.id, komunitas Godean Mengaji).",
+   "sumber": [
+    "https://ayokajian.id/kajian/kajian-sirah-nabawiyah-masjid-darussalam-godean-sleman/"
+   ],
+   "terakhir_terlihat": "2026-07-21",
+   "confidence": "sedang"
+  },
+  {
+   "judul": "Kajian Tematik Khusus Putri (Senin)",
+   "pemateri": "Ustadz Sulaiman Rasyid, S.T.",
+   "lokasi": "Joglo MHM Mejing",
+   "alamat": "Jl. Sidoarum-Gamping No.km.1, Mejing Kidul, Ambarketawang, Gamping, Sleman, DI Yogyakarta 55294",
+   "kota": "Yogyakarta",
+   "hari": 1,
+   "mulai": "16:00",
+   "selesai": "",
+   "kategori": "Kajian Rutin",
+   "deskripsi": "Rutin setiap Senin, Pukul 16:00 WIB (status \"berjalan\" di ayokajian.id, komunitas Godean Mengaji). Khusus putri.",
+   "sumber": [
+    "https://ayokajian.id/kajian/kajian-tematik-joglo-mhm-mejing-sleman/"
+   ],
+   "terakhir_terlihat": "2026-06-18",
+   "confidence": "sedang"
+  },
+  {
+   "judul": "Riyadhus Sholihin Khusus Putri",
+   "pemateri": "Ustadz Abu Umair, B.A., M.Pd.",
+   "lokasi": "Joglo MHM Mejing",
+   "alamat": "Jl. Sidoarum-Gamping No.km.1, Mejing Kidul, Ambarketawang, Gamping, Sleman, DI Yogyakarta 55294",
+   "kota": "Yogyakarta",
+   "hari": 3,
+   "mulai": "16:00",
+   "selesai": "",
+   "kategori": "Kajian Rutin",
+   "deskripsi": "Rutin setiap Rabu, Pukul 16:00 WIB (status \"berjalan\" di ayokajian.id, komunitas Godean Mengaji). Khusus putri.",
+   "sumber": [
+    "https://ayokajian.id/kajian/kajian-riyadhus-sholihin-joglo-mhm-mejing-sleman/"
+   ],
+   "terakhir_terlihat": "2026-06-18",
+   "confidence": "sedang"
+  },
+  {
+   "judul": "Kajian Kitab Sabilur Rosyad",
+   "pemateri": "Ustadz Muhammad Rezki Hr, S.T., M.Eng., Ph.D.",
+   "lokasi": "Musholla Al-Hanif",
+   "alamat": "Jl. Pandega Marta V, Manggung, Caturtunggal, Depok, Sleman, Daerah Istimewa Yogyakarta 55281",
+   "kota": "Yogyakarta",
+   "hari": 1,
+   "mulai": "18:15",
+   "selesai": "",
+   "kategori": "Kajian Rutin",
+   "deskripsi": "Rutin setiap Senin, Ba’da Maghrib - Isya (status \"berjalan\" di ayokajian.id, komunitas Godean Mengaji).",
+   "sumber": [
+    "https://ayokajian.id/kajian/kajian-kitab-sabilur-rosyad-musholla-al-hanif-depok-sleman/"
+   ],
+   "terakhir_terlihat": "2026-06-16",
+   "confidence": "sedang"
+  },
+  {
+   "judul": "Mukholafaat Fii Tauhid",
+   "pemateri": "Ustadz Afifi Abdul Wadud, B.A.",
+   "lokasi": "Masjid Al-Furqon Godean",
+   "alamat": "Komplek Balai Desa, Jalan Godean RW.11, Sidoarum, Godean, Sleman, DI Yogyakarta 55564",
+   "kota": "Yogyakarta",
+   "hari": 2,
+   "mulai": "19:30",
+   "selesai": "",
+   "kategori": "Kajian Rutin",
+   "deskripsi": "Rutin setiap Selasa, Ba’da Isya (status \"berjalan\" di ayokajian.id, komunitas Godean Mengaji).",
+   "sumber": [
+    "https://ayokajian.id/kajian/kajian-mukholafaat-fii-tauhid-masjid-al-furqon-godean-sleman/"
+   ],
+   "terakhir_terlihat": "2026-06-15",
+   "confidence": "sedang"
+  },
+  {
+   "judul": "Mulia dengan Manhaj Salaf",
+   "pemateri": "Ustadz Ahmad Zaky, L.c.",
+   "lokasi": "Musholla Wingko Kelapa Gading",
+   "alamat": "Jl. Desa Mandungan Perumahan Puri Indah No.B5, Ngentak, Margoluwih, Kec. Seyegan, Kabupaten Sleman, Daerah Istimewa Yogyakarta 55561",
+   "kota": "Yogyakarta",
+   "hari": 7,
+   "mulai": "05:30",
+   "selesai": "06:30",
+   "kategori": "Kajian Rutin",
+   "deskripsi": "Rutin setiap Ahad, Pukul 05:30 WIB (status \"berjalan\" di ayokajian.id, komunitas Godean Mengaji).",
+   "sumber": [
+    "https://ayokajian.id/kajian/kajian-mulia-dengan-manhaj-salaf-musholla-wingko-kelapa-gading-sleman/"
+   ],
+   "terakhir_terlihat": "2026-06-09",
+   "confidence": "sedang"
+  },
+  {
+   "judul": "Arbain An-Nawawi",
+   "pemateri": "Ustadz Abu Umair, B.A., M.Pd.",
+   "lokasi": "Masjid Al-Furqon Godean",
+   "alamat": "Komplek Balai Desa, Jalan Godean RW.11, Sidoarum, Godean, Sleman, DI Yogyakarta 55564",
+   "kota": "Yogyakarta",
+   "hari": 3,
+   "mulai": "18:15",
+   "selesai": "",
+   "kategori": "Kajian Rutin",
+   "deskripsi": "Rutin setiap Rabu, Ba’da Maghrib (status \"berjalan\" di ayokajian.id, komunitas Godean Mengaji).",
+   "sumber": [
+    "https://ayokajian.id/kajian/kajian-arbain-an-nawawi-masjid-al-furqon-godean-sleman/"
+   ],
+   "terakhir_terlihat": "2026-06-07",
+   "confidence": "sedang"
+  },
+  {
+   "judul": "Keutamaan dan Pembatal Islam",
+   "pemateri": "Ustadz Ammi Nur Baits, S.T., B.A.",
+   "lokasi": "Masjid Al-Furqon Godean",
+   "alamat": "Komplek Balai Desa, Jalan Godean RW.11, Sidoarum, Godean, Sleman, DI Yogyakarta 55564",
+   "kota": "Yogyakarta",
+   "hari": 2,
+   "mulai": "05:00",
+   "selesai": "",
+   "kategori": "Kajian Rutin",
+   "deskripsi": "Rutin setiap Selasa, Ba’da Subuh - Syuruq (status \"berjalan\" di ayokajian.id, komunitas Godean Mengaji).",
+   "sumber": [
+    "https://ayokajian.id/kajian/kajian-keutamaan-dan-pembatal-islam-masjid-al-furqon-godean-sleman/"
+   ],
+   "terakhir_terlihat": "2026-06-07",
+   "confidence": "sedang"
+  },
+  {
+   "judul": "Ilmu Tajwid Metode Asy-Syafi'i",
+   "pemateri": "Ustadz Abdul Halim",
+   "lokasi": "Musholla Wingko Kelapa Gading",
+   "alamat": "Jl. Desa Mandungan Perumahan Puri Indah No.B5, Ngentak, Margoluwih, Kec. Seyegan, Kabupaten Sleman, Daerah Istimewa Yogyakarta 55561",
+   "kota": "Yogyakarta",
+   "hari": 5,
+   "mulai": "18:15",
+   "selesai": "",
+   "kategori": "Kajian Rutin",
+   "deskripsi": "Rutin setiap Jumat, Ba’da Maghrib (status \"berjalan\" di ayokajian.id, komunitas Godean Mengaji).",
+   "sumber": [
+    "https://ayokajian.id/kajian/kajian-iimu-tajwid-metode-asy-syafii-musholla-wingko-kelapa-gading-sleman/"
+   ],
+   "terakhir_terlihat": "2026-06-06",
+   "confidence": "sedang"
+  },
+  {
+   "judul": "Tafsir Juz Amma",
+   "pemateri": "Ustadz Afifi Abdul Wadud, B.A.",
+   "lokasi": "Masjid Agung Gamping",
+   "alamat": "Jl. Gamping Tengah No.180, RT.001/RW.015, Ambarketawang, Gamping, Sleman, DI Yogyakarta 55294",
+   "kota": "Yogyakarta",
+   "hari": 3,
+   "mulai": "05:00",
+   "selesai": "",
+   "kategori": "Kajian Rutin",
+   "deskripsi": "Rutin setiap Rabu, Ba’da Subuh - Syuruq (status \"berjalan\" di ayokajian.id, komunitas Godean Mengaji).",
+   "sumber": [
+    "https://ayokajian.id/kajian/kajian-tafsir-juz-amma/"
+   ],
+   "terakhir_terlihat": "2026-05-01",
+   "confidence": "sedang"
+  },
+  {
+   "judul": "Fikih Muyassar",
+   "pemateri": "Ustadz Muhammad Romelan, Lc., M.Ag.",
+   "lokasi": "Masjid Agung Gamping",
+   "alamat": "Jl. Gamping Tengah No.180, RT.001/RW.015, Ambarketawang, Gamping, Sleman, DI Yogyakarta 55294",
+   "kota": "Yogyakarta",
+   "hari": 5,
+   "mulai": "05:00",
+   "selesai": "",
+   "kategori": "Kajian Rutin",
+   "deskripsi": "Rutin setiap Jumat, Ba’da Subuh (status \"berjalan\" di ayokajian.id, komunitas Godean Mengaji).",
+   "sumber": [
+    "https://ayokajian.id/kajian/kajian-fikih-muyassar/"
+   ],
+   "terakhir_terlihat": "2026-05-01",
+   "confidence": "sedang"
+  },
+  {
+   "judul": "Kajian Rutin Jumat Malam Masjid Agung Gamping",
+   "pemateri": "Ustadz Rosyid abu Rosyidah, S.Ag., M.Ag.",
+   "lokasi": "Masjid Agung Gamping",
+   "alamat": "Jl. Gamping Tengah No.180, RT.001/RW.015, Ambarketawang, Gamping, Sleman, DI Yogyakarta 55294",
+   "kota": "Yogyakarta",
+   "hari": 5,
+   "mulai": "18:15",
+   "selesai": "",
+   "kategori": "Kajian Rutin",
+   "deskripsi": "Rutin setiap Jumat, Ba’da Maghrib - Isya (status \"berjalan\" di ayokajian.id, komunitas Godean Mengaji).",
+   "sumber": [
+    "https://ayokajian.id/kajian/kajian-rutin/"
+   ],
+   "terakhir_terlihat": "2026-05-01",
+   "confidence": "sedang"
+  },
+  {
+   "judul": "Tazkiatun Nafs",
+   "pemateri": "Ustadz Zulkarnaen Nurhasan",
+   "lokasi": "Masjid Agung Gamping",
+   "alamat": "Jl. Gamping Tengah No.180, RT.001/RW.015, Ambarketawang, Gamping, Sleman, DI Yogyakarta 55294",
+   "kota": "Yogyakarta",
+   "hari": 6,
+   "mulai": "05:00",
+   "selesai": "",
+   "kategori": "Kajian Rutin",
+   "deskripsi": "Rutin setiap Sabtu, Ba’da Subuh - Syuruq (status \"berjalan\" di ayokajian.id, komunitas Godean Mengaji).",
+   "sumber": [
+    "https://ayokajian.id/kajian/kajian-tazkiatun-nafs/"
+   ],
+   "terakhir_terlihat": "2026-05-01",
+   "confidence": "sedang"
+  },
+  {
+   "judul": "Keluarga Muslim",
+   "pemateri": "Ustadz Rosyid abu Rosyidah, S.Ag., M.Ag.",
+   "lokasi": "Masjid Pogung Baru",
+   "alamat": "Jl. Pogung Baru No.C-1, Pogung Kidul, Sinduadi, Mlati, Sleman, DI Yogyakarta 55284",
+   "kota": "Yogyakarta",
+   "hari": 6,
+   "mulai": "18:15",
+   "selesai": "",
+   "kategori": "Kajian Rutin",
+   "deskripsi": "Rutin setiap Sabtu, Ba’da Maghrib - Isya (status \"berjalan\" di ayokajian.id, komunitas Godean Mengaji).",
+   "sumber": [
+    "https://ayokajian.id/kajian/kajian-keluarga-muslim/"
+   ],
+   "terakhir_terlihat": "2026-05-01",
+   "confidence": "sedang"
+  },
+  {
+   "judul": "Kajian Rutin Kamis Malam (Kitab Al-Firqotun Najiyah)",
+   "pemateri": "Ustadz Afifi Abdul Wadud, B.A.",
+   "lokasi": "Masjid At-Taqwa",
+   "alamat": "Mejing Lor, Ambarketawang, Gamping, Sleman, DI Yogyakarta 55294",
+   "kota": "Yogyakarta",
+   "hari": 4,
+   "mulai": "19:30",
+   "selesai": "",
+   "kategori": "Kajian Rutin",
+   "deskripsi": "Rutin setiap Kamis, Ba’da Isya (status \"berjalan\" di ayokajian.id, komunitas Godean Mengaji).",
+   "sumber": [
+    "https://ayokajian.id/kajian/kajian-rutin-kamis-malam/"
+   ],
+   "terakhir_terlihat": "2026-05-01",
+   "confidence": "sedang"
+  },
+  {
+   "judul": "Tarbiyah Adab dan Pribadi Muslim",
+   "pemateri": "Ustadz Abdurrahman Deni",
+   "lokasi": "Pesantren Muslim Center",
+   "alamat": "Ngebong VIII, Gondang RT.03/RW.23, Topangan, Margoagung, Seyegan, Sleman, DI Yogyakarta 55561",
+   "kota": "Yogyakarta",
+   "hari": 7,
+   "mulai": "06:30",
+   "selesai": "07:30",
+   "kategori": "Kajian Rutin",
+   "deskripsi": "Rutin setiap Ahad, Pukul 06:30 WIB (status \"berjalan\" di ayokajian.id, komunitas Godean Mengaji).",
+   "sumber": [
+    "https://ayokajian.id/kajian/kajian-tarbiyah-adab-dan-pribadi-muslim/"
+   ],
+   "terakhir_terlihat": "2026-05-01",
    "confidence": "sedang"
   }
  ],
  "agenda": [
   {
-   "judul": "Dauroh Tauhid: 4 Kaedah Penting Seputar Tauhid & Syirik (Kitab Qawaidul Arba')",
-   "pemateri": "Ustadz Muhammad Ihsan, S.Ud.",
+   "judul": "The Youth Talk: First Things First",
+   "pemateri": "Ustadz Muhammad Rezki Hr",
    "lokasi": "Masjid Pogung Dalangan",
    "alamat": "",
    "kota": "Yogyakarta",
-   "tanggal": "2026-12-12",
-   "mulai": "07:00",
-   "selesai": "14:30",
-   "kategori": "Dauroh",
-   "deskripsi": "Umum (ikhwan & akhawat), kitab panduan dan makan siang gratis, siaran langsung YouTube; pengumuman 5 Des menulis 07.00–14.30 (pengumuman awal 21 Nov menulis 07.30).",
+   "tanggal": "2026-12-19",
+   "mulai": "18:15",
+   "selesai": "",
+   "kategori": "Kajian Tematik",
+   "deskripsi": "Ba'da Maghrib sampai selesai; talkshow Pogung Islamic Fair 2026 tentang menata prioritas, terbuka untuk umum khususnya mahasiswa/pemuda.",
    "online": false,
-   "tautan": "https://daftarsakinah.com",
+   "tautan": "",
    "sumber": [
-    "https://t.me/masjidpogungdalangan/12474",
-    "https://t.me/masjidpogungdalangan/12366"
+    "https://t.me/masjidpogungdalangan/12543"
    ],
-   "terakhir_terlihat": "2026-12-05",
+   "terakhir_terlihat": "2026-12-15",
    "confidence": "tinggi"
   }
  ]
