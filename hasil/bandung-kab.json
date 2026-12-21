@@ -1,6 +1,6 @@
 {
  "kota": "Bandung",
- "dicek": "2026-12-15",
+ "dicek": "2026-12-21",
  "kajian": [
   {
    "judul": "Kajian Kitab Syama'il Muhammadiyah",
@@ -118,7 +118,7 @@
    "sumber": [
     "https://www.alhijrahbandung.com/p/jadwal-kajian.html"
    ],
-   "terakhir_terlihat": "2026-12-15",
+   "terakhir_terlihat": "2026-12-21",
    "confidence": "tinggi"
   },
   {
@@ -135,7 +135,7 @@
    "sumber": [
     "https://www.alhijrahbandung.com/p/jadwal-kajian.html"
    ],
-   "terakhir_terlihat": "2026-12-15",
+   "terakhir_terlihat": "2026-12-21",
    "confidence": "tinggi"
   },
   {
@@ -152,7 +152,7 @@
    "sumber": [
     "https://www.alhijrahbandung.com/p/jadwal-kajian.html"
    ],
-   "terakhir_terlihat": "2026-12-15",
+   "terakhir_terlihat": "2026-12-21",
    "confidence": "tinggi"
   },
   {
@@ -169,7 +169,7 @@
    "sumber": [
     "https://www.alhijrahbandung.com/p/jadwal-kajian.html"
    ],
-   "terakhir_terlihat": "2026-12-15",
+   "terakhir_terlihat": "2026-12-21",
    "confidence": "tinggi"
   },
   {
@@ -186,7 +186,7 @@
    "sumber": [
     "https://www.alhijrahbandung.com/p/jadwal-kajian.html"
    ],
-   "terakhir_terlihat": "2026-12-15",
+   "terakhir_terlihat": "2026-12-21",
    "confidence": "tinggi"
   },
   {
@@ -203,7 +203,7 @@
    "sumber": [
     "https://www.alhijrahbandung.com/p/jadwal-kajian.html"
    ],
-   "terakhir_terlihat": "2026-12-15",
+   "terakhir_terlihat": "2026-12-21",
    "confidence": "tinggi"
   },
   {
@@ -220,7 +220,7 @@
    "sumber": [
     "https://www.alhijrahbandung.com/p/jadwal-kajian.html"
    ],
-   "terakhir_terlihat": "2026-12-15",
+   "terakhir_terlihat": "2026-12-21",
    "confidence": "tinggi"
   },
   {
@@ -237,7 +237,7 @@
    "sumber": [
     "https://www.alhijrahbandung.com/p/jadwal-kajian.html"
    ],
-   "terakhir_terlihat": "2026-12-15",
+   "terakhir_terlihat": "2026-12-21",
    "confidence": "tinggi"
   },
   {
@@ -254,7 +254,7 @@
    "sumber": [
     "https://www.alhijrahbandung.com/p/jadwal-kajian.html"
    ],
-   "terakhir_terlihat": "2026-12-15",
+   "terakhir_terlihat": "2026-12-21",
    "confidence": "tinggi"
   },
   {
@@ -265,15 +265,16 @@
    "kota": "Bandung",
    "hari": 2,
    "mulai": "18:00",
-   "selesai": "19:00",
+   "selesai": "19:30",
    "kategori": "Kajian Umum",
-   "deskripsi": "Kajian rutin setiap Selasa ba'da Maghrib, tema berganti tiap pekan; tercatat berulang di arsip event Yayasan Tarbiyah Sunnah.",
+   "deskripsi": "Kajian rutin setiap Selasa ba'da Maghrib (18.00–19.30), tema berganti tiap pekan; terlihat 24 Nov, 1, 8 & 15 Des 2026 di arsip event Yayasan Tarbiyah Sunnah.",
    "sumber": [
+    "https://tarbiyahsunnah.com/event/kesungguhan-iblis-dan-kelalaian-manusia-ustadz-abu-faqih-abdullah/",
     "https://tarbiyahsunnah.com/event_tag/kajian-rutin/",
     "https://tarbiyahsunnah.com/event/syariat-yang-seimbang-ustadz-abu-faqih-abdullah-2/"
    ],
-   "terakhir_terlihat": "2026-09-28",
-   "confidence": "sedang"
+   "terakhir_terlihat": "2026-12-15",
+   "confidence": "tinggi"
   },
   {
    "judul": "Kajian Rutin Ba'da Ashar",
@@ -327,6 +328,24 @@
     "https://tarbiyahsunnah.com/event_tag/kajian-tematik/"
    ],
    "terakhir_terlihat": "2026-09-28",
+   "confidence": "sedang"
+  },
+  {
+   "judul": "Kajian Rutin Selasa Pagi",
+   "pemateri": "Ustadz Abu Haidar As-Sundawy",
+   "lokasi": "Masjid An-Naafi' Resort Dago Pakar",
+   "alamat": "Resort Dago Pakar, Jl. Dago Pakar Permai VII, Kab. Bandung",
+   "kota": "Bandung",
+   "hari": 2,
+   "mulai": "10:00",
+   "selesai": "11:00",
+   "kategori": "Kajian Umum",
+   "deskripsi": "Selasa pagi 10.00 WIB, bertag kajian rutin di situs Yayasan Tarbiyah Sunnah; terlihat 24 Nov, 1 & 8 Des 2026 (serial \"Agar Didoakan Oleh Para Malaikat\"), 15 Des 2026 tidak tercantum.",
+   "sumber": [
+    "https://tarbiyahsunnah.com/event/orang-yang-didoakan-keburukan-oleh-para-malaikat-ustadz-abu-haidar-as-sundawy/",
+    "https://tarbiyahsunnah.com/event_tag/kajian-rutin/"
+   ],
+   "terakhir_terlihat": "2026-12-08",
    "confidence": "sedang"
   }
  ],
