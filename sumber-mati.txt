@@ -209,3 +209,7 @@ https://kajiansunnah.info/kota/kota-depok/ , /kota/kota-bekasi/ , /tempat/<slug>
 https://www.masjidarrahim.org/p/jadwal-kegiatan-rutin-masjid-ar-rahim.html , https://masjidalihsanpermatadepok.com/kegiatan/kajian.html , https://attaqwarawalumbu.org/kajian-isya/ , /kajian-rutin-khusus-muslimah/ , https://mawaqit.net/id/m/at-taqwa-harapan-baru-regency-kota-bekasi-17133-indonesia — hidup, isi tidak berubah (2026-12-22)
 https://jadwalkajian.com/jadwal-kajian/depok/ , /bekasi/ dan https://www.miasdepok.com/kajian — tidak dicoba (jeda sampai 2027-01-15 / hanya JavaScript) (2026-12-22)
 Pencarian web umum Depok/Bekasi — hanya jadwal sholat/imsakiyah & berita; tidak ada jadwal kajian rutin baru (2026-12-22)
+https://masjidjogokariyan.com — HTTP 523 (origin tidak terjangkau), dicoba 2x (2026-12-23), jangan coba lagi sampai 2027-01-22
+https://masjidnurulashri.com — hidup (2026-12-23), tapi beranda hanya menyebut buka puasa/kajian Senin & Kamis tanpa jam; tidak ada jadwal berhari+jam. nurulashri.com tidak resolve
+https://mta.or.id — hidup (2026-12-23), hanya berita pengajian gabungan; tanpa jadwal rutin Yogyakarta berhari+jam
+Pencarian web umum Yogyakarta/Sleman/Makassar — hanya berita liputan, jurnal & jadwal sholat; tidak ada jadwal kajian rutin berhari+jam yang baru (2026-12-23)
