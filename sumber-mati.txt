@@ -218,3 +218,7 @@ https://almultazambandung.com/jadwal-kajian — 500 (server: disk quota exceeded
 https://masjidrayaaljabbar.com — hidup (2026-12-24), hanya "tiap ba'da Subuh dan Dzuhur" tanpa hari; tidak bisa dijadikan entri
 https://alsofwa.com/layanan/kajian-rutin-masjid-jami-al-sofwa/ — hidup (2026-12-24), jadwal tidak tersedia sebagai teks (hanya alamat)
 https://t.me/s/markazilmuofficial & https://t.me/s/infokajianbandung — tidak ada agenda bertanggal aktif (2026-12-24); infokajianbandung masih usang (post terakhir Juni 2026)
+https://jadwalkajian.com/jadwal-kajian/bogor/ , /jakarta-timur/ , /jakarta-barat/ — tidak dicoba (jeda sampai 2027-01-06/12) (2026-12-25)
+https://kajiansunnah.info/kota/jakarta-timur/ , /kota/jakarta-barat/ , /kota/kota-bogor/ , /kota/kabupaten-bogor/ — hidup (2026-12-25), 6 + 2 + 1 + 6 kajian bertanggal 25 Des 2026 – 16 Jan 2027. PERHATIAN: Masjid Baiturrahman Premier Riviera ditulis "Rawamangun" di agregator tetapi "Cakung" di poster safari dakwah — alamat dikosongkan
+https://majlis.id/events?city=Bogor , ?city=Jakarta%20Timur , ?city=Jakarta%20Barat — hidup (2026-12-25), 12 + 2 + 2 agenda; jam "ba'da Maghrib/Subuh" ditulis 18:00/04:30 oleh majlis.id, dipakai konversi AGENT.md (18:15/05:00)
+Pencarian web umum "jadwal kajian rutin Bogor / Jakarta Timur / Jakarta Barat" — tidak menghasilkan halaman jadwal rutin yang bisa dipakai (2026-12-25)
