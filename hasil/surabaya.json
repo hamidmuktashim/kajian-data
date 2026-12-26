@@ -1,45 +1,7 @@
 {
  "kota": "Surabaya",
- "dicek": "2026-12-20",
+ "dicek": "2026-12-26",
  "kajian": [
-  {
-   "judul": "Kitab Bulughul Maram",
-   "pemateri": "Ustadz Muhammad Nur Yasin, Lc.",
-   "lokasi": "Masjid Al-Burhan",
-   "alamat": "Jl. Baruk Barat XIV No. 51, Pondok Nirwana, Surabaya",
-   "kota": "Surabaya",
-   "hari": 7,
-   "mulai": "05:00",
-   "selesai": "",
-   "kategori": "Fiqih",
-   "deskripsi": "Kajian rutin setiap Ahad ba'da Subuh, Kitab Bulughul Maram.",
-   "sumber": [
-    "https://t.me/jadwalkajianID/385921",
-    "https://t.me/s/surabayamengaji"
-   ],
-   "terakhir_terlihat": "2026-11-21",
-   "confidence": "sedang"
-  },
-  {
-   "judul": "Kitab Tauhid (Shahih al-Bukhari)",
-   "pemateri": "Ustadz Muhammad Yusuf Rustam, Lc., M.A.",
-   "lokasi": "Masjid al-Islamiyyah",
-   "alamat": "Jl. Petemon Sidomulyo IV No. 113 (Jl. Pacuan Kuda), Surabaya",
-   "kota": "Surabaya",
-   "hari": 2,
-   "mulai": "18:15",
-   "selesai": "",
-   "kategori": "Aqidah",
-   "deskripsi": "Kajian rutin Surabaya Mengaji setiap Selasa ba'da Maghrib (pertemuan ke-67 pada 15 Des 2026), gratis untuk umum.",
-   "sumber": [
-    "https://t.me/surabayamengaji/45346",
-    "https://t.me/surabayamengaji/45242",
-    "https://t.me/surabayamengaji/45116",
-    "https://t.me/surabayamengaji/44987"
-   ],
-   "terakhir_terlihat": "2026-12-13",
-   "confidence": "sedang"
-  },
   {
    "judul": "Kajian Rutin Khusus Muslimah: 100 Hadits Landasan Hukum Bagi Wanita (Umdatul Mar'ah)",
    "pemateri": "Ustadzah Niswah Khoiro, Lc",
@@ -50,15 +12,75 @@
    "mulai": "15:30",
    "selesai": "",
    "kategori": "Kajian Muslimah",
-   "deskripsi": "Rutin setiap Ahad sore khusus muslimah (Surabaya Mengaji). Catatan: penyelenggara mengumumkan LIBUR sementara untuk Ahad 13 & 20 Des 2026 karena ustadzah udzur.",
+   "deskripsi": "Rutin Ahad sore khusus muslimah (Surabaya Mengaji). PERHATIAN: per 25 Des 2026 penyelenggara mengumumkan LIBUR sementara bulan ini (ustadzah udzur) sampai ada info lanjutan — cek sebelum datang.",
    "sumber": [
+    "https://t.me/surabayamengaji/45555",
     "https://t.me/surabayamengaji/45438",
     "https://t.me/surabayamengaji/45205",
-    "https://t.me/surabayamengaji/45097",
-    "https://t.me/surabayamengaji/44949"
+    "https://t.me/surabayamengaji/45097"
    ],
-   "terakhir_terlihat": "2026-12-18",
+   "terakhir_terlihat": "2026-12-25",
    "confidence": "sedang"
+  },
+  {
+   "judul": "Kitab Tauhid",
+   "pemateri": "Ustadz Suhariyawan Abu Abdirrahman, M.Pd., M.A.",
+   "lokasi": "Masjid al-Islamiyyah",
+   "alamat": "Jl. Petemon Sidomulyo IV No. 113 (Jl. Pacuan Kuda), Surabaya",
+   "kota": "Surabaya",
+   "hari": 6,
+   "mulai": "05:00",
+   "selesai": "",
+   "kategori": "Aqidah",
+   "deskripsi": "Sabtu ba'da Shubuh; tercantum di jadwal Surabaya Mengaji 21 & 28 Nov serta 12, 19 & 26 Des 2026 (5 Des diisi Bulughul Maram), tanpa keterangan \"rutin\".",
+   "sumber": [
+    "https://t.me/surabayamengaji/45551",
+    "https://t.me/jadwalkajianID/390381",
+    "https://t.me/surabayamengaji/45434",
+    "https://t.me/surabayamengaji/45313"
+   ],
+   "terakhir_terlihat": "2026-12-25",
+   "confidence": "rendah"
+  },
+  {
+   "judul": "Shahih Bukhari",
+   "pemateri": "Ustadz Ahmad Jamil bin Alim",
+   "lokasi": "as-Sunnah Islamic Center",
+   "alamat": "Jl. Kuwukan Garuda No. 31, Sambikerep, Surabaya",
+   "kota": "Surabaya",
+   "hari": 6,
+   "mulai": "05:00",
+   "selesai": "",
+   "kategori": "Hadits",
+   "deskripsi": "Sabtu ba'da Shubuh; tercantum di jadwal Surabaya Mengaji 7 Nov–12 Des dan 26 Des 2026 (tidak tercantum 19 Des), tanpa keterangan 'rutin' — cek sebelum datang.",
+   "sumber": [
+    "https://t.me/surabayamengaji/45551",
+    "https://t.me/jadwalkajianID/390381",
+    "https://t.me/surabayamengaji/45313",
+    "https://t.me/jadwalkajianID/388597"
+   ],
+   "terakhir_terlihat": "2026-12-25",
+   "confidence": "sedang"
+  },
+  {
+   "pemateri": "Ustadz Ahmad Jamil bin Alim",
+   "alamat": "Jl. Wiyung Brantas Permai I, Wiyung, Surabaya (belakang kantor PU Brantas Hilir)",
+   "selesai": "",
+   "kategori": "Kajian Kitab",
+   "deskripsi": "Tercantum di jadwal Surabaya Mengaji enam Sabtu berturut-turut pukul 08.00 (21 Nov–26 Des 2026; kitab bergantian Mukhtashar Shahih Muslim dan Tafsir as-Sa'di), tanpa keterangan \"rutin\".",
+   "confidence": "sedang",
+   "judul": "Kajian Sabtu Pagi: Mukhtashar Shahih Muslim / Tafsir as-Sa'di",
+   "lokasi": "Masjid al-Hidayah Wiyung",
+   "kota": "Surabaya",
+   "hari": 6,
+   "mulai": "08:00",
+   "sumber": [
+    "https://t.me/surabayamengaji/45551",
+    "https://t.me/jadwalkajianID/390381",
+    "https://t.me/surabayamengaji/45434",
+    "https://t.me/surabayamengaji/45313"
+   ],
+   "terakhir_terlihat": "2026-12-25"
   },
   {
    "judul": "Kajian Rutin Surabaya Mengaji Rabu: Arba'in Nawawi (Rabu ganjil) / Qowa'idul Arba' (Rabu genap)",
@@ -72,53 +94,69 @@
    "kategori": "Hadits",
    "deskripsi": "Rabu ba'da Maghrib; Kitab Arba'in Nawawi setiap Rabu ganjil dan Kitab Qowa'idul Arba' setiap Rabu genap, gratis untuk umum.",
    "sumber": [
+    "https://t.me/surabayamengaji/45476",
     "https://t.me/surabayamengaji/45358",
     "https://t.me/surabayamengaji/45254",
-    "https://t.me/surabayamengaji/45132",
-    "https://t.me/surabayamengaji/45002"
+    "https://t.me/surabayamengaji/45132"
    ],
-   "terakhir_terlihat": "2026-12-14",
+   "terakhir_terlihat": "2026-12-22",
    "confidence": "sedang"
   },
   {
-   "judul": "Kitab Tauhid",
-   "pemateri": "Ustadz Suhariyawan Abu Abdirrahman, M.Pd., M.A.",
+   "judul": "Kitab Tauhid (Shahih al-Bukhari)",
+   "pemateri": "Ustadz Muhammad Yusuf Rustam, Lc., M.A.",
    "lokasi": "Masjid al-Islamiyyah",
    "alamat": "Jl. Petemon Sidomulyo IV No. 113 (Jl. Pacuan Kuda), Surabaya",
    "kota": "Surabaya",
-   "hari": 6,
-   "mulai": "05:00",
+   "hari": 2,
+   "mulai": "18:15",
    "selesai": "",
    "kategori": "Aqidah",
-   "deskripsi": "Sabtu ba'da Shubuh; tercantum di jadwal Surabaya Mengaji 21 & 28 Nov serta 12 & 19 Des 2026 (5 Des diisi Bulughul Maram), tanpa keterangan \"rutin\".",
+   "deskripsi": "Kajian rutin Surabaya Mengaji setiap Selasa ba'da Maghrib (pertemuan ke-68 pada 22 Des 2026), gratis untuk umum.",
    "sumber": [
-    "https://t.me/surabayamengaji/45434",
-    "https://t.me/surabayamengaji/45313",
-    "https://t.me/jadwalkajianID/388597",
-    "https://t.me/surabayamengaji/45082"
+    "https://t.me/surabayamengaji/45457",
+    "https://t.me/surabayamengaji/45346",
+    "https://t.me/surabayamengaji/45242",
+    "https://t.me/surabayamengaji/45116"
    ],
-   "terakhir_terlihat": "2026-12-18",
-   "confidence": "rendah"
+   "terakhir_terlihat": "2026-12-20",
+   "confidence": "sedang"
   },
   {
-   "judul": "Shahih Bukhari",
-   "pemateri": "Ustadz Ahmad Jamil bin Alim",
-   "lokasi": "as-Sunnah Islamic Center",
-   "alamat": "Jl. Kuwukan Garuda No. 31, Sambikerep, Surabaya",
+   "judul": "Majelis Tahsin Al-Akbar",
+   "pemateri": "",
+   "lokasi": "Masjid Nasional Al-Akbar Surabaya (ruang utama)",
+   "alamat": "",
    "kota": "Surabaya",
-   "hari": 6,
-   "mulai": "05:00",
-   "selesai": "",
-   "kategori": "Hadits",
-   "deskripsi": "Sabtu ba'da Shubuh; tercantum di jadwal Surabaya Mengaji enam Sabtu berturut-turut (7 Nov–12 Des 2026), tanpa keterangan 'rutin' — cek sebelum datang.",
+   "hari": 4,
+   "mulai": "15:30",
+   "selesai": "17:00",
+   "kategori": "Tahsin",
+   "deskripsi": "Majelis tahsin Al-Qur'an Remas-GenZI rutin setiap Kamis bakda Asar (15.30–17.00 WIB) mulai 3 Des 2026, diasuh tiga qori' bergantian; ada tautan pendaftaran dari pengelola.",
    "sumber": [
-    "https://t.me/surabayamengaji/45313",
-    "https://t.me/jadwalkajianID/388597",
-    "https://t.me/surabayamengaji/45197",
-    "https://t.me/surabayamengaji/45082"
+    "https://www.masjidalakbar.or.id/2026/12/02/setiap-kamis-remas-dan-genzi-masjid-al-akbar-adakan-majelis-tahsin-al-akbar/"
    ],
-   "terakhir_terlihat": "2026-12-11",
-   "confidence": "sedang"
+   "terakhir_terlihat": "2026-12-02",
+   "confidence": "tinggi"
+  },
+  {
+   "pemateri": "Ustadz Ahmad Jamil bin Alim",
+   "alamat": "Jl. Kuwukan Garuda No. 31, Sambikerep, Surabaya",
+   "selesai": "",
+   "kategori": "Kajian Kitab",
+   "deskripsi": "Ahad ba'da Shubuh; tercantum di jadwal Surabaya Mengaji 22 Nov, 13 & 20 Des 2026 (tidak tercantum 29 Nov), tanpa keterangan \"rutin\".",
+   "confidence": "rendah",
+   "judul": "Fathul Majid",
+   "lokasi": "as-Sunnah Islamic Center",
+   "kota": "Surabaya",
+   "hari": 7,
+   "mulai": "05:00",
+   "sumber": [
+    "https://t.me/surabayamengaji/45444",
+    "https://t.me/surabayamengaji/45327",
+    "https://t.me/surabayamengaji/44963"
+   ],
+   "terakhir_terlihat": "2026-12-19"
   },
   {
    "judul": "100 Hadis Tentang Tauhid",
@@ -140,126 +178,45 @@
    "confidence": "rendah"
   },
   {
-   "pemateri": "Ustadz Ahmad Jamil bin Alim",
-   "alamat": "Jl. Wiyung Brantas Permai I, Wiyung, Surabaya (belakang kantor PU Brantas Hilir)",
-   "selesai": "",
-   "kategori": "Kajian Kitab",
-   "deskripsi": "Tercantum di jadwal Surabaya Mengaji lima Sabtu berturut-turut pukul 08.00 (21 Nov–19 Des 2026; kitab bergantian Mukhtashar Shahih Muslim dan Tafsir as-Sa'di), tanpa keterangan \"rutin\".",
-   "confidence": "sedang",
-   "judul": "Kajian Sabtu Pagi: Mukhtashar Shahih Muslim / Tafsir as-Sa'di",
-   "lokasi": "Masjid al-Hidayah Wiyung",
-   "kota": "Surabaya",
-   "hari": 6,
-   "mulai": "08:00",
-   "sumber": [
-    "https://t.me/surabayamengaji/45434",
-    "https://t.me/surabayamengaji/45313",
-    "https://t.me/surabayamengaji/45197",
-    "https://t.me/surabayamengaji/45082"
-   ],
-   "terakhir_terlihat": "2026-12-18"
-  },
-  {
-   "pemateri": "Ustadz Ahmad Jamil bin Alim",
-   "alamat": "Jl. Kuwukan Garuda No. 31, Sambikerep, Surabaya",
-   "selesai": "",
-   "kategori": "Kajian Kitab",
-   "deskripsi": "Ahad ba'da Shubuh; tercantum di jadwal Surabaya Mengaji 22 Nov, 13 & 20 Des 2026 (tidak tercantum 29 Nov), tanpa keterangan \"rutin\".",
-   "confidence": "rendah",
-   "judul": "Fathul Majid",
-   "lokasi": "as-Sunnah Islamic Center",
+   "judul": "Kitab Bulughul Maram",
+   "pemateri": "Ustadz Muhammad Nur Yasin, Lc.",
+   "lokasi": "Masjid Al-Burhan",
+   "alamat": "Jl. Baruk Barat XIV No. 51, Pondok Nirwana, Surabaya",
    "kota": "Surabaya",
    "hari": 7,
    "mulai": "05:00",
+   "selesai": "",
+   "kategori": "Fiqih",
+   "deskripsi": "Kajian rutin setiap Ahad ba'da Subuh, Kitab Bulughul Maram.",
    "sumber": [
-    "https://t.me/surabayamengaji/45444",
-    "https://t.me/surabayamengaji/45327",
-    "https://t.me/surabayamengaji/44963"
+    "https://t.me/jadwalkajianID/385921",
+    "https://t.me/s/surabayamengaji"
    ],
-   "terakhir_terlihat": "2026-12-19"
+   "terakhir_terlihat": "2026-11-21",
+   "confidence": "sedang"
   }
  ],
  "agenda": [
   {
-   "judul": "Islam Itu Agamaku: Begini Sikapku di Tengah Ramainya Akhir Tahun",
-   "pemateri": "Ustadz Ega Abu Fahd, Lc.",
-   "lokasi": "Zoom",
-   "alamat": "",
+   "judul": "Kajian Anak Rutin Ahad Pertama: Anak-anak Shalih di Sekitar Nabi (Bag. 12) — Abdullah bin Zubair",
+   "pemateri": "Ustadz Zakariya Rizky, S.Ag., Lc.",
+   "lokasi": "Masjid Ibrahim Bin Muhammad",
+   "alamat": "Jl. Semolowaru Bahari II No. 9, Kompleks Rumdis TNI AL Semolowaru Bahari, Surabaya",
    "kota": "Surabaya",
-   "tanggal": "2026-12-20",
-   "mulai": "20:00",
-   "selesai": "21:30",
-   "kategori": "Kajian Online",
-   "deskripsi": "Kajian tematik online gratis Surabaya Mengaji via Zoom; link dibagikan di komunitas WhatsApp setelah mendaftar.",
-   "online": true,
-   "tautan": "https://ysmo.link/mabar11",
-   "sumber": [
-    "https://t.me/surabayamengaji/45338",
-    "https://t.me/surabayamengaji/45217",
-    "https://t.me/surabayamengaji/45194"
-   ],
-   "terakhir_terlihat": "2026-12-13",
-   "confidence": "tinggi"
-  },
-  {
-   "pemateri": "Ustadz Zakariya Rizky",
-   "alamat": "Jl. Jimbaran No. 2A, Purimas, Gunung Anyar, Surabaya",
-   "selesai": "10:00",
-   "kategori": "Kajian Anak",
-   "deskripsi": "Kajian anak usia 3–10 tahun, gratis, peserta wajib mendaftar.",
-   "online": false,
-   "tautan": "https://intip.in/kajiananak6",
-   "terakhir_terlihat": "2026-12-19",
-   "confidence": "sedang",
-   "judul": "Kajian Anak Yaa Bunayya: 1,2,3 Anak Hebat, Rajin Sholat",
-   "lokasi": "Masjid As Salam Purimas",
-   "kota": "Surabaya",
-   "tanggal": "2026-12-20",
+   "tanggal": "2027-01-03",
    "mulai": "08:00",
-   "sumber": [
-    "https://t.me/jadwalkajianID/389735",
-    "https://t.me/surabayamengaji/45444"
-   ]
-  },
-  {
-   "pemateri": "Ustadzah Yasaroh Ummu Unaisah",
-   "alamat": "Jl. Bendul Merisi Tengah No. 52, Wonocolo, Surabaya",
-   "selesai": "11:00",
-   "kategori": "Kajian Muslimah",
-   "deskripsi": "Tercantum di jadwal Surabaya Mengaji Ahad 20 Des 2026, khusus akhwat.",
-   "online": false,
-   "tautan": "",
-   "terakhir_terlihat": "2026-12-19",
-   "confidence": "sedang",
-   "judul": "Menata Diri Menyambut Bulan Mulia (Khusus Akhwat)",
-   "lokasi": "Masjid Jami' Makkah",
-   "kota": "Surabaya",
-   "tanggal": "2026-12-20",
-   "mulai": "08:00",
-   "sumber": [
-    "https://t.me/surabayamengaji/45444",
-    "https://t.me/jadwalkajianID/389748"
-   ]
-  },
-  {
-   "pemateri": "Ustadz Dr. Fadlan Fahamsyah, Lc., M.H.I.",
-   "alamat": "Jl. Baruk Barat XIV No. 51, Pondok Nirwana, Surabaya",
    "selesai": "",
-   "kategori": "Kajian Kitab",
-   "deskripsi": "Ba'da Shubuh – selesai; tercantum di jadwal Surabaya Mengaji Ahad 20 Des 2026.",
+   "kategori": "Kajian Anak",
+   "deskripsi": "Kajian anak usia 4–10 tahun oleh MT Yaa Bunayya bersama Surabaya Mengaji, 08.00 WIB–selesai; perlu pendaftaran.",
    "online": false,
-   "tautan": "",
-   "terakhir_terlihat": "2026-12-19",
-   "confidence": "sedang",
-   "judul": "Matan Al-Aqidah Ath-Thahawiyah",
-   "lokasi": "Masjid al-Burhan",
-   "kota": "Surabaya",
-   "tanggal": "2026-12-20",
-   "mulai": "05:00",
+   "tautan": "https://ysmo.link/kajiananak68",
    "sumber": [
-    "https://t.me/surabayamengaji/45444",
-    "https://t.me/jadwalkajianID/389748"
-   ]
+    "https://t.me/surabayamengaji/45512",
+    "https://t.me/surabayamengaji/45488",
+    "https://t.me/surabayamengaji/45467"
+   ],
+   "terakhir_terlihat": "2026-12-23",
+   "confidence": "tinggi"
   }
  ]
 }

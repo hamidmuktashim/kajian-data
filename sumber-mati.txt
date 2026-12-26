@@ -222,3 +222,9 @@ https://jadwalkajian.com/jadwal-kajian/bogor/ , /jakarta-timur/ , /jakarta-barat
 https://kajiansunnah.info/kota/jakarta-timur/ , /kota/jakarta-barat/ , /kota/kota-bogor/ , /kota/kabupaten-bogor/ — hidup (2026-12-25), 6 + 2 + 1 + 6 kajian bertanggal 25 Des 2026 – 16 Jan 2027. PERHATIAN: Masjid Baiturrahman Premier Riviera ditulis "Rawamangun" di agregator tetapi "Cakung" di poster safari dakwah — alamat dikosongkan
 https://majlis.id/events?city=Bogor , ?city=Jakarta%20Timur , ?city=Jakarta%20Barat — hidup (2026-12-25), 12 + 2 + 2 agenda; jam "ba'da Maghrib/Subuh" ditulis 18:00/04:30 oleh majlis.id, dipakai konversi AGENT.md (18:15/05:00)
 Pencarian web umum "jadwal kajian rutin Bogor / Jakarta Timur / Jakarta Barat" — tidak menghasilkan halaman jadwal rutin yang bisa dipakai (2026-12-25)
+https://jadwalkajian.com/jadwal-kajian/tangerang/ dan /surabaya/ — masih 404 (2026-12-26), jangan coba lagi sampai 2027-01-25
+https://masjidrayabintarojaya.org — HIDUP lagi tanpa verifikasi bot; beranda memuat jadwal bertanggal "Majelis Ilmu MRBJ" bulan berjalan (tanggal | Subuh/Magrib | judul | pemateri), cocok untuk agenda; /majelis-ilmu/ hanya konten lama 2025 (2026-12-26)
+https://masjidalfalah.or.id — hidup, tetap tanpa jadwal kajian berhari+jam (2026-12-26), tidak perlu dicek ulang sampai 2027-01-25
+https://masjidalakbar.or.id — hidup; berita 2 Des 2026 memuat "Majelis Tahsin Al-Akbar" rutin tiap Kamis 15.30–17.00 (diambil); tidak ada halaman jadwal kajian mingguan lain (2026-12-26)
+https://www.its.ac.id/masjid-manarul-ilmi/ngaji-bakda-shubuh/ — hidup, menyebut ngaji rutin tiap bakda Subuh tapi jadwal per hari hanya berupa gambar (tidak diambil) (2026-12-26)
+Pencarian web umum Tangerang Selatan/Surabaya — hanya berita & jadwal imsakiyah, tidak ada jadwal kajian rutin berhari+jam (2026-12-26)
