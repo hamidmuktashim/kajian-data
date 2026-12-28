@@ -1,6 +1,6 @@
 {
  "kota": "Depok",
- "dicek": "2026-12-22",
+ "dicek": "2026-12-28",
  "kajian": [
   {
    "judul": "Kajian Muslimah Kamis",
@@ -16,7 +16,7 @@
    "sumber": [
     "https://www.masjidarrahim.org/p/jadwal-kegiatan-rutin-masjid-ar-rahim.html"
    ],
-   "terakhir_terlihat": "2026-12-22",
+   "terakhir_terlihat": "2026-12-28",
    "confidence": "tinggi"
   },
   {
@@ -33,7 +33,7 @@
    "sumber": [
     "https://www.masjidarrahim.org/p/jadwal-kegiatan-rutin-masjid-ar-rahim.html"
    ],
-   "terakhir_terlihat": "2026-12-22",
+   "terakhir_terlihat": "2026-12-28",
    "confidence": "tinggi"
   },
   {
@@ -50,7 +50,7 @@
    "sumber": [
     "https://www.masjidarrahim.org/p/jadwal-kegiatan-rutin-masjid-ar-rahim.html"
    ],
-   "terakhir_terlihat": "2026-12-22",
+   "terakhir_terlihat": "2026-12-28",
    "confidence": "tinggi"
   },
   {
@@ -67,7 +67,7 @@
    "sumber": [
     "https://www.masjidarrahim.org/p/jadwal-kegiatan-rutin-masjid-ar-rahim.html"
    ],
-   "terakhir_terlihat": "2026-12-22",
+   "terakhir_terlihat": "2026-12-28",
    "confidence": "tinggi"
   },
   {
@@ -84,7 +84,7 @@
    "sumber": [
     "https://www.masjidarrahim.org/p/jadwal-kegiatan-rutin-masjid-ar-rahim.html"
    ],
-   "terakhir_terlihat": "2026-12-22",
+   "terakhir_terlihat": "2026-12-28",
    "confidence": "tinggi"
   },
   {
@@ -101,7 +101,7 @@
    "sumber": [
     "https://masjidalihsanpermatadepok.com/kegiatan/kajian.html"
    ],
-   "terakhir_terlihat": "2026-12-22",
+   "terakhir_terlihat": "2026-12-28",
    "confidence": "tinggi"
   },
   {
@@ -114,14 +114,14 @@
    "mulai": "09:30",
    "selesai": "11:00",
    "kategori": "Kajian",
-   "deskripsi": "Kajian Rabu Dhuha, terbuka untuk umum ikhwan & akhwat; kitab At-Taqshir fit Tarbiyah (pertemuan ke-8 pada 16 Des 2026).",
+   "deskripsi": "Kajian Rabu Dhuha, terbuka untuk umum ikhwan & akhwat; kitab At-Taqshir fit Tarbiyah (pertemuan ke-9 pada 23 Des 2026).",
    "sumber": [
+    "https://t.me/jadwalkajianID/390125",
     "https://t.me/jadwalkajianID/389247",
     "https://t.me/jadwalkajianID/386379",
-    "https://t.me/jadwalkajianID/385398",
-    "https://t.me/s/jadwalkajianID"
+    "https://t.me/jadwalkajianID/385398"
    ],
-   "terakhir_terlihat": "2026-12-15",
+   "terakhir_terlihat": "2026-12-22",
    "confidence": "sedang"
   },
   {
@@ -287,13 +287,14 @@
    "mulai": "09:30",
    "selesai": "11:00",
    "kategori": "Kajian Kitab",
-   "deskripsi": "Kajian Senin pagi MT Ash Shalihah, disiarkan di YouTube; pemateri & tema berganti tiap pekan (7 Des 2026: Ustadz Dr. Fauzi Hamid Batulthana; 21 Des 2026: Ustadz Abu Asma Andre).",
+   "deskripsi": "Kajian rutin Senin pagi MT Ash Shalihah, disiarkan di YouTube; pemateri & kitab berganti tiap pekan (21 Des 2026: Ustadz Abu Asma Andre — Kitab Tauhid; 28 Des 2026: Ustadz Amrullah Tekko — Al-Adab Al-Mufrad).",
    "sumber": [
+    "https://t.me/jadwalkajianID/390734",
+    "https://kajiansunnah.info/kota/kota-depok/",
     "https://t.me/jadwalkajianID/389961",
-    "https://t.me/jadwalkajianID/388113",
-    "https://t.me/s/jadwalkajianID"
+    "https://t.me/jadwalkajianID/388113"
    ],
-   "terakhir_terlihat": "2026-12-20",
+   "terakhir_terlihat": "2026-12-27",
    "confidence": "sedang"
   },
   {
@@ -308,11 +309,12 @@
    "kategori": "Fiqih",
    "deskripsi": "Kajian rutin Senin untuk umum akhwat; kitab berganti per pekan (Fikih Muyassar; 14 & 21 Des 2026: Kitab Tauhid bab ke-64 dan ke-65).",
    "sumber": [
+    "https://t.me/jadwalkajianID/389991",
     "https://t.me/jadwalkajianID/389960",
     "https://t.me/jadwalkajianID/389021",
     "https://t.me/jadwalkajianID/385183"
    ],
-   "terakhir_terlihat": "2026-12-20",
+   "terakhir_terlihat": "2026-12-21",
    "confidence": "sedang"
   },
   {
@@ -366,12 +368,12 @@
    "kategori": "Kajian",
    "deskripsi": "\"Ba'da Maghrib - Selesai\". Pemateri & kitab bergantian tiap pekan; pola pekanan disimpulkan dari daftar kajian resmi masjid (Mei–Nov 2026).",
    "sumber": [
+    "https://t.me/jadwalkajianID/390208",
     "https://t.me/jadwalkajianID/389367",
     "https://t.me/jadwalkajianID/388422",
-    "https://t.me/jadwalkajianID/387467",
-    "https://t.me/jadwalkajianID/386509"
+    "https://t.me/jadwalkajianID/387467"
    ],
-   "terakhir_terlihat": "2026-12-16",
+   "terakhir_terlihat": "2026-12-23",
    "confidence": "sedang"
   },
   {
@@ -386,12 +388,12 @@
    "kategori": "Kajian",
    "deskripsi": "Sabtu 09.00–11.00 WIB. Pemateri & kitab bergantian tiap pekan; pola pekanan disimpulkan dari daftar kajian resmi masjid (Mei–Nov 2026).",
    "sumber": [
+    "https://t.me/jadwalkajianID/390451",
     "https://t.me/jadwalkajianID/388666",
     "https://t.me/jadwalkajianID/386771",
-    "https://kajiansunnah.info/kota/kota-depok/",
-    "https://www.miasdepok.com/kajian"
+    "https://kajiansunnah.info/kota/kota-depok/"
    ],
-   "terakhir_terlihat": "2026-12-11",
+   "terakhir_terlihat": "2026-12-25",
    "confidence": "sedang"
   },
   {
@@ -426,9 +428,10 @@
    "kategori": "Kajian Kitab",
    "deskripsi": "Kajian kitab rutin terbuka untuk umum, \"Ba'da Maghrib\"; live YouTube.",
    "sumber": [
+    "https://t.me/jadwalkajianID/390126",
     "https://t.me/jadwalkajianID/386377"
    ],
-   "terakhir_terlihat": "2026-11-24",
+   "terakhir_terlihat": "2026-12-22",
    "confidence": "sedang"
   },
   {
@@ -441,13 +444,14 @@
    "mulai": "18:15",
    "selesai": "",
    "kategori": "Aqidah",
-   "deskripsi": "Kajian rutin Sabtu, \"Ba'da Maghrib s.d. Selesai\", live YouTube; pemateri/kitab bisa berganti (28 Nov 2026: Al-Ushul Ats-Tsalatsah pertemuan ke-17; 12 Des 2026: Ustadz Didi Jimansyah, Lc — Tafsir Surat Ad-Dhuha).",
+   "deskripsi": "Kajian rutin Sabtu, \"Ba'da Maghrib s.d. Selesai\", live YouTube; 26 Des 2026: Kitab Al-Ushul Ats-Tsalatsah pertemuan ke-18.",
    "sumber": [
+    "https://t.me/jadwalkajianID/390453",
     "https://t.me/jadwalkajianID/388664",
     "https://t.me/jadwalkajianID/386773",
     "https://kajiansunnah.info/kota/kota-depok/"
    ],
-   "terakhir_terlihat": "2026-12-11",
+   "terakhir_terlihat": "2026-12-25",
    "confidence": "sedang"
   },
   {
@@ -460,12 +464,13 @@
    "mulai": "09:00",
    "selesai": "11:00",
    "kategori": "Kajian",
-   "deskripsi": "Kajian rutin MT As-Sunnah Depok; pemateri & tema berganti (26 Nov 2026: Ustadz Muhamad Nursamsul Qamar, Lc. — Dibalik Normalisasi Kemungkaran).",
+   "deskripsi": "Kajian rutin MT As-Sunnah Depok; pemateri & tema berganti (24 Des 2026: Ustadz Muhamad Nursamsul Qamar, Lc. — Tujuan dan Hikmah Syariat Islam).",
    "sumber": [
+    "https://t.me/jadwalkajianID/390209",
     "https://t.me/jadwalkajianID/388425",
     "https://t.me/jadwalkajianID/386511"
    ],
-   "terakhir_terlihat": "2026-12-09",
+   "terakhir_terlihat": "2026-12-23",
    "confidence": "sedang"
   },
   {
@@ -498,10 +503,11 @@
    "kategori": "Sirah",
    "deskripsi": "Kajian rutin \"Setiap Hari Ahad, Ba'da Shalat Maghrib\", pembahasan Sirah Nabawiyah.",
    "sumber": [
+    "https://t.me/jadwalkajianID/390628",
     "https://t.me/jadwalkajianID/389904",
     "https://t.me/jadwalkajianID/388884"
    ],
-   "terakhir_terlihat": "2026-12-20",
+   "terakhir_terlihat": "2026-12-26",
    "confidence": "sedang"
   },
   {
@@ -524,62 +530,42 @@
  ],
  "agenda": [
   {
-   "judul": "Fitnah Keji yang Menimpa Ibunda Aisyah",
-   "pemateri": "Ustadz Farhan Abu Furaihan",
-   "lokasi": "Masjid Al-Lathiif Lantai 3 Pesona Square Mall",
-   "alamat": "Jl. Ir. H. Juanda No.22a, Kota Depok, Jawa Barat 16418",
+   "judul": "Nasihat & Bimbingan Bagi Muslimah (Kitab Nashihati Linnisa')",
+   "pemateri": "Ustadz Abu Yahya Badru Salam",
+   "lokasi": "Masjid Ar Riyadh Depok",
+   "alamat": "Jl. Kolintang 2, Mekarjaya, Sukmajaya, Depok 2 Tengah",
    "kota": "Depok",
-   "tanggal": "2026-12-22",
-   "mulai": "09:00",
-   "selesai": "11:00",
-   "kategori": "Kajian Tematik",
-   "deskripsi": "Kajian Spesial Tematik MT As-Sunnah Depok, siaran langsung di YouTube MT As Sunnah Depok.",
-   "online": false,
-   "tautan": "https://youtube.com/@mt.assunnah",
-   "sumber": [
-    "https://t.me/jadwalkajianID/390063",
-    "https://kajiansunnah.info/kajian/fitnah-keji-yang-menimpa-ibunda-aisyah-ustadz-farhan-abu-furaihan/"
-   ],
-   "terakhir_terlihat": "2026-12-21",
-   "confidence": "tinggi"
-  },
-  {
-   "judul": "Waspada Jangan Sampai Amal Menjadi Dosa",
-   "pemateri": "Ustadz Dr. Ahmad Bamualim, Lc., M.Pd",
-   "lokasi": "Masjid Babussalam",
-   "alamat": "Jl. Swadaya 3 No.40 Mekar Sari, Cimanggis, Depok",
-   "kota": "Depok",
-   "tanggal": "2026-12-22",
+   "tanggal": "2026-12-28",
    "mulai": "09:30",
    "selesai": "",
-   "kategori": "Kajian Tematik",
-   "deskripsi": "Kajian ilmiah MT Babussalam, live di YouTube & Facebook Babussalam As-Sunnah.",
-   "online": false,
-   "tautan": "https://www.youtube.com/c/BabussalamAsSunnah",
-   "sumber": [
-    "https://t.me/jadwalkajianID/390054",
-    "https://kajiansunnah.info/kajian/waspada-jangan-sampai-amal-menjadi-dosa-dr-ahmad-bamualim-lc-m-pd/"
-   ],
-   "terakhir_terlihat": "2026-12-21",
-   "confidence": "tinggi"
-  },
-  {
-   "judul": "Kitab 50 Sebab Terhindar dari Siksa Kubur – Sebab ke-50: Meninggal Dunia dengan Husnul Khotimah",
-   "pemateri": "Ustadz Najmi Umar Bakkar",
-   "lokasi": "Masjid Darussalaam Griya Tugu Asri",
-   "alamat": "Perumahan Griya Tugu Asri, Tugu, Kec. Cimanggis, Kota Depok",
-   "kota": "Depok",
-   "tanggal": "2026-12-22",
-   "mulai": "18:15",
-   "selesai": "",
-   "kategori": "Kajian Kitab",
-   "deskripsi": "\"Ba'da Maghrib – Selesai\".",
+   "kategori": "Muslimah",
+   "deskripsi": "Agregator: \"09.30–Selesai WIB\".",
    "online": false,
    "tautan": "",
    "sumber": [
-    "https://kajiansunnah.info/tempat/masjid-darussalaam-griya-tugu-asri-cimanggis/"
+    "https://kajiansunnah.info/kajian/nasihat-bimbingan-bagi-muslimah-kitab-nashihati-linnisa-ustadz-abu-yahya-badrusalam-lc/"
    ],
-   "terakhir_terlihat": "2026-12-22",
+   "terakhir_terlihat": "2026-12-28",
+   "confidence": "sedang"
+  },
+  {
+   "judul": "Tidak Mengganggu Tetangga (Kitab Al-Adab Al-Mufrad)",
+   "pemateri": "Ustadz Amrullah Tekko",
+   "lokasi": "Masjid Al Mukhlishun",
+   "alamat": "Griya Depok Asri Blok E1-44, Mekar Jaya, Sukmajaya, Depok",
+   "kota": "Depok",
+   "tanggal": "2026-12-28",
+   "mulai": "09:30",
+   "selesai": "11:00",
+   "kategori": "Kajian Kitab",
+   "deskripsi": "Kajian rutin untuk umum MT Ash Shalihah, disiarkan di YouTube.",
+   "online": false,
+   "tautan": "",
+   "sumber": [
+    "https://t.me/jadwalkajianID/390734",
+    "https://kajiansunnah.info/kajian/tidak-mengganggu-tetangga-bab-65-kitab-al-adab-al-mufrad-ustadz-amrullah-tekko/"
+   ],
+   "terakhir_terlihat": "2026-12-27",
    "confidence": "sedang"
   }
  ]
