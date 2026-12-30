@@ -244,3 +244,8 @@ https://almarkaz.or.id — masih tidak bisa dihubungi (2026-12-29), jangan coba 
 https://masjidjogokariyan.com — hidup (2026-12-29), tapi beranda hanya profil & jadwal sholat, tanpa jadwal kajian rutin berhari+jam
 https://ayokajian.id — (2026-12-29) 9 entri mingguan sisa diambil; yang TIDAK diambil: kajian "pekan ke-N" (bukan mingguan) dan dua kajian Masjid Al-Aman Selasa ba'da Maghrib yang bentrok slot (Kitab Tauhid/Ust. Afifi vs Tematik/Ust. Rizki Amipon Dasa)
 Pencarian web umum Yogyakarta/Sleman/Makassar — hanya berita liputan, jurnal & jadwal sholat; tidak ada jadwal kajian rutin berhari+jam yang baru (2026-12-29)
+https://kajiansunnahbandung.web.id — koneksi gagal (curl exit 56), dicoba 2x (2026-12-30), jangan coba lagi sampai 2027-01-29
+https://almultazambandung.com/jadwal-kajian — 500 lagi (kedua kalinya berturut-turut: 2026-12-24 & 2026-12-30), jangan coba lagi sampai 2027-01-29
+https://kajiansunnah.info/kota/kota-bandung/ — 404 (2026-12-30); /kota/jakarta-selatan/ hidup dan memuat agenda 7 hari ke depan (berguna sebagai sumber kedua)
+https://tarbiyahsunnah.com/event_tag/kajian-rutin/ — hidup lewat curl (2026-12-30); halaman 2+ membalas status 404 tetapi isinya tetap terbaca. PERHATIAN: entri teratas bertanggal ganda "25 Februari 2027 16:00 – 25 Desember 2026 17:30" (Al-Ukhuwwah), tidak diambil; kajian Selasa 18.00 Ustadz Abu Faqih Abdullah tercatat di Al-Ukhuwwah pada 29 Des (pekan-pekan sebelumnya di Cileunyi)
+https://t.me/s/jadwalkajianID — hidup (2026-12-30), 387 post 23–29 Des, 75 tanpa teks; semua post Bandung hanya poster (dibaca dari gambar); poster pekanan Nurul Iman Blok M (post 390744) menulis jam 15.20/18.20 WIB
