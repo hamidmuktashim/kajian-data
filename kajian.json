@@ -1,6 +1,6 @@
 {
  "versi": 2,
- "diperbarui": "2027-01-01T08:15+07:00",
+ "diperbarui": "2027-01-02T08:13+07:00",
  "kota": [
   "Bandung",
   "Bekasi",
@@ -16,8 +16,8 @@
   "Tangerang",
   "Yogyakarta"
  ],
- "jumlah": 396,
- "jumlah_agenda": 68,
+ "jumlah": 397,
+ "jumlah_agenda": 65,
  "kajian": [
   {
    "judul": "Kajian Tafsir Taisir Al-Karim Ar-Rahman",
@@ -33,7 +33,7 @@
    "sumber": [
     "https://www.alhijrahbandung.com/p/jadwal-kajian.html"
    ],
-   "terakhir_terlihat": "2026-12-30",
+   "terakhir_terlihat": "2027-01-02",
    "confidence": "tinggi",
    "id": "kj_aead3fa771",
    "pertama_terlihat": "2026-09-22"
@@ -71,7 +71,7 @@
    "sumber": [
     "https://www.alhijrahbandung.com/p/jadwal-kajian.html"
    ],
-   "terakhir_terlihat": "2026-12-30",
+   "terakhir_terlihat": "2027-01-02",
    "confidence": "tinggi",
    "id": "kj_35428f0373",
    "pertama_terlihat": "2026-09-22"
@@ -152,7 +152,7 @@
    "sumber": [
     "https://www.alhijrahbandung.com/p/jadwal-kajian.html"
    ],
-   "terakhir_terlihat": "2026-12-30",
+   "terakhir_terlihat": "2027-01-02",
    "confidence": "tinggi",
    "id": "kj_e1a239e30e",
    "pertama_terlihat": "2026-09-22"
@@ -190,7 +190,7 @@
    "sumber": [
     "https://www.alhijrahbandung.com/p/jadwal-kajian.html"
    ],
-   "terakhir_terlihat": "2026-12-30",
+   "terakhir_terlihat": "2027-01-02",
    "confidence": "tinggi",
    "id": "kj_6f223b0cdc",
    "pertama_terlihat": "2026-09-22"
@@ -222,14 +222,15 @@
    "kota": "Bandung",
    "hari": 3,
    "mulai": "16:00",
-   "selesai": "17:00",
+   "selesai": "17:30",
    "kategori": "Kajian Umum",
    "deskripsi": "Kajian rutin setiap Rabu sore, tercatat berulang di arsip event Yayasan Tarbiyah Sunnah.",
    "sumber": [
+    "https://tarbiyahsunnah.com/event/pintu-surga-yang-terabaikan-ustadz-abu-haidar-as-sundawy-5/",
     "https://tarbiyahsunnah.com/event_tag/kajian-rutin/",
     "https://tarbiyahsunnah.com/event/obati-hatimu-ustadz-abu-haidar-as-sundawy-2/"
    ],
-   "terakhir_terlihat": "2026-09-28",
+   "terakhir_terlihat": "2026-11-25",
    "confidence": "sedang",
    "id": "kj_8451976c93",
    "pertama_terlihat": "2026-09-28"
@@ -286,7 +287,7 @@
    "sumber": [
     "https://www.alhijrahbandung.com/p/jadwal-kajian.html"
    ],
-   "terakhir_terlihat": "2026-12-30",
+   "terakhir_terlihat": "2027-01-02",
    "confidence": "tinggi",
    "id": "kj_86325e2cc3",
    "pertama_terlihat": "2026-09-22"
@@ -487,7 +488,7 @@
    "sumber": [
     "https://www.alhijrahbandung.com/p/jadwal-kajian.html"
    ],
-   "terakhir_terlihat": "2026-12-30",
+   "terakhir_terlihat": "2027-01-02",
    "confidence": "tinggi",
    "id": "kj_afe10c8b81",
    "pertama_terlihat": "2026-09-22"
@@ -546,7 +547,7 @@
    "sumber": [
     "https://www.alhijrahbandung.com/p/jadwal-kajian.html"
    ],
-   "terakhir_terlihat": "2026-12-30",
+   "terakhir_terlihat": "2027-01-02",
    "confidence": "tinggi",
    "id": "kj_c31dc460fd",
    "pertama_terlihat": "2026-09-22"
@@ -584,7 +585,7 @@
    "sumber": [
     "https://www.alhijrahbandung.com/p/jadwal-kajian.html"
    ],
-   "terakhir_terlihat": "2026-12-30",
+   "terakhir_terlihat": "2027-01-02",
    "confidence": "tinggi",
    "id": "kj_7315341d09",
    "pertama_terlihat": "2026-09-22"
@@ -623,7 +624,7 @@
    "sumber": [
     "https://www.alhijrahbandung.com/p/jadwal-kajian.html"
    ],
-   "terakhir_terlihat": "2026-12-30",
+   "terakhir_terlihat": "2027-01-02",
    "confidence": "tinggi",
    "id": "kj_8591845048",
    "pertama_terlihat": "2026-09-22"
@@ -2651,12 +2652,12 @@
    "kategori": "Kajian Rutin",
    "deskripsi": "\"Ba'da Dzuhur – 13.00\"; kajian rutin Senin, pemateri & tema berganti tiap pekan (21 Des 2026: Kitab At Tauhid).",
    "sumber": [
+    "https://t.me/jadwalkajianID/390723",
     "https://kajiansunnah.info/kajian/kitab-at-tauhid-karya-syaikhul-islam-muhammad-bin-abdul-wahhab-at-tamimi-ustadz-sofyan-chalid-ruray-lc/",
     "https://t.me/jadwalkajianID/389059",
-    "https://t.me/jadwalkajianID/388112",
-    "https://t.me/jadwalkajianID/385187"
+    "https://t.me/jadwalkajianID/388112"
    ],
-   "terakhir_terlihat": "2026-12-21",
+   "terakhir_terlihat": "2026-12-27",
    "confidence": "sedang",
    "id": "kj_410167ac3a",
    "pertama_terlihat": "2026-09-28"
@@ -2675,7 +2676,7 @@
    "sumber": [
     "https://masjidcutmeutia.com/pengajian-tri-in-one/"
    ],
-   "terakhir_terlihat": "2026-12-27",
+   "terakhir_terlihat": "2027-01-02",
    "confidence": "tinggi",
    "id": "kj_25e88ef774",
    "pertama_terlihat": "2026-09-16"
@@ -2737,7 +2738,7 @@
    "sumber": [
     "https://masjidcutmeutia.com/pengajian-tri-in-one/"
    ],
-   "terakhir_terlihat": "2026-12-27",
+   "terakhir_terlihat": "2027-01-02",
    "confidence": "tinggi",
    "id": "kj_ee5bd6f2d9",
    "pertama_terlihat": "2026-09-16"
@@ -2820,7 +2821,7 @@
    "sumber": [
     "https://masjidcutmeutia.com/pengajian-tri-in-one/"
    ],
-   "terakhir_terlihat": "2026-12-27",
+   "terakhir_terlihat": "2027-01-02",
    "confidence": "tinggi",
    "id": "kj_e6f9b69079",
    "pertama_terlihat": "2026-09-16"
@@ -2860,7 +2861,7 @@
    "sumber": [
     "https://masjidcutmeutia.com/pengajian-tri-in-one/"
    ],
-   "terakhir_terlihat": "2026-12-27",
+   "terakhir_terlihat": "2027-01-02",
    "confidence": "tinggi",
    "id": "kj_43570d5c78",
    "pertama_terlihat": "2026-09-16"
@@ -2884,6 +2885,25 @@
    "confidence": "tinggi",
    "id": "kj_7a3300afac",
    "pertama_terlihat": "2026-09-16"
+  },
+  {
+   "judul": "Kajian Islam Ilmiah Rutin Ba'da Maghrib Kamis",
+   "pemateri": "Ustadz Zainudin Khuzairi",
+   "lokasi": "Masjid Al Azhar Cempaka Putih",
+   "alamat": "Cempaka Putih Barat III, Jakarta Pusat",
+   "kota": "Jakarta Pusat",
+   "hari": 4,
+   "mulai": "18:15",
+   "selesai": "",
+   "kategori": "Kajian Rutin",
+   "deskripsi": "Kajian Islam Ilmiah Rutin \"Ba'da Maghrib, Kamis\" — pembahasan Kitab Kaidah-Kaidah Tauhid (pertemuan 40 pada 31 Des 2026).",
+   "sumber": [
+    "https://t.me/jadwalkajianID/390897"
+   ],
+   "terakhir_terlihat": "2026-12-30",
+   "confidence": "sedang",
+   "id": "kj_fc2875ad06",
+   "pertama_terlihat": "2027-01-02"
   },
   {
    "judul": "Kajian Rutin Ba'da Maghrib",
@@ -2980,12 +3000,12 @@
    "kategori": "Kajian Rutin",
    "deskripsi": "Poster \"Info Kajian Rutin\" Sabtu 19 Des 2026 (Ustadz Chia Rangga Gunawan): \"Ba'da Dzuhur s/d pukul 13:00 WIB\" — mulai mengikuti selesainya shalat Dzuhur (majlis.id pernah mencantumkan 12:00).",
    "sumber": [
+    "https://majlis.id/events?city=Jakarta%20Pusat",
     "https://t.me/jadwalkajianID/389613",
     "https://kajiansunnah.info/kajian/macam-macam-shalat-sunnah-dan-tata-caranya-part-ii-ustadz-chia-rangga-gunawan-b-a-m-pd/",
-    "https://t.me/jadwalkajianID/385793",
-    "https://majlis.id/events/bbcf3e66-b42f-4912-ab0a-dae9067acd97"
+    "https://t.me/jadwalkajianID/385793"
    ],
-   "terakhir_terlihat": "2026-12-18",
+   "terakhir_terlihat": "2027-01-02",
    "confidence": "sedang",
    "id": "kj_b716b78c92",
    "pertama_terlihat": "2026-11-21"
@@ -3043,10 +3063,11 @@
    "kategori": "Kajian Aqidah",
    "deskripsi": "Poster \"Kajian Islam Ilmiah Rutin – Kajian Ba'da Subuh, Ahad\"; 27 Des 2026: Silsilah Aqidah Ulama Salaf – Aqidah Imam Al-Bukhari (pertemuan 4), 6 Des 2026 pertemuan 3.",
    "sumber": [
+    "https://kajiansunnah.info/kajian/aqidah-imam-al-bukhari-ustadz-mohamad-nursamsul-qamar/",
     "https://t.me/jadwalkajianID/390606",
     "https://t.me/jadwalkajianID/387911"
    ],
-   "terakhir_terlihat": "2026-12-26",
+   "terakhir_terlihat": "2027-01-02",
    "confidence": "sedang",
    "id": "kj_e13d419f66",
    "pertama_terlihat": "2026-12-09"
@@ -7940,246 +7961,6 @@
  ],
  "agenda": [
   {
-   "judul": "Kajian Fikih Wanita: Fikih Pakaian dan Perhiasan (Kitab Shahih Fikih Sunnah)",
-   "pemateri": "Ustadz Abu Bakar Al-Akhdhory, Lc., M.Pd.",
-   "lokasi": "Masjid Al-Ikhlas Tamansari Persada",
-   "alamat": "Jl. Taman Sari Persada, RT.04/RW.15, Cibadak, Tanah Sareal, Kota Bogor",
-   "kota": "Bogor",
-   "tanggal": "2026-12-31",
-   "mulai": "08:30",
-   "selesai": "09:30",
-   "kategori": "Kajian Muslimah",
-   "deskripsi": "Pukul 08.30–09.30 WIB.",
-   "online": false,
-   "tautan": "",
-   "sumber": [
-    "https://kajiansunnah.info/kajian/kajian-fikih-wanita-fikih-pakaian-dan-perhiasan-kitab-shahih-fikih-sunnah-ustadz-abu-bakar-al-akhdhory-lc-m-pd/"
-   ],
-   "terakhir_terlihat": "2026-12-31",
-   "confidence": "sedang",
-   "id": "ag_52ec4ae2fd",
-   "pertama_terlihat": "2026-12-31"
-  },
-  {
-   "judul": "Tafsir Al-Qur'an: Surat Al-Qari'ah (Kajian Rutin Kamis ke-5, Khusus Muslimah)",
-   "pemateri": "Ustadz Masykur Abu Mawadah",
-   "lokasi": "Baitul Qur'an Lin-Nisaa",
-   "alamat": "Nirwana Estate Cikaret, Cibinong, Bogor",
-   "kota": "Bogor",
-   "tanggal": "2026-12-31",
-   "mulai": "09:00",
-   "selesai": "10:45",
-   "kategori": "Kajian Muslimah",
-   "deskripsi": "Kajian MT Lin-Nisaa khusus muslimah, jam 09.00 - 10.45.",
-   "online": false,
-   "tautan": "",
-   "sumber": [
-    "https://t.me/s/jadwalkajianID/390891",
-    "https://kajiansunnah.info/kajian/surat-al-qoriah-tafsir-al-quran-ustadz-masykur-abu-mawadah/",
-    "https://majlis.id/events/1d34db01-f5e3-4816-a256-afba83e1e9c2"
-   ],
-   "terakhir_terlihat": "2026-12-30",
-   "confidence": "tinggi",
-   "id": "ag_6ff71621f6",
-   "pertama_terlihat": "2026-12-31"
-  },
-  {
-   "judul": "Kajian Kitab Tauhid #41: Kufur Nikmat Kebanyakan Dilakukan Orang Kafir",
-   "pemateri": "Ustadz Fachrurozi Ibnu Mu'allim",
-   "lokasi": "Mushalla Imam Syafi'i",
-   "alamat": "Jl. Raya Condet No. 45, RT 03 RW 04, Balekambang, Kramat Jati, Jakarta Timur",
-   "kota": "Jakarta Timur",
-   "tanggal": "2026-12-31",
-   "mulai": "09:00",
-   "selesai": "",
-   "kategori": "Kajian Muslimah",
-   "deskripsi": "Kajian MUIS khusus akhwat, pukul 09.00 WIB – selesai.",
-   "online": false,
-   "tautan": "",
-   "sumber": [
-    "https://t.me/s/jadwalkajianID/390899",
-    "https://kajiansunnah.info/kajian/kufur-nikmat-kebanyakan-dilakukan-orang-kafir-ustadz-fachrurozi-ibnu-muallim/",
-    "https://majlis.id/events/f941c87b-a789-463c-95b3-b504e32be7d4"
-   ],
-   "terakhir_terlihat": "2026-12-30",
-   "confidence": "tinggi",
-   "id": "ag_cc9b5daaa5",
-   "pertama_terlihat": "2026-12-31"
-  },
-  {
-   "judul": "Perjalanan Panjang Menuju Akhirat",
-   "pemateri": "Ustadz Wahid Rahman",
-   "lokasi": "Masjid Nurul Hidayah Pulo",
-   "alamat": "",
-   "kota": "Jakarta Selatan",
-   "tanggal": "2026-12-31",
-   "mulai": "09:30",
-   "selesai": "",
-   "kategori": "Kajian Tematik",
-   "deskripsi": "09.30 WIB - selesai.",
-   "online": false,
-   "tautan": "",
-   "sumber": [
-    "https://kajiansunnah.info/kota/jakarta-selatan/"
-   ],
-   "terakhir_terlihat": "2026-12-30",
-   "confidence": "sedang",
-   "id": "ag_70b62e8915",
-   "pertama_terlihat": "2026-12-30"
-  },
-  {
-   "judul": "Kajian Kamis Pagi - Syarah Riyadhus Shalihin: Bab Kejujuran (Hadits ke-59)",
-   "pemateri": "Ustadz Abu Yahya Badru Salam, Lc",
-   "lokasi": "Masjid Salman Al Farisi",
-   "alamat": "Jln. Hj. Ten, Komp. Bulog, Jakarta Timur",
-   "kota": "Jakarta Timur",
-   "tanggal": "2026-12-31",
-   "mulai": "09:30",
-   "selesai": "",
-   "kategori": "Kajian Kitab",
-   "deskripsi": "Kajian kitab terbuka untuk umum, muslim dan muslimah, 09.30 WIB – selesai.",
-   "online": false,
-   "tautan": "",
-   "sumber": [
-    "https://t.me/s/jadwalkajianID/390905",
-    "https://kajiansunnah.info/kajian/syarah-riyadush-shaalihin-bab-4-kejujuran-kandungan-hadits-ke-59-ustadz-abu-yahya-badru-salam-lc-2/",
-    "https://majlis.id/events/d4c5d10f-2bdb-470a-8d17-2503b72475b9"
-   ],
-   "terakhir_terlihat": "2026-12-30",
-   "confidence": "tinggi",
-   "id": "ag_46063e111b",
-   "pertama_terlihat": "2026-12-31"
-  },
-  {
-   "judul": "Dunia itu Tempat Bermain, Tempat Sia-sia, Tempat Perhiasan",
-   "pemateri": "Ustadz Luthfi Abdul Jabbar, Lc.",
-   "lokasi": "Masjid RNI",
-   "alamat": "",
-   "kota": "Jakarta Selatan",
-   "tanggal": "2026-12-31",
-   "mulai": "18:15",
-   "selesai": "",
-   "kategori": "Kajian Tematik",
-   "deskripsi": "Ba'da Maghrib - selesai.",
-   "online": false,
-   "tautan": "",
-   "sumber": [
-    "https://kajiansunnah.info/kota/jakarta-selatan/"
-   ],
-   "terakhir_terlihat": "2026-12-30",
-   "confidence": "sedang",
-   "id": "ag_2e3e233072",
-   "pertama_terlihat": "2026-12-30"
-  },
-  {
-   "judul": "Kitab Al Arabiyyah Bayna Yadaik (Pertemuan ke-95)",
-   "pemateri": "Ustadz Muhammad Sariti, Lc., M.Pd.",
-   "lokasi": "Masjid Baitussalam Cilandak Barat",
-   "alamat": "",
-   "kota": "Jakarta Selatan",
-   "tanggal": "2026-12-31",
-   "mulai": "18:15",
-   "selesai": "",
-   "kategori": "Kajian Kitab",
-   "deskripsi": "Ba'da Maghrib - selesai.",
-   "online": false,
-   "tautan": "",
-   "sumber": [
-    "https://kajiansunnah.info/kota/jakarta-selatan/"
-   ],
-   "terakhir_terlihat": "2026-12-30",
-   "confidence": "sedang",
-   "id": "ag_57a6a3f49b",
-   "pertama_terlihat": "2026-12-30"
-  },
-  {
-   "judul": "Kitab Al-Adabul Mufrod",
-   "pemateri": "Ustadz Dr. Mukhsin Suaidi, Lc., M.E.I",
-   "lokasi": "Masjid Al Kautsar Matraman",
-   "alamat": "Jl. Slamet Riyadi Raya No.21, RT.1/RW.4, Kebon Manggis, Matraman, Jakarta Timur",
-   "kota": "Jakarta Timur",
-   "tanggal": "2026-12-31",
-   "mulai": "18:15",
-   "selesai": "",
-   "kategori": "Kajian Kitab",
-   "deskripsi": "Ba'da Maghrib - selesai.",
-   "online": false,
-   "tautan": "",
-   "sumber": [
-    "https://kajiansunnah.info/kajian/kitab-al-adabul-mufrod-ustadz-dr-mukhsin-suaidi-lc-m-e-i/"
-   ],
-   "terakhir_terlihat": "2026-12-31",
-   "confidence": "sedang",
-   "id": "ag_6980a842ac",
-   "pertama_terlihat": "2026-12-31"
-  },
-  {
-   "judul": "Kajian Kitab Shahih Bukhari (Kamis Malam)",
-   "pemateri": "Ustadz Abu Ayyub Ramadhan, M.A.",
-   "lokasi": "Masjid Nurul Iman Blok M Square",
-   "alamat": "Blok M Square Lantai 7, Jakarta Selatan",
-   "kota": "Jakarta Selatan",
-   "tanggal": "2026-12-31",
-   "mulai": "18:20",
-   "selesai": "",
-   "kategori": "Kajian Kitab",
-   "deskripsi": "Jadwal kajian pekanan 28 Des 2026 - 3 Jan 2027; jadwal bisa berubah, cek flyer harian.",
-   "online": false,
-   "tautan": "",
-   "sumber": [
-    "https://t.me/jadwalkajianID/390744",
-    "https://kajiansunnah.info/kota/jakarta-selatan/",
-    "https://majlis.id/events?city=Jakarta%20Selatan"
-   ],
-   "terakhir_terlihat": "2026-12-27",
-   "confidence": "tinggi",
-   "id": "ag_0ae88e6d63",
-   "pertama_terlihat": "2026-12-30"
-  },
-  {
-   "judul": "Man of Fajr: I'tikaf & Qiyamul Lail Akhir Tahun",
-   "pemateri": "Ust Samsam Nurhidayat",
-   "lokasi": "Masjid Raya Al Muttaqin",
-   "alamat": "",
-   "kota": "Bogor",
-   "tanggal": "2026-12-31",
-   "mulai": "19:30",
-   "selesai": "",
-   "kategori": "I'tikaf",
-   "deskripsi": "Ba'da Isya sampai ba'da Subuh 1 Januari 2027, terbuka untuk umum; dua entri agregator menulis jam berbeda (18.30 dan 19.00).",
-   "online": false,
-   "tautan": "",
-   "sumber": [
-    "https://majlis.id/events/32256401-9049-4b58-a718-a3cd32f818c7",
-    "https://majlis.id/events/7f2a7aea-5002-43fb-a19d-5c31aa598719"
-   ],
-   "terakhir_terlihat": "2026-12-31",
-   "confidence": "rendah",
-   "id": "ag_7bcab9bc75",
-   "pertama_terlihat": "2026-12-25"
-  },
-  {
-   "judul": "Kajian Akbar Akhir Tahun PIF 2026: \"Hidup Sementara, Pahala Selamanya\"",
-   "pemateri": "Ustadz KH. Dr. Muhammad Abduh Tuasikal, S.T., M.Sc.",
-   "lokasi": "Masjid Pogung Dalangan",
-   "alamat": "",
-   "kota": "Yogyakarta",
-   "tanggal": "2026-12-31",
-   "mulai": "19:30",
-   "selesai": "",
-   "kategori": "Tabligh Akbar",
-   "deskripsi": "Kajian akbar akhir tahun rangkaian Pogung Islamic Fair 2026, pukul 19.30 WIB sampai selesai; jamaah diharapkan hadir lebih awal untuk shalat Isya berjamaah di MPD.",
-   "online": false,
-   "tautan": "",
-   "sumber": [
-    "https://t.me/masjidpogungdalangan/12630"
-   ],
-   "terakhir_terlihat": "2026-12-28",
-   "confidence": "tinggi",
-   "id": "ag_282c8029e7",
-   "pertama_terlihat": "2026-12-29"
-  },
-  {
    "judul": "Bulughul Maram - Bab Tayamum",
    "pemateri": "Ustadz Haidar, Lc., M.A.",
    "lokasi": "Masjid Nurul Iman Srengseng",
@@ -8583,6 +8364,28 @@
    "pertama_terlihat": "2026-12-19"
   },
   {
+   "judul": "Kajian Sabtu Dhuha: Adab Yang Harus Dijaga Ketika Do'a",
+   "pemateri": "Ustadz Ali Hasan Bawazier",
+   "lokasi": "Masjid Al-Istiqomah",
+   "alamat": "Jl. Kelapa Sawit Raya, Kelapa Gading Timur, Jakarta Utara",
+   "kota": "Jakarta Utara",
+   "tanggal": "2027-01-02",
+   "mulai": "09:30",
+   "selesai": "11:00",
+   "kategori": "Kajian Kitab",
+   "deskripsi": "Kajian Sabtu Dhuha, Kitab Ushul Tsalatsah; terbuka untuk umum ikhwan dan akhwat.",
+   "online": false,
+   "tautan": "",
+   "sumber": [
+    "https://t.me/jadwalkajianID/391076",
+    "https://majlis.id/events?city=Jakarta%20Utara"
+   ],
+   "terakhir_terlihat": "2027-01-01",
+   "confidence": "sedang",
+   "id": "ag_695d972b6a",
+   "pertama_terlihat": "2027-01-02"
+  },
+  {
    "judul": "At-Tadzkirah",
    "pemateri": "Ustadz Jajang Ibnu Hajar",
    "lokasi": "Masjid Al Hakim Tanah Tinggi",
@@ -8709,6 +8512,27 @@
    "confidence": "sedang",
    "id": "ag_26ac48d6d9",
    "pertama_terlihat": "2026-12-31"
+  },
+  {
+   "judul": "Do'a-do'a Rasulullah",
+   "pemateri": "Ustadz Gigih Surya Nugraha",
+   "lokasi": "Masjid Al Azhar Cempaka Putih",
+   "alamat": "Jl. Cempaka Putih Barat III No. 25, Cempaka Putih Barat, Jakarta Pusat",
+   "kota": "Jakarta Pusat",
+   "tanggal": "2027-01-02",
+   "mulai": "18:15",
+   "selesai": "",
+   "kategori": "Kajian Tematik",
+   "deskripsi": "Waktu di sumber: \"Ba'da Maghrib – Selesai\".",
+   "online": false,
+   "tautan": "",
+   "sumber": [
+    "https://kajiansunnah.info/kajian/doa-doa-rasulullah-ustadz-gigih-surya-nugraha/"
+   ],
+   "terakhir_terlihat": "2027-01-02",
+   "confidence": "sedang",
+   "id": "ag_8dfd68e15d",
+   "pertama_terlihat": "2027-01-02"
   },
   {
    "judul": "Kajian Sabtu Malam bersama Ustadz Dr. Amri Azhari",
@@ -8967,6 +8791,48 @@
    "pertama_terlihat": "2026-12-31"
   },
   {
+   "judul": "Tabligh Akbar – 10 Tips Sukses di Bulan Ramadhan",
+   "pemateri": "Ustadz Abu Ubaidah Yusuf As Sidawi",
+   "lokasi": "Masjid Jami' Baitul Huda",
+   "alamat": "Jl. Sungai Landak No.15a, RT.11/RW.8, Cilincing, Jakarta Utara",
+   "kota": "Jakarta Utara",
+   "tanggal": "2027-01-03",
+   "mulai": "09:00",
+   "selesai": "",
+   "kategori": "Tabligh Akbar",
+   "deskripsi": "Tabligh Akbar, 09.00–Selesai WIB.",
+   "online": false,
+   "tautan": "",
+   "sumber": [
+    "https://kajiansunnah.info/kajian/tabligh-akbar-10-tips-sukses-di-bulan-ramadhan-ustadz-yusuf-abu-ubaidah-as-sidawi/"
+   ],
+   "terakhir_terlihat": "2027-01-02",
+   "confidence": "sedang",
+   "id": "ag_7bc5ce1d5c",
+   "pertama_terlihat": "2027-01-02"
+  },
+  {
+   "judul": "Kitab Tauhid",
+   "pemateri": "Ustadz Luthfi Abdul Jabbar",
+   "lokasi": "Masjid Nurussalam",
+   "alamat": "RT.5/RW.1, Sungai Bambu, Tanjung Priok, Jakarta Utara",
+   "kota": "Jakarta Utara",
+   "tanggal": "2027-01-03",
+   "mulai": "09:30",
+   "selesai": "",
+   "kategori": "Kajian Kitab",
+   "deskripsi": "Kajian Kitab Tauhid, 09.30–Selesai WIB.",
+   "online": false,
+   "tautan": "",
+   "sumber": [
+    "https://kajiansunnah.info/kajian/kitab-tauhid-ustadz-luthfi-abdul-jabbar-lc/"
+   ],
+   "terakhir_terlihat": "2027-01-02",
+   "confidence": "sedang",
+   "id": "ag_300f3296d4",
+   "pertama_terlihat": "2027-01-02"
+  },
+  {
    "judul": "Menelusuri Jejak Perjalanan Rasulullah (Kitab Ar-Rahiq Al-Makhtum)",
    "pemateri": "Ustadz Ahmad Yasin, Lc., M.A., M.Pd.",
    "lokasi": "Masjid Al Hidayah Taman Pulo Gebang",
@@ -9095,6 +8961,27 @@
    "pertama_terlihat": "2026-12-22"
   },
   {
+   "judul": "Tafsir Juz 'Amma – Lanjutan: Tafsir Surah An-Naba'",
+   "pemateri": "Ustadz Luthfi Abdul Jabbar",
+   "lokasi": "Masjid Asy Syams",
+   "alamat": "Jl. Jenderal Ahmad Yani No.83, RT.10/RW.7, Cempaka Putih Timur, Kec. Cempaka Putih",
+   "kota": "Jakarta Pusat",
+   "tanggal": "2027-01-04",
+   "mulai": "12:30",
+   "selesai": "",
+   "kategori": "Kajian Tafsir",
+   "deskripsi": "Waktu di sumber: \"Ba'da Dzuhur – Selesai\".",
+   "online": false,
+   "tautan": "",
+   "sumber": [
+    "https://kajiansunnah.info/kajian/tafsir-juz-amma-lanjutan-tafsir-surah-an-naba-ustadz-luthfi-abdul-jabbar-lc-2/"
+   ],
+   "terakhir_terlihat": "2027-01-02",
+   "confidence": "sedang",
+   "id": "ag_3509b602e7",
+   "pertama_terlihat": "2027-01-02"
+  },
+  {
    "judul": "Al-Burhan min Qashashil Qur'an",
    "pemateri": "Ustadz Abu Ya'la Kurnaedi, Lc., M.Pd.",
    "lokasi": "Masjid Al-Barkah Cileungsi",
@@ -9114,6 +9001,27 @@
    "confidence": "sedang",
    "id": "ag_27378116e3",
    "pertama_terlihat": "2026-12-31"
+  },
+  {
+   "judul": "Bedah Kitab Syarah Hilyah Thalibil 'Ilmi – Hal-hal yang Merusak Etika (Bab ke 7, Poin ke 66)",
+   "pemateri": "Ustadz Zainuddin Khuzairi",
+   "lokasi": "Masjid Jami' Al-Mukhlisin",
+   "alamat": "RT.2/RW.14, Tugu Utara, Kec. Koja, Jakarta Utara",
+   "kota": "Jakarta Utara",
+   "tanggal": "2027-01-04",
+   "mulai": "18:15",
+   "selesai": "",
+   "kategori": "Kajian Kitab",
+   "deskripsi": "Waktu di sumber: \"Ba'da Maghrib – Selesai\".",
+   "online": false,
+   "tautan": "",
+   "sumber": [
+    "https://kajiansunnah.info/kajian/bedah-kitab-syarah-hilyah-thalibil-ilmi-hal-hal-yang-merusak-etika-bab-ke-7-pembahasan-poin-ke-66-ustadz-zainudin-khuzairi-s-pd-i/"
+   ],
+   "terakhir_terlihat": "2027-01-02",
+   "confidence": "sedang",
+   "id": "ag_40eb423071",
+   "pertama_terlihat": "2027-01-02"
   },
   {
    "judul": "Kajian Kitab Riyadhus Shalihin (Imam An-Nawawi)",
@@ -9157,6 +9065,27 @@
    "confidence": "sedang",
    "id": "ag_46588a264f",
    "pertama_terlihat": "2026-12-31"
+  },
+  {
+   "judul": "Syirik Kecil Mencaci Maki Masa",
+   "pemateri": "Ustadz Rahmat Hidayat Syamsurizal",
+   "lokasi": "Masjid Jami' Al-Mukhlisin",
+   "alamat": "RT.2/RW.14, Tugu Utara, Kec. Koja, Jakarta Utara",
+   "kota": "Jakarta Utara",
+   "tanggal": "2027-01-07",
+   "mulai": "18:15",
+   "selesai": "",
+   "kategori": "Kajian Tematik",
+   "deskripsi": "Waktu di sumber: \"Ba'da Maghrib – Selesai\".",
+   "online": false,
+   "tautan": "",
+   "sumber": [
+    "https://kajiansunnah.info/kajian/syirik-kecil-mencaci-maki-masa-ustadz-rahmat-hidayat-syamsurizal-lc-m-ag/"
+   ],
+   "terakhir_terlihat": "2027-01-02",
+   "confidence": "sedang",
+   "id": "ag_5e3cdbf10d",
+   "pertama_terlihat": "2027-01-02"
   },
   {
    "judul": "Kitab 339 Permasalahan Jahiliah",
@@ -9262,6 +9191,27 @@
    "confidence": "sedang",
    "id": "ag_af078f934c",
    "pertama_terlihat": "2026-12-31"
+  },
+  {
+   "judul": "Kitab Bekal Sholat",
+   "pemateri": "Ustadz Saiful Islam",
+   "lokasi": "Masjid Nurussalam",
+   "alamat": "RT.5/RW.1, Sungai Bambu, Tanjung Priok, Jakarta Utara",
+   "kota": "Jakarta Utara",
+   "tanggal": "2027-01-10",
+   "mulai": "05:00",
+   "selesai": "",
+   "kategori": "Kajian Kitab",
+   "deskripsi": "Waktu di sumber: \"Ba'da Subuh – Selesai\".",
+   "online": false,
+   "tautan": "",
+   "sumber": [
+    "https://kajiansunnah.info/kajian/kitab-bekal-sholat-ustadz-saiful-islam-lc/"
+   ],
+   "terakhir_terlihat": "2027-01-02",
+   "confidence": "sedang",
+   "id": "ag_72d6e98b51",
+   "pertama_terlihat": "2027-01-02"
   },
   {
    "judul": "Lanjutan Al-Wajiz: Ensiklopedi Fiqih Islam dalam Al-Qur'an dan As-Sunnah As-Shahihah",

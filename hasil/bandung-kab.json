@@ -1,6 +1,6 @@
 {
  "kota": "Bandung",
- "dicek": "2026-12-27",
+ "dicek": "2027-01-02",
  "kajian": [
   {
    "judul": "Kajian Kitab Syama'il Muhammadiyah",
@@ -118,7 +118,7 @@
    "sumber": [
     "https://www.alhijrahbandung.com/p/jadwal-kajian.html"
    ],
-   "terakhir_terlihat": "2026-12-27",
+   "terakhir_terlihat": "2027-01-02",
    "confidence": "tinggi"
   },
   {
@@ -135,7 +135,7 @@
    "sumber": [
     "https://www.alhijrahbandung.com/p/jadwal-kajian.html"
    ],
-   "terakhir_terlihat": "2026-12-27",
+   "terakhir_terlihat": "2027-01-02",
    "confidence": "tinggi"
   },
   {
@@ -152,7 +152,7 @@
    "sumber": [
     "https://www.alhijrahbandung.com/p/jadwal-kajian.html"
    ],
-   "terakhir_terlihat": "2026-12-27",
+   "terakhir_terlihat": "2027-01-02",
    "confidence": "tinggi"
   },
   {
@@ -169,7 +169,7 @@
    "sumber": [
     "https://www.alhijrahbandung.com/p/jadwal-kajian.html"
    ],
-   "terakhir_terlihat": "2026-12-27",
+   "terakhir_terlihat": "2027-01-02",
    "confidence": "tinggi"
   },
   {
@@ -186,7 +186,7 @@
    "sumber": [
     "https://www.alhijrahbandung.com/p/jadwal-kajian.html"
    ],
-   "terakhir_terlihat": "2026-12-27",
+   "terakhir_terlihat": "2027-01-02",
    "confidence": "tinggi"
   },
   {
@@ -203,7 +203,7 @@
    "sumber": [
     "https://www.alhijrahbandung.com/p/jadwal-kajian.html"
    ],
-   "terakhir_terlihat": "2026-12-27",
+   "terakhir_terlihat": "2027-01-02",
    "confidence": "tinggi"
   },
   {
@@ -220,7 +220,7 @@
    "sumber": [
     "https://www.alhijrahbandung.com/p/jadwal-kajian.html"
    ],
-   "terakhir_terlihat": "2026-12-27",
+   "terakhir_terlihat": "2027-01-02",
    "confidence": "tinggi"
   },
   {
@@ -237,7 +237,7 @@
    "sumber": [
     "https://www.alhijrahbandung.com/p/jadwal-kajian.html"
    ],
-   "terakhir_terlihat": "2026-12-27",
+   "terakhir_terlihat": "2027-01-02",
    "confidence": "tinggi"
   },
   {
@@ -254,7 +254,7 @@
    "sumber": [
     "https://www.alhijrahbandung.com/p/jadwal-kajian.html"
    ],
-   "terakhir_terlihat": "2026-12-27",
+   "terakhir_terlihat": "2027-01-02",
    "confidence": "tinggi"
   },
   {
@@ -303,14 +303,15 @@
    "kota": "Bandung",
    "hari": 3,
    "mulai": "16:00",
-   "selesai": "17:00",
+   "selesai": "17:30",
    "kategori": "Kajian Umum",
    "deskripsi": "Kajian rutin setiap Rabu sore, tercatat berulang di arsip event Yayasan Tarbiyah Sunnah.",
    "sumber": [
+    "https://tarbiyahsunnah.com/event/pintu-surga-yang-terabaikan-ustadz-abu-haidar-as-sundawy-5/",
     "https://tarbiyahsunnah.com/event_tag/kajian-rutin/",
     "https://tarbiyahsunnah.com/event/obati-hatimu-ustadz-abu-haidar-as-sundawy-2/"
    ],
-   "terakhir_terlihat": "2026-09-28",
+   "terakhir_terlihat": "2026-11-25",
    "confidence": "sedang"
   },
   {
